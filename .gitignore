@@ -9,6 +9,7 @@
 *.cer
 *credentials*.json
 *secret*
+!server/scripts/secret-scan.js
 
 # Private reference SQL containing synthetic bcrypt hashes
 database/reference/private/
