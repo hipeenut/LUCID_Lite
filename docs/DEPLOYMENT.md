@@ -23,7 +23,7 @@
 - **Linked GitHub Repo:** `hipeenut/LUCID_Lite` (`main`)
 - **Project cũ không đụng tới:** `lucid-fashion-boutique`, `ngocson` (giữ nguyên 100%)
 - **Cấu hình Build & Routing ([`vercel.json`](../vercel.json)):**
-  - `installCommand`: `npm ci`
+  - `installCommand`: `npm ci --include=dev` (đảm bảo cài đủ `vite` & `@tailwindcss/vite` khi `NODE_ENV=production`)
   - `buildCommand`: `npm run build`
   - `outputDirectory`: `client/dist`
   - `rewrites`:
