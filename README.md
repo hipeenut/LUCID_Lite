@@ -2,6 +2,9 @@
 
 **LUCID_Lite** là phiên bản đồ án Cơ sở dữ liệu tinh gọn từ LUCID, theo phong cách **Luxury & Minimalism**, thanh toán **COD toàn quốc**, toàn bộ nghiệp vụ cốt lõi (tìm kiếm, voucher, giỏ hàng, checkout khóa tồn kho, chuyển trạng thái đơn, hoàn tồn, chốt phiếu nhập kho, báo cáo doanh thu) được thực thi trực tiếp qua các đối tượng PostgreSQL 17 (**6 schema · 20 bảng · 3NF · 4 Functions · 4 Procedures · 4 Triggers · 5 Views · 7 Custom Indexes · 29 RLS Policies**).
 
+- **Live Demo (Vercel):** https://lucid-lite.vercel.app
+- **Source Repository (GitHub):** https://github.com/hipeenut/LUCID_Lite
+
 ---
 
 ## 1. Kiến trúc hệ thống

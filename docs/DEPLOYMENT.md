@@ -67,6 +67,24 @@
 
 ---
 
-## 5. Trạng thái Verification Live Deployment
+## 5. Trạng thái Verification Live Deployment (Đã kiểm chứng thực tế `2026-12-31`)
 
-*(Mục này được cập nhật trực tiếp ngay sau khi deploy & kiểm thử URL thật trên Vercel.)*
+- **Production URL chính thức:** `https://lucid-lite.vercel.app`
+- **Deployment ID đã kiểm chứng:** `dpl_HWhKEeThHZ8BY7Qf9SbVhGSCv5Bf` (`state: READY`, region `iad1`, commit `20e639cc004e38d915964c55dda7b99e696e66f6`)
+- **Kết quả Production Smoke (không ghi bẩn dữ liệu):**
+  - `GET /` → `HTTP 200` (Vite SPA bundle + 4 security headers: `Content-Security-Policy`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`)
+  - `GET /products/ao-thun-cotton-essential` (SPA deep link refresh) → `HTTP 200`
+  - `GET /api/health` → `HTTP 200` (`{"status":"ok","service":"lucid-lite"}`)
+  - `GET /api/ready` → `HTTP 200` (`{"status":"ready","service":"lucid-lite"}`, TLS `verify-full` dùng public Supabase Root 2021 CA PEM thành công trên Vercel Fluid Compute)
+  - `GET /api/catalog/filters` → `HTTP 200` (`6` danh mục, `4` thương hiệu)
+  - `GET /api/products?limit=24` → `HTTP 200` (`24/24` sản phẩm có URL ảnh R2 `https://pub-...r2.dev/lucid-lite/...`)
+  - `GET /api/products/ao-thun-cotton-essential` → `HTTP 200` (`4` SKU, `1` ảnh R2, `2` đánh giá)
+  - Đăng nhập HTTPS 3 tài khoản demo (`ADMIN`, `STAFF`, `CUSTOMER`) → `HTTP 200`, cookie xác thực có đủ cờ `HttpOnly; Secure; SameSite=Lax`
+  - `GET /api/admin/dashboard` (ADMIN) → `HTTP 200` (`completed_orders=50`, `net_merchandise_revenue=89,005,000`, `shipping_collected=1,500,000`, `cod_collected=90,505,000`)
+  - `GET /api/admin/users` (STAFF) → `HTTP 403` | `GET /api/admin/dashboard` (CUSTOMER) → `HTTP 403`
+  - Playwright Chromium trên `https://lucid-lite.vercel.app/` (`1440×900`): **`0` console errors, `0` warnings, `8/8` ảnh R2 render thật (`naturalWidth > 0`), `overflow: false`**.
+
+### Lưu ý & Hạn chế vận hành
+- Dự án dùng dữ liệu tổng hợp (synthetic) cho đồ án học thuật; mật khẩu 3 tài khoản demo không công khai trong repo hay tài liệu.
+- Khuyến nghị xóa 3 biến tạm `DEMO_*_PASSWORD` khỏi `.env` cục bộ trên máy sau khi đã hoàn tất kiểm thử (hệ thống chỉ lưu bcrypt hash trong `accounts.users`).
+- Trên gói Hobby, Vercel Function chạy tại `iad1` trong khi Supabase ở `eu-west-1` nên độ trễ mỗi truy vấn đầu khoảng `200–400ms` (hoàn toàn trong giới hạn `maxDuration: 30s`).
