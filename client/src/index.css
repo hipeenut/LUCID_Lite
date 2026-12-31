@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #111111;
+  --color-cream: #f6f4ef;
+  --color-canvas: #ffffff;
+  --color-alabaster: #faf9f6;
+  --color-bronze: #b49b72;
+  --color-bronze-text: #7a6037;
+  --color-muted: #666666;
+  --color-muted-strong: #525252;
+  --color-border: #e5e2dc;
+  --color-border-subtle: #eeebe5;
+  --color-danger: #991b1b;
+  --color-success: #166534;
+
+  --font-serif:
+    'Cormorant Garamond', 'Playfair Display', 'Times New Roman', 'Noto Serif', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  button,
+  a,
+  select,
+  [role='button'] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-bronze-text);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.lux-enter {
+  animation: fadeUp 320ms var(--ease-luxury) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
