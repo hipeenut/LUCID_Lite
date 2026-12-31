@@ -1,0 +1,129 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:03:09.187Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/03_views_functions.sql (sha256:f4a2fc16cb702218)
+# Execution Mode  : READ-ONLY
+# Exit Code       : 0
+# Duration        : 6653 ms
+========================================================================
+ product_id |       product_name       |           slug           | gender | category_name |    brand_name    | active_variant_count | min_price | max_price | active_stock_quantity |                               primary_image_key                               
+------------+--------------------------+--------------------------+--------+---------------+------------------+----------------------+-----------+-----------+-----------------------+-------------------------------------------------------------------------------
+          3 | Áo thun Cotton Essential | ao-thun-cotton-essential | UNISEX | Áo thun       | LUCID Essentials |                    4 |    249000 |    259000 |                   117 | lucid-lite/products/3/1798682525449-cb52cd96-d560-4055-b15d-efe586d5ea57.jpg
+          4 | Áo thun Relaxed Fit      | ao-thun-relaxed-fit      | MEN    | Áo thun       | LUCID Weekend    |                    4 |    289000 |    299000 |                   130 | lucid-lite/products/4/1798682527637-d3d8e434-61f5-4f3e-ae47-02d4a158d660.jpg
+          5 | Áo thun Ribbed           | ao-thun-ribbed           | WOMEN  | Áo thun       | LUCID Form       |                    4 |    259000 |    269000 |                   147 | lucid-lite/products/5/1798682528454-e98ca985-2465-430f-a76a-f1597a88bdff.jpg
+          6 | Áo thun Minimal Crew     | ao-thun-minimal-crew     | UNISEX | Áo thun       | LUCID Studio     |                    4 |    299000 |    309000 |                   166 | lucid-lite/products/6/1798682529482-89184b5a-07be-4b43-8652-a24ff70a0837.jpg
+          7 | Áo sơ mi Linen Classic   | ao-so-mi-linen-classic   | UNISEX | Áo sơ mi      | LUCID Essentials |                    4 |    449000 |    459000 |                   161 | lucid-lite/products/7/1798682530414-6aae5fef-6111-4d09-86c6-de86dd29e546.jpg
+          8 | Áo sơ mi Oxford          | ao-so-mi-oxford          | MEN    | Áo sơ mi      | LUCID Form       |                    4 |    489000 |    499000 |                   118 | lucid-lite/products/8/1798682531555-7586cc08-0aee-4236-ba49-a9c136e5dceb.jpg
+          9 | Áo sơ mi Soft Drape      | ao-so-mi-soft-drape      | WOMEN  | Áo sơ mi      | LUCID Studio     |                    4 |    469000 |    479000 |                   129 | lucid-lite/products/9/1798682532344-4d902a09-2095-4a2a-8012-7e7a71c9b4de.jpg
+         10 | Áo sơ mi Weekend Stripe  | ao-so-mi-weekend-stripe  | UNISEX | Áo sơ mi      | LUCID Weekend    |                    4 |    429000 |    439000 |                   149 | lucid-lite/products/10/1798682535113-dae826b9-9d56-44ff-a0ce-ff32fd6fc065.jpg
+         11 | Áo khoác Urban Light     | ao-khoac-urban-light     | UNISEX | Áo khoác      | LUCID Weekend    |                    4 |    699000 |    709000 |                   163 | lucid-lite/products/11/1798682536375-b0769663-42fc-4048-a698-2202bda3ddf9.jpg
+         12 | Áo khoác Structured      | ao-khoac-structured      | MEN    | Áo khoác      | LUCID Form       |                    4 |    899000 |    909000 |                   164 | lucid-lite/products/12/1798682541279-6a351856-e3cf-40ff-ba62-890a7ba11c14.jpg
+(10 rows)
+
+ order_id |  status   | line_count | total_quantity | subtotal | discount_amount | shipping_fee | total_amount |         completed_at          
+----------+-----------+------------+----------------+----------+-----------------+--------------+--------------+-------------------------------
+       95 | CANCELLED |          2 |              2 |  1008000 |           20000 |        30000 |      1018000 | 
+       94 | SHIPPING  |          2 |              5 |  1855000 |               0 |        30000 |      1885000 | 
+       93 | CONFIRMED |          2 |              3 |  1337000 |           50000 |        30000 |      1317000 | 
+       92 | PENDING   |          2 |              3 |  1187000 |           20000 |        30000 |      1197000 | 
+       91 | COMPLETED |          2 |              4 |  1336000 |               0 |        30000 |      1366000 | 2026-12-26 17:47:55.334019+00
+       90 | COMPLETED |          2 |              4 |  1996000 |           10000 |        30000 |      2016000 | 2026-12-25 17:47:55.33174+00
+       89 | COMPLETED |          2 |              2 |  1028000 |           50000 |        30000 |      1008000 | 2026-12-24 17:47:55.329159+00
+       88 | COMPLETED |          2 |              5 |  2535000 |               0 |        30000 |      2565000 | 2026-12-23 17:47:55.32692+00
+       87 | COMPLETED |          2 |              3 |  1837000 |               0 |        30000 |      1867000 | 2026-12-22 17:47:55.324521+00
+       86 | CANCELLED |          2 |              3 |  2227000 |           20000 |        30000 |      2237000 | 
+(10 rows)
+
+ revenue_date | completed_orders | sold_quantity | gross_merchandise_amount | discount_amount | net_merchandise_revenue | shipping_collected | cod_collected 
+--------------+------------------+---------------+--------------------------+-----------------+-------------------------+--------------------+---------------
+ 2026-12-31   |                1 |             2 |                  1258000 |           20000 |                 1238000 |              30000 |       1268000
+ 2026-12-30   |                2 |            10 |                  5610000 |               0 |                 5610000 |              60000 |       5670000
+ 2026-12-29   |                2 |             6 |                  3214000 |           50000 |                 3164000 |              60000 |       3224000
+ 2026-12-28   |                1 |             3 |                  1937000 |           20000 |                 1917000 |              30000 |       1947000
+ 2026-12-27   |                2 |             8 |                  4672000 |           50000 |                 4622000 |              60000 |       4682000
+ 2026-12-26   |                2 |             8 |                  4612000 |           20000 |                 4592000 |              60000 |       4652000
+ 2026-12-25   |                1 |             2 |                  1028000 |           50000 |                  978000 |              30000 |       1008000
+ 2026-12-24   |                2 |            10 |                  4130000 |               0 |                 4130000 |              60000 |       4190000
+ 2026-12-23   |                2 |             6 |                  3154000 |               0 |                 3154000 |              60000 |       3214000
+ 2026-12-22   |                1 |             3 |                  1397000 |           20000 |                 1377000 |              30000 |       1407000
+ 2026-12-21   |                2 |             8 |                  3632000 |           60000 |                 3572000 |              60000 |       3632000
+ 2026-12-20   |                2 |             8 |                  3572000 |               0 |                 3572000 |              60000 |       3632000
+ 2026-12-19   |                1 |             2 |                   678000 |           50000 |                  628000 |              30000 |        658000
+ 2026-12-18   |                2 |            10 |                  3610000 |               0 |                 3610000 |              60000 |       3670000
+ 2026-12-17   |                2 |             6 |                  2684000 |           50000 |                 2634000 |              60000 |       2694000
+(15 rows)
+
+ product_id |       product_name       |           slug           | sold_quantity | completed_orders | gross_merchandise_sales 
+------------+--------------------------+--------------------------+---------------+------------------+-------------------------
+          3 | Áo thun Cotton Essential | ao-thun-cotton-essential |            13 |                7 |                 3307000
+         11 | Áo khoác Urban Light     | ao-khoac-urban-light     |            12 |                6 |                 8458000
+          9 | Áo sơ mi Soft Drape      | ao-so-mi-soft-drape      |            12 |                7 |                 5698000
+         21 | Quần short Linen         | quan-short-linen         |            12 |                6 |                 4358000
+         14 | Áo khoác Cotton Work     | ao-khoac-cotton-work     |            11 |                6 |                 8289000
+         22 | Quần short Pleated       | quan-short-pleated       |            11 |                5 |                 4429000
+         19 | Quần short Cotton        | quan-short-cotton        |            11 |                6 |                 3659000
+          6 | Áo thun Minimal Crew     | ao-thun-minimal-crew     |            11 |                5 |                 3349000
+         16 | Quần dài Wide Leg        | quan-dai-wide-leg        |            10 |                5 |                 6040000
+          5 | Áo thun Ribbed           | ao-thun-ribbed           |            10 |                5 |                 2620000
+(10 rows)
+
+ variant_id |      sku       |     product_name     | color_name | size_code | stock_quantity | low_stock_threshold 
+------------+----------------+----------------------+------------+-----------+----------------+---------------------
+         98 | LITE-024-C4-S1 | Váy Structured Pleat | Xanh navy  | S         |              0 |                   5
+         99 | LITE-024-C5-S4 | Váy Structured Pleat | Nâu        | XL        |              0 |                   5
+        100 | LITE-024-C5-S1 | Váy Structured Pleat | Nâu        | S         |              0 |                   5
+         93 | LITE-023-C3-S3 | Đầm Linen Summer     | Be         | L         |              1 |                   5
+         94 | LITE-023-C3-S4 | Đầm Linen Summer     | Be         | XL        |              2 |                   5
+         95 | LITE-023-C4-S3 | Đầm Linen Summer     | Xanh navy  | L         |              3 |                   5
+         96 | LITE-023-C4-S4 | Đầm Linen Summer     | Xanh navy  | XL        |              4 |                   5
+         97 | LITE-024-C4-S4 | Váy Structured Pleat | Xanh navy  | XL        |              5 |                   5
+(8 rows)
+
+ product_id |       product_name       | category_name |    brand_name    | gender | min_price | max_price | active_stock_quantity 
+------------+--------------------------+---------------+------------------+--------+-----------+-----------+-----------------------
+          6 | Áo thun Minimal Crew     | Áo thun       | LUCID Studio     | UNISEX |    299000 |    309000 |                   166
+          5 | Áo thun Ribbed           | Áo thun       | LUCID Form       | WOMEN  |    259000 |    269000 |                   147
+          4 | Áo thun Relaxed Fit      | Áo thun       | LUCID Weekend    | MEN    |    289000 |    299000 |                   130
+          3 | Áo thun Cotton Essential | Áo thun       | LUCID Essentials | UNISEX |    249000 |    259000 |                   117
+(4 rows)
+
+ product_id | product_name | brand_name | min_price | active_stock_quantity 
+------------+--------------+------------+-----------+-----------------------
+(0 rows)
+
+            scenario            | voucher_code | test_subtotal_vnd | calculated_discount_vnd 
+--------------------------------+--------------+-------------------+-------------------------
+ ACTIVE_VOUCHER_AT_VALID_WINDOW | EXPIRED10    |            500000 |                   10000
+ ACTIVE_VOUCHER_AT_VALID_WINDOW | FUTURE30     |            500000 |                   30000
+ ACTIVE_VOUCHER_AT_VALID_WINDOW | LITE10       |            500000 |                   10000
+ ACTIVE_VOUCHER_AT_VALID_WINDOW | LITE20       |            500000 |                   20000
+ ACTIVE_VOUCHER_AT_VALID_WINDOW | LITE50       |            500000 |                   50000
+ NO_VOUCHER                     |              |            500000 |                       0
+(6 rows)
+
+          case_name           | order_id | order_item_id | order_status | owner_can_review | non_owner_can_review 
+------------------------------+----------+---------------+--------------+------------------+----------------------
+ 1_COMPLETED_UNREVIEWED       |        6 |             6 | COMPLETED    | t                | f
+ 2_COMPLETED_ALREADY_REVIEWED |        7 |             8 | COMPLETED    | f                | f
+ 3_NON_COMPLETED_ORDER        |       11 |            16 | PENDING      | f                | f
+(3 rows)
+
+     period_label      | from_date  |  to_date   | completed_orders | sold_quantity | gross_merchandise_amount | discount_amount | net_merchandise_revenue | shipping_collected | cod_collected 
+-----------------------+------------+------------+------------------+---------------+--------------------------+-----------------+-------------------------+--------------------+---------------
+ ACTUAL_DATA_RANGE     | 2026-12-02 | 2026-12-31 |               50 |           185 |                 89805000 |          800000 |                89005000 |            1500000 |      90505000
+ EMPTY_PERIOD_ZERO_ROW | 2020-01-01 | 2020-01-31 |                0 |             0 |                        0 |               0 |                       0 |                  0 |             0
+(2 rows)
+
+           metric            | raw_value | view_value | diff |   status   
+-----------------------------+-----------+------------+------+------------
+ 1. completed_orders         |        50 |         50 |    0 | RECONCILED
+ 2. sold_quantity            |       185 |        185 |    0 | RECONCILED
+ 3. gross_merchandise_amount |  89805000 |   89805000 |    0 | RECONCILED
+ 4. discount_amount          |    800000 |     800000 |    0 | RECONCILED
+ 5. net_merchandise_revenue  |  89005000 |   89005000 |    0 | RECONCILED
+ 6. shipping_collected       |   1500000 |    1500000 |    0 | RECONCILED
+ 7. cod_collected            |  90505000 |   90505000 |    0 | RECONCILED
+(7 rows)
+

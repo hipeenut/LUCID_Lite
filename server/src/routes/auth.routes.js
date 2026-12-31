@@ -5,9 +5,11 @@ import { getConfig } from '../config/env.js';
 import {
   authenticate,
   clearAuthCookie,
+  extractAuthToken,
   serializeUser,
   setAuthCookie,
   signToken,
+  verifyToken,
 } from '../middleware/auth.js';
 import { AppError } from '../utils/errors.js';
 import {
@@ -101,6 +103,34 @@ export function createAuthRouter({ db, disableRateLimit = false }) {
   router.post('/logout', (_req, res) => {
     clearAuthCookie(res);
     res.status(200).json({ ok: true });
+  });
+
+  // Clean session probe for SPA boot: returns 200 { user: null } for guests (avoids noisy 401 console errors)
+  router.get('/session', async (req, res) => {
+    const extracted = extractAuthToken(req);
+    if (!extracted) {
+      res.status(200).json({ user: null });
+      return;
+    }
+    try {
+      const payload = verifyToken(extracted.token);
+      const userRes = await db.query(
+        `SELECT user_id, email, full_name, phone, role, is_active, created_at
+         FROM accounts.users
+         WHERE user_id = $1`,
+        [String(payload.sub)],
+      );
+      const row = userRes.rows?.[0];
+      if (!row || !row.is_active) {
+        if (extracted.via === 'cookie') clearAuthCookie(res);
+        res.status(200).json({ user: null });
+        return;
+      }
+      res.status(200).json({ user: serializeUser(row) });
+    } catch {
+      if (extracted.via === 'cookie') clearAuthCookie(res);
+      res.status(200).json({ user: null });
+    }
   });
 
   router.get('/me', authenticate(db), (req, res) => {

@@ -1,0 +1,25 @@
+﻿
+> lucid-lite@1.0.0 r2:check
+> node server/scripts/r2-check.js --write-smoke
+
+=== LUCID_Lite Cloudflare R2 Check ===
+R2_ACCOUNT_ID set       : YES
+R2_ACCESS_KEY_ID set    : YES
+R2_SECRET_ACCESS_KEY set: YES
+R2_BUCKET               : lucid-lite-images
+R2_KEY_PREFIX           : lucid-lite
+R2_PUBLIC_BASE_URL set  : YES
+[OK] HeadBucket succeeded for "lucid-lite-images".
+[OK] ListObjectsV2 under "lucid-lite/" returned 5 key(s) (max 5 shown).
+  - lucid-lite/products/10/1798682535113-dae826b9-9d56-44ff-a0ce-ff32fd6fc065.jpg (150117 bytes)
+  - lucid-lite/products/11/1798682536375-b0769663-42fc-4048-a698-2202bda3ddf9.jpg (209332 bytes)
+  - lucid-lite/products/12/1798682541279-6a351856-e3cf-40ff-ba62-890a7ba11c14.jpg (476327 bytes)
+  - lucid-lite/products/13/1798682543434-3cc16434-4f00-44ad-a976-97a0f2239bae.jpg (266756 bytes)
+  - lucid-lite/products/14/1798682544410-c7f3e4a0-766b-421c-936d-a328d7a03cab.jpg (82348 bytes)
+[INFO] Running write smoke test on key "lucid-lite/_smoke/smoke-52065362-33ba-4216-9fd7-4e46802af0a3.txt"...
+[OK] PutObject succeeded.
+[OK] HeadObject succeeded (33 bytes).
+[OK] GetObject verified exact content match.
+[OK] DeleteObject cleanup issued.
+[OK] Verified smoke object was deleted.
+[PASS] Cloudflare R2 check succeeded.

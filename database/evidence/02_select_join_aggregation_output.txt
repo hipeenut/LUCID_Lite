@@ -1,0 +1,105 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:03:02.685Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/02_select_join_aggregation.sql (sha256:f63b66a030385e30)
+# Execution Mode  : READ-ONLY
+# Exit Code       : 0
+# Duration        : 6501 ms
+========================================================================
+      sku       |       product_name       | category_name |    brand_name    | color_name | size_code | selling_price_vnd | stock_quantity | stock_status 
+----------------+--------------------------+---------------+------------------+------------+-----------+-------------------+----------------+--------------
+ LITE-024-C4-S1 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Xanh navy  | S         |            499000 |              0 | HET_HANG
+ LITE-024-C5-S4 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Nâu        | XL        |            509000 |              0 | HET_HANG
+ LITE-024-C5-S1 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Nâu        | S         |            509000 |              0 | HET_HANG
+ LITE-023-C3-S3 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Be         | L         |            699000 |              1 | SAP_HET
+ LITE-023-C3-S4 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Be         | XL        |            699000 |              2 | SAP_HET
+ LITE-023-C4-S3 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Xanh navy  | L         |            709000 |              3 | SAP_HET
+ LITE-023-C4-S4 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Xanh navy  | XL        |            709000 |              4 | SAP_HET
+ LITE-024-C4-S4 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Xanh navy  | XL        |            499000 |              5 | SAP_HET
+ LITE-010-C1-S3 | Áo khoác Structured      | Áo khoác      | LUCID Form       | Đen        | L         |            909000 |             25 | CON_HANG
+ LITE-001-C1-S2 | Áo thun Cotton Essential | Áo thun       | LUCID Essentials | Đen        | M         |            249000 |             27 | CON_HANG
+ LITE-005-C1-S2 | Áo sơ mi Linen Classic   | Áo sơ mi      | LUCID Essentials | Đen        | M         |            459000 |             27 | CON_HANG
+ LITE-015-C1-S4 | Quần dài Daily Denim     | Quần dài      | LUCID Weekend    | Đen        | XL        |            659000 |             27 | CON_HANG
+ LITE-020-C1-S1 | Quần short Pleated       | Quần short    | LUCID Form       | Đen        | S         |            409000 |             27 | CON_HANG
+ LITE-006-C2-S2 | Áo sơ mi Oxford          | Áo sơ mi      | LUCID Form       | Trắng      | M         |            499000 |             28 | CON_HANG
+ LITE-011-C1-S3 | Áo khoác Cropped         | Áo khoác      | LUCID Studio     | Đen        | L         |            799000 |             28 | CON_HANG
+ LITE-016-C1-S4 | Quần dài Tapered         | Quần dài      | LUCID Essentials | Đen        | XL        |            579000 |             28 | CON_HANG
+ LITE-017-C2-S1 | Quần short Cotton        | Quần short    | LUCID Essentials | Trắng      | S         |            329000 |             28 | CON_HANG
+ LITE-001-C2-S1 | Áo thun Cotton Essential | Áo thun       | LUCID Essentials | Trắng      | S         |            259000 |             29 | CON_HANG
+ LITE-006-C1-S2 | Áo sơ mi Oxford          | Áo sơ mi      | LUCID Form       | Đen        | M         |            489000 |             29 | CON_HANG
+ LITE-011-C2-S4 | Áo khoác Cropped         | Áo khoác      | LUCID Studio     | Trắng      | XL        |            809000 |             29 | CON_HANG
+(20 rows)
+
+ category_id | category_name | active_products | active_skus | total_stock_units | avg_selling_price_vnd | inventory_retail_value_vnd 
+-------------+---------------+-----------------+-------------+-------------------+-----------------------+----------------------------
+           7 | Quần short    |               4 |          16 |               603 |                371500 |                  225197000
+           6 | Quần dài      |               4 |          16 |               596 |                599000 |                  358324000
+           5 | Áo khoác      |               4 |          16 |               578 |                791500 |                  458062000
+           3 | Áo thun       |               4 |          16 |               560 |                279000 |                  157240000
+           4 | Áo sơ mi      |               4 |          16 |               557 |                464000 |                  257103000
+           8 | Váy và đầm    |               4 |          16 |               267 |                574000 |                  145143000
+(6 rows)
+
+ brand_id |    brand_name    | total_products | total_skus | avg_sku_price_vnd | completed_units_sold | gross_completed_sales_vnd 
+----------+------------------+----------------+------------+-------------------+----------------------+---------------------------
+        4 | LUCID Studio     |              6 |         24 |            534000 |                   56 |                  27414000
+        3 | LUCID Essentials |              6 |         24 |            469000 |                   51 |                  23009000
+        5 | LUCID Form       |              6 |         24 |            520667 |                   41 |                  19789000
+        6 | LUCID Weekend    |              6 |         24 |            529000 |                   37 |                  19593000
+(4 rows)
+
+ cod_rank | order_id | line_count | total_qty | subtotal_vnd | discount_vnd | shipping_fee_vnd | total_cod_vnd | pct_of_total_cod 
+----------+----------+------------+-----------+--------------+--------------+------------------+---------------+------------------
+        1 |       10 |          2 |         5 |      3345000 |        10000 |            30000 |       3365000 |             3.72
+        2 |       61 |          2 |         4 |      3336000 |        50000 |            30000 |       3316000 |             3.66
+        3 |       34 |          2 |         5 |      3055000 |            0 |            30000 |       3085000 |             3.41
+        4 |       46 |          2 |         5 |      2995000 |            0 |            30000 |       3025000 |             3.34
+        5 |       36 |          2 |         4 |      2916000 |            0 |            30000 |       2946000 |             3.26
+        6 |       73 |          2 |         4 |      2776000 |        50000 |            30000 |       2756000 |             3.05
+        7 |       60 |          2 |         4 |      2616000 |        10000 |            30000 |       2636000 |             2.91
+        8 |       37 |          2 |         4 |      2616000 |        50000 |            30000 |       2596000 |             2.87
+        9 |       64 |          2 |         5 |      2555000 |            0 |            30000 |       2585000 |             2.86
+       10 |       88 |          2 |         5 |      2535000 |            0 |            30000 |       2565000 |             2.83
+(10 rows)
+
+  status   | order_count | pct_of_orders | sum_net_merchandise_vnd | sum_shipping_vnd | sum_cod_value_vnd | avg_cod_value_vnd 
+-----------+-------------+---------------+-------------------------+------------------+-------------------+-------------------
+ PENDING   |          10 |         11.11 |                12055000 |           300000 |          12355000 |           1235500
+ CONFIRMED |          10 |         11.11 |                17625000 |           300000 |          17925000 |           1792500
+ SHIPPING  |          10 |         11.11 |                22635000 |           300000 |          22935000 |           2293500
+ COMPLETED |          50 |         55.56 |                89005000 |          1500000 |          90505000 |           1810100
+ CANCELLED |          10 |         11.11 |                13715000 |           300000 |          14015000 |           1401500
+(5 rows)
+
+ category_name | rank_in_category | product_id |       product_name       | sold_qty | gross_sales_vnd 
+---------------+------------------+------------+--------------------------+----------+-----------------
+ Áo khoác      |                1 |         11 | Áo khoác Urban Light     |       12 |         8458000
+ Áo khoác      |                2 |         14 | Áo khoác Cotton Work     |       11 |         8289000
+ Áo sơ mi      |                1 |          9 | Áo sơ mi Soft Drape      |       12 |         5698000
+ Áo sơ mi      |                2 |          8 | Áo sơ mi Oxford          |        8 |         3962000
+ Áo thun       |                1 |          3 | Áo thun Cotton Essential |       13 |         3307000
+ Áo thun       |                2 |          6 | Áo thun Minimal Crew     |       11 |         3349000
+ Quần dài      |                1 |         16 | Quần dài Wide Leg        |       10 |         6040000
+ Quần dài      |                2 |         17 | Quần dài Daily Denim     |        7 |         4583000
+ Quần short    |                1 |         21 | Quần short Linen         |       12 |         4358000
+ Quần short    |                2 |         22 | Quần short Pleated       |       11 |         4429000
+ Váy và đầm    |                1 |         23 | Đầm Minimal Midi         |        6 |         3954000
+ Váy và đầm    |                2 |         24 | Váy Daily A-line         |        6 |         2574000
+(12 rows)
+
+         diagnostic_check          | record_count 
+-----------------------------------+--------------
+ 7a. Sản phẩm chưa có ảnh          |            0
+ 7b. Khách hàng active chưa có đơn |            1
+ 7c. Voucher chưa từng được dùng   |            3
+(3 rows)
+
+ voucher_id |    code    | discount_vnd | min_order_vnd | is_active |           starts_at           |            ends_at            
+------------+------------+--------------+---------------+-----------+-------------------------------+-------------------------------
+          5 | EXPIRED10  |        10000 |        100000 | t         | 2026-12-20 17:47:55.062029+00 | 2026-12-29 17:47:55.062029+00
+          6 | FUTURE30   |        30000 |        300000 | t         | 2027-01-04 17:47:55.062029+00 | 2027-01-29 17:47:55.062029+00
+          7 | DISABLED20 |        20000 |        200000 | f         | 2026-12-25 17:47:55.062029+00 | 2027-01-29 17:47:55.062029+00
+(3 rows)
+

@@ -1,0 +1,68 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:03:41.439Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/08_integrity_audit.sql (sha256:99e151649344df25)
+# Execution Mode  : READ-ONLY (REPEATABLE READ)
+# Exit Code       : 0
+# Duration        : 5544 ms
+========================================================================
+BEGIN
+     section      |                   item                   | actual | expected | result 
+------------------+------------------------------------------+--------+----------+--------
+ 01 Structure     | business functions                       |      4 |        4 | PASS
+ 01 Structure     | CHECK                                    |     44 |       44 | PASS
+ 01 Structure     | columns                                  |    100 |      100 | PASS
+ 01 Structure     | enabled user triggers                    |      4 |        4 | PASS
+ 01 Structure     | FK                                       |     21 |       21 | PASS
+ 01 Structure     | invalid constraints                      |      0 |        0 | PASS
+ 01 Structure     | invalid indexes                          |      0 |        0 | PASS
+ 01 Structure     | non-constraint indexes                   |      7 |        7 | PASS
+ 01 Structure     | PK                                       |     20 |       20 | PASS
+ 01 Structure     | procedures                               |      4 |        4 | PASS
+ 01 Structure     | schemas                                  |      6 |        6 | PASS
+ 01 Structure     | tables                                   |     20 |       20 | PASS
+ 01 Structure     | total indexes                            |     39 |       39 | PASS
+ 01 Structure     | trigger functions                        |      4 |        4 | PASS
+ 01 Structure     | UNIQUE                                   |     12 |       12 | PASS
+ 01 Structure     | views                                    |      5 |        5 | PASS
+ 02 Security      | backend role without elevated privileges |      1 |        1 | PASS
+ 02 Security      | frontend schema access                   |      0 |        0 | PASS
+ 02 Security      | policies                                 |     29 |       29 | PASS
+ 02 Security      | RLS enabled tables                       |     20 |       20 | PASS
+ 02 Security      | security definer routines                |      0 |        0 | PASS
+ 02 Security      | security invoker views                   |      5 |        5 | PASS
+ 03 Integrity     | empty orders                             |      0 |        0 | PASS
+ 03 Integrity     | empty posted receipts                    |      0 |        0 | PASS
+ 03 Integrity     | history timestamps out of order          |      0 |        0 | PASS
+ 03 Integrity     | history/current status mismatch          |      0 |        0 | PASS
+ 03 Integrity     | invalid history transitions              |      0 |        0 | PASS
+ 03 Integrity     | invalid order totals                     |      0 |        0 | PASS
+ 03 Integrity     | missing inventory                        |      0 |        0 | PASS
+ 03 Integrity     | negative or unreconciled inventory       |      0 |        0 | PASS
+ 03 Integrity     | order completion timestamps              |      0 |        0 | PASS
+ 03 Integrity     | review before order completion           |      0 |        0 | PASS
+ 03 Integrity     | review without completed order           |      0 |        0 | PASS
+ 04 Seed snapshot | cart item over current stock             |      0 |        0 | PASS
+ 05 Reporting     | COD total mismatch                       |      0 |        0 | PASS
+ 05 Reporting     | completed order count mismatch           |      0 |        0 | PASS
+ 05 Reporting     | net merchandise revenue mismatch         |      0 |        0 | PASS
+(37 rows)
+
+ sku_count | total_received_units | total_non_cancelled_ordered_units | expected_inventory_units | actual_inventory_units | inventory_delta | out_of_stock_skus | low_stock_skus 
+-----------+----------------------+-----------------------------------+--------------------------+------------------------+-----------------+-------------------+----------------
+        96 |                 3451 |                               290 |                     3161 |                   3161 |               0 |                 3 |              5
+(1 row)
+
+ total_orders | pending_orders | confirmed_orders | shipping_orders | completed_orders | cancelled_orders | history_rows | total_reviews | avg_rating 
+--------------+----------------+------------------+-----------------+------------------+------------------+--------------+---------------+------------
+           90 |             10 |               10 |              10 |               50 |               10 |          285 |            25 |       4.52
+(1 row)
+
+ completed_orders | sold_units | gross_merchandise_vnd | discount_vnd | net_merchandise_revenue_vnd | shipping_collected_vnd | total_cod_collected_vnd 
+------------------+------------+-----------------------+--------------+-----------------------------+------------------------+-------------------------
+               50 |        185 |              89805000 |       800000 |                    89005000 |                1500000 |                90505000
+(1 row)
+
+COMMIT

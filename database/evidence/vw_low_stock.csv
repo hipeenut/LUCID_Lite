@@ -1,0 +1,9 @@
+variant_id,sku,product_id,product_name,color_name,size_code,stock_quantity,low_stock_threshold
+98,LITE-024-C4-S1,26,Váy Structured Pleat,Xanh navy,S,0,5
+99,LITE-024-C5-S4,26,Váy Structured Pleat,Nâu,XL,0,5
+100,LITE-024-C5-S1,26,Váy Structured Pleat,Nâu,S,0,5
+93,LITE-023-C3-S3,25,Đầm Linen Summer,Be,L,1,5
+94,LITE-023-C3-S4,25,Đầm Linen Summer,Be,XL,2,5
+95,LITE-023-C4-S3,25,Đầm Linen Summer,Xanh navy,L,3,5
+96,LITE-023-C4-S4,25,Đầm Linen Summer,Xanh navy,XL,4,5
+97,LITE-024-C4-S4,26,Váy Structured Pleat,Xanh navy,XL,5,5

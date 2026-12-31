@@ -93,6 +93,9 @@ export async function apiFetch(path, { method = 'GET', body, formData, signal } 
 }
 
 export const authApi = {
+  session(signal) {
+    return apiFetch('/api/auth/session', { signal });
+  },
   me(signal) {
     return apiFetch('/api/auth/me', { signal });
   },

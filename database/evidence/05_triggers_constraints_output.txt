@@ -1,0 +1,35 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:03:26.261Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/05_triggers_constraints.sql (sha256:6441abfed96878a1)
+# Execution Mode  : TRANSACTION ROLLBACK
+# Exit Code       : 0
+# Duration        : 3708 ms
+========================================================================
+BEGIN
+DO
+ tc_id |       target_object       |                              result_summary                               
+-------+---------------------------+---------------------------------------------------------------------------
+ T01   | trg_init_inventory        | PASS (2/2 SKU mới tự có inventory = 0)
+ T02   | trg_protect_receipt_items | PASS (Phiếu DRAFT cho INSERT/UPDATE/DELETE dòng)
+ T03   | trg_protect_receipt_items | PASS (55000: chặn INSERT vào phiếu POSTED)
+ T04   | trg_protect_receipt_items | PASS (55000: chặn UPDATE dòng phiếu POSTED)
+ T05   | trg_protect_receipt_items | PASS (55000: chặn DELETE dòng phiếu POSTED)
+ T06   | trg_order_status_history  | PASS (55000: đơn mới bắt buộc khởi tạo ở PENDING)
+ T07   | trg_order_status_history  | PASS (Checkout tự sinh đúng 1 dòng NULL -> PENDING)
+ T08   | trg_validate_review       | PASS (55000: chặn review khi đơn chưa COMPLETED)
+ T09   | trg_order_status_history  | PASS (Đủ 4 mốc PENDING->CONFIRMED->SHIPPING->COMPLETED; bỏ qua no-op)
+ T10   | trg_validate_review + PK  | PASS (Tạo/sửa review OK; chặn review trùng bằng PK 23505)
+ T11   | trg_validate_review / ACL | PASS (42501: column GRANT chặn đổi order_item_id ở lớp ACL trước trigger)
+ T12   | CHECK users.email         | PASS (23514: ck_users_email_normalized chặn email chưa lower/trim)
+ T13   | CHECK colors.hex_code     | PASS (23514: CHECK regex #RRGGBB chặn mã màu sai)
+ T14   | CHECK selling_price > 0   | PASS (23514: CHECK selling_price > 0 chặn giá <= 0)
+ T15   | CHECK voucher & order     | PASS (23514: chặn ends_at<=starts_at & discount>0 khi voucher NULL)
+ T16   | UNIQUE category & variant | PASS (23505: chặn trùng tên danh mục & trùng tổ hợp product/color/size)
+ T17   | FK NO ACTION              | PASS (23503: FK NO ACTION ngăn xóa danh mục đang có sản phẩm)
+ T18   | GENERATED ALWAYS IDENTITY | PASS (428C9: GENERATED ALWAYS chỉ chấp nhận UPDATE ... = DEFAULT)
+(18 rows)
+
+ROLLBACK

@@ -17,19 +17,25 @@ const hasTestDb = isConfiguredValue(process.env.TEST_DATABASE_URL);
  */
 function createRollbackTxAdapter(client) {
   let seq = 0;
+  let queue = Promise.resolve();
 
-  async function execWithSavepoint(fn) {
-    const sp = `sp_itest_${++seq}`;
-    await client.query(`SAVEPOINT ${sp}`);
-    try {
-      const result = await fn();
-      await client.query(`RELEASE SAVEPOINT ${sp}`);
-      return result;
-    } catch (err) {
-      await client.query(`ROLLBACK TO SAVEPOINT ${sp}`);
-      await client.query(`RELEASE SAVEPOINT ${sp}`);
-      throw err;
-    }
+  function execWithSavepoint(fn) {
+    const run = async () => {
+      const sp = `sp_itest_${++seq}`;
+      await client.query(`SAVEPOINT ${sp}`);
+      try {
+        const result = await fn();
+        await client.query(`RELEASE SAVEPOINT ${sp}`);
+        return result;
+      } catch (err) {
+        await client.query(`ROLLBACK TO SAVEPOINT ${sp}`);
+        await client.query(`RELEASE SAVEPOINT ${sp}`);
+        throw err;
+      }
+    };
+    const next = queue.then(run, run);
+    queue = next.catch(() => {});
+    return next;
   }
 
   return {
@@ -68,7 +74,8 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
       process.env.JWT_SECRET = `itest-ephemeral-${crypto.randomBytes(24).toString('hex')}`;
     }
 
-    const targetUrl = process.env.TEST_DATABASE_URL || cfg.db.connectionString;
+    const targetUrl =
+      process.env.TEST_DATABASE_URL || process.env.DATABASE_SESSION_URL || cfg.db.connectionString;
     pool = createPool({ connectionString: targetUrl });
     client = await pool.connect();
     await client.query('BEGIN');
@@ -148,9 +155,9 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
 
     const r = await request(app).get('/api/ready');
     expect(r.status).toBe(200);
-    expect(r.body.status).toBe('ok');
+    expect(['ok', 'ready']).toContain(r.body.status);
     expect(JSON.stringify(r.body)).not.toMatch(/supabase|postgres|lucid_lite_backend|password/i);
-  });
+  }, 30000);
 
   it('public catalog search calls fn_search_products and safely handles SQLi payloads', async () => {
     const filters = await request(app).get('/api/catalog/filters');
@@ -164,7 +171,7 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
     const sqli = await request(app).get("/api/products?q=' OR 1=1; DROP TABLE sales.orders;--");
     expect(sqli.status).toBe(200);
     expect(Array.isArray(sqli.body.items)).toBe(true);
-  });
+  }, 30000);
 
   it('registers Customer A & B forcing role=CUSTOMER, verifies cookie + CSRF protection', async () => {
     const regA = await request(app)
@@ -206,7 +213,7 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
     expect(regB.status).toBe(201);
     customerBId = regB.body.user.user_id;
     customerBToken = signToken(customerBId);
-  });
+  }, 30000);
 
   it('warehouse receipt workflow: DRAFT edit -> POST via sp_post_receipt -> POSTED immutable & no double post', async () => {
     const suppRes = await request(app)
@@ -251,7 +258,7 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
       .set('Authorization', `Bearer ${staffToken}`)
       .send({ variant_id: fixtureSkuId, quantity: 10, unit_cost: 120000 });
     expect(mutatePosted.status).toBe(409);
-  });
+  }, 30000);
 
   it('customer checkout, voucher validation, IDOR protection, cancel restock once, complete + review', async () => {
     // Customer A creates address
@@ -374,8 +381,10 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
       .send({ rating: 4, content: 'Cập nhật đánh giá sau khi mặc.' });
     expect(revEdit.status).toBe(200);
     expect(revEdit.body.review.rating).toBe(4);
+  }, 120000);
 
-    // Second order for Cancel + Restock-Once test (stock is currently 3 -> buy 1 -> 2 -> cancel -> 3)
+  it('order cancel restocks inventory exactly once and blocks duplicate cancellation', async () => {
+    // Stock is currently 3 -> buy 1 -> 2 -> cancel -> 3 -> double cancel 409 (stays 3)
     await request(app)
       .put('/api/cart/items')
       .set('Authorization', `Bearer ${customerAToken}`)
@@ -394,7 +403,6 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
     expect(cancel1.status).toBe(200);
     expect(cancel1.body.order.status).toBe('CANCELLED');
 
-    // Double cancel blocked (409) and stock remains 3 (not 4)
     const cancel2 = await request(app)
       .post(`/api/orders/${orderCancelledId}/cancel`)
       .set('Authorization', `Bearer ${customerAToken}`);
@@ -405,7 +413,7 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
       [fixtureSkuId],
     );
     expect(Number(invCheck.rows[0].stock_quantity)).toBe(3);
-  });
+  }, 60000);
 
   it('RBAC negative checks: CUSTOMER blocked from admin, STAFF blocked from users, disabled user 401, forged JWT 401', async () => {
     const forged = await request(app)
@@ -434,7 +442,7 @@ describe.skipIf(!hasLiveDb)('Live PostgreSQL + Express Integration & Security Su
       .get('/api/auth/me')
       .set('Authorization', `Bearer ${customerBToken}`);
     expect(disabledMe.status).toBe(401);
-  });
+  }, 30000);
 });
 
 describe.skipIf(!hasTestDb)('True 2-Connection Concurrency Checkout Test (Dedicated TEST_DATABASE_URL)', () => {

@@ -1,0 +1,25 @@
+product_id,product_name,slug,gender,is_active,category_name,brand_name,active_variant_count,min_price,max_price,active_stock_quantity,has_image
+3,Áo thun Cotton Essential,ao-thun-cotton-essential,UNISEX,t,Áo thun,LUCID Essentials,4,249000,259000,117,t
+4,Áo thun Relaxed Fit,ao-thun-relaxed-fit,MEN,t,Áo thun,LUCID Weekend,4,289000,299000,130,t
+5,Áo thun Ribbed,ao-thun-ribbed,WOMEN,t,Áo thun,LUCID Form,4,259000,269000,147,t
+6,Áo thun Minimal Crew,ao-thun-minimal-crew,UNISEX,t,Áo thun,LUCID Studio,4,299000,309000,166,t
+7,Áo sơ mi Linen Classic,ao-so-mi-linen-classic,UNISEX,t,Áo sơ mi,LUCID Essentials,4,449000,459000,161,t
+8,Áo sơ mi Oxford,ao-so-mi-oxford,MEN,t,Áo sơ mi,LUCID Form,4,489000,499000,118,t
+9,Áo sơ mi Soft Drape,ao-so-mi-soft-drape,WOMEN,t,Áo sơ mi,LUCID Studio,4,469000,479000,129,t
+10,Áo sơ mi Weekend Stripe,ao-so-mi-weekend-stripe,UNISEX,t,Áo sơ mi,LUCID Weekend,4,429000,439000,149,t
+11,Áo khoác Urban Light,ao-khoac-urban-light,UNISEX,t,Áo khoác,LUCID Weekend,4,699000,709000,163,t
+12,Áo khoác Structured,ao-khoac-structured,MEN,t,Áo khoác,LUCID Form,4,899000,909000,164,t
+13,Áo khoác Cropped,ao-khoac-cropped,WOMEN,t,Áo khoác,LUCID Studio,4,799000,809000,117,t
+14,Áo khoác Cotton Work,ao-khoac-cotton-work,UNISEX,t,Áo khoác,LUCID Essentials,4,749000,759000,134,t
+15,Quần dài Straight Chino,quan-dai-straight-chino,MEN,t,Quần dài,LUCID Form,4,549000,559000,149,t
+16,Quần dài Wide Leg,quan-dai-wide-leg,WOMEN,t,Quần dài,LUCID Studio,4,599000,609000,162,t
+17,Quần dài Daily Denim,quan-dai-daily-denim,UNISEX,t,Quần dài,LUCID Weekend,4,649000,659000,164,t
+18,Quần dài Tapered,quan-dai-tapered,MEN,t,Quần dài,LUCID Essentials,4,579000,589000,121,t
+19,Quần short Cotton,quan-short-cotton,UNISEX,t,Quần short,LUCID Essentials,4,329000,339000,129,t
+20,Quần short Utility,quan-short-utility,MEN,t,Quần short,LUCID Weekend,4,379000,389000,153,t
+21,Quần short Linen,quan-short-linen,WOMEN,t,Quần short,LUCID Studio,4,359000,369000,159,t
+22,Quần short Pleated,quan-short-pleated,UNISEX,t,Quần short,LUCID Form,4,399000,409000,162,t
+23,Đầm Minimal Midi,dam-minimal-midi,WOMEN,t,Váy và đầm,LUCID Studio,4,649000,659000,119,t
+24,Váy Daily A-line,vay-daily-a-line,WOMEN,t,Váy và đầm,LUCID Essentials,4,429000,439000,133,t
+25,Đầm Linen Summer,dam-linen-summer,WOMEN,t,Váy và đầm,LUCID Weekend,4,699000,709000,10,t
+26,Váy Structured Pleat,vay-structured-pleat,WOMEN,t,Váy và đầm,LUCID Form,4,499000,509000,5,t

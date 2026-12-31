@@ -1,0 +1,22 @@
+﻿
+> lucid-lite@1.0.0 db:check
+> node server/scripts/db-check.js
+
+=== LUCID_Lite Database Connectivity Check ===
+DATABASE_URL configured : YES
+DB_SSL_MODE             : verify-full
+DB_SSL_CA_PATH set      : YES
+DB_SSL_CA_CERT set      : NO
+Connected database      : postgres
+Connected user          : lucid_lite_backend
+PostgreSQL version      : PostgreSQL 17.12 on aarch64-unknown-linux-gnu
+[OK] Connected using least-privilege role lucid_lite_backend.
+Business base tables    : 20 (expected 20)
+  - accounts: 2
+  - catalog: 7
+  - marketing: 1
+  - sales: 6
+  - warehouse: 4
+Reporting views         : 5 (expected 5)
+fn_search_products(1)   : OK (1 row returned, sample="vay-structured-pleat")
+[PASS] Database check succeeded.

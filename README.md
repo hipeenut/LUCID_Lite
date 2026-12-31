@@ -95,8 +95,21 @@ npm run build             # Build production bundle (client/dist)
 - **Tài liệu hướng dẫn chi tiết:**
   - [Cài đặt PostgreSQL 17 & pgAdmin 4](docs/TOOLS_SETUP.md)
   - [Cẩm nang vấn đáp SQL (ERD, Data Dictionary 20 bảng, chứng minh 3NF, 18 Q&A)](docs/SQL_DEFENSE_GUIDE.md)
-  - [Chỉ mục bằng chứng thực thi SQL](database/evidence/EVIDENCE_INDEX.md)
+  - [Chỉ mục bằng chứng thực thi SQL (`psql 17.12`, 8/8 PASS + 4 CSV)](database/evidence/EVIDENCE_INDEX.md)
   - [Hợp đồng API & Ma trận phân quyền](docs/API_CONTRACT.md)
+  - [Nguồn ảnh sản phẩm & bản quyền Unsplash](docs/IMAGE_ATTRIBUTION.md)
   - [Báo cáo kiểm nối MCP & dịch vụ](docs/MCP_CONNECTION_REPORT.md)
-  - [Báo cáo kiểm thử](docs/TEST_REPORT.md)
+  - [Báo cáo kiểm thử toàn hệ thống](docs/TEST_REPORT.md)
   - [Báo cáo triển khai Vercel & GitHub](docs/DEPLOYMENT.md)
+
+---
+
+## 6. Ảnh chụp giao diện thực tế (đã kiểm duyệt bảo mật)
+
+| Trang chủ (Desktop 1440px) | Danh sách sản phẩm & Bộ lọc (Ảnh R2 thật) |
+|---|---|
+| ![Home Desktop](docs/screenshots/01-home-desktop.png) | ![Products Desktop](docs/screenshots/02-products-desktop.png) |
+
+| Chi tiết sản phẩm (Màu/Size/SKU/Tồn kho) | Giao diện di động (Mobile 375px) |
+|---|---|
+| ![Product Detail](docs/screenshots/03-product-detail.png) | ![Home Mobile](docs/screenshots/04-home-mobile.png) |

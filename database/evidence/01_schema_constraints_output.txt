@@ -1,0 +1,166 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:02:57.089Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/01_schema_constraints.sql (sha256:dceb84cf98bf42a0)
+# Execution Mode  : READ-ONLY
+# Exit Code       : 0
+# Duration        : 5593 ms
+========================================================================
+   category   |               object_type               | actual_count | expected_count | status 
+--------------+-----------------------------------------+--------------+----------------+--------
+ 1. Kiến trúc | Bảng vật lý (BASE TABLE)                |           20 |             20 | MATCH
+ 1. Kiến trúc | Schema nghiệp vụ                        |            6 |              6 | MATCH
+ 1. Kiến trúc | Tổng số cột                             |          100 |            100 | MATCH
+ 2. Ràng buộc | Duy nhất (UNIQUE)                       |           12 |             12 | MATCH
+ 2. Ràng buộc | Khóa chính (PRIMARY KEY)                |           20 |             20 | MATCH
+ 2. Ràng buộc | Khóa ngoại (FOREIGN KEY)                |           21 |             21 | MATCH
+ 2. Ràng buộc | Kiểm tra miền giá trị (CHECK)           |           44 |             44 | MATCH
+ 3. Bảo mật   | Bảng bật Row-Level Security (RLS)       |           20 |             20 | MATCH
+ 3. Bảo mật   | RLS Policy cho backend                  |           29 |             29 | MATCH
+ 4. Chỉ mục   | Chỉ mục B-tree tùy biến (custom)        |            7 |              7 | MATCH
+ 4. Chỉ mục   | Chỉ mục từ PK/UNIQUE                    |           32 |             32 | MATCH
+ 4. Chỉ mục   | Tổng chỉ mục (32 constraint + 7 custom) |           39 |             39 | MATCH
+ 5. Lập trình | Business Function (SECURITY INVOKER)    |            4 |              4 | MATCH
+ 5. Lập trình | Reporting View (security_invoker)       |            5 |              5 | MATCH
+ 5. Lập trình | Stored Procedure (SECURITY INVOKER)     |            4 |              4 | MATCH
+ 5. Lập trình | Trigger đang kích hoạt (enabled)        |            4 |              4 | MATCH
+ 5. Lập trình | Trigger Function                        |            4 |              4 | MATCH
+(17 rows)
+
+ schema_name | table_count | view_count | business_fn_count | procedure_count 
+-------------+-------------+------------+-------------------+-----------------
+ accounts    |           2 |          0 |                 0 |               0
+ catalog     |           7 |          0 |                 1 |               0
+ marketing   |           1 |          0 |                 1 |               0
+ reporting   |           0 |          5 |                 1 |               0
+ sales       |           6 |          0 |                 1 |               3
+ warehouse   |           4 |          0 |                 0 |               1
+(6 rows)
+
+ schema_name |      table_name      | col_count | pk_cnt | fk_cnt | uq_cnt | ck_cnt | rls_enabled | policy_cnt 
+-------------+----------------------+-----------+--------+--------+--------+--------+-------------+------------
+ accounts    | addresses            |         5 |      1 |      1 |      0 |      3 | t           |          1
+ accounts    | users                |         8 |      1 |      0 |      1 |      4 | t           |          1
+ catalog     | brands               |         2 |      1 |      0 |      1 |      1 | t           |          1
+ catalog     | categories           |         2 |      1 |      0 |      1 |      1 | t           |          1
+ catalog     | colors               |         3 |      1 |      0 |      1 |      2 | t           |          1
+ catalog     | product_images       |         5 |      1 |      1 |      1 |      2 | t           |          1
+ catalog     | product_variants     |         7 |      1 |      3 |      2 |      2 | t           |          1
+ catalog     | products             |         9 |      1 |      2 |      1 |      3 | t           |          1
+ catalog     | sizes                |         2 |      1 |      0 |      1 |      1 | t           |          1
+ marketing   | vouchers             |         7 |      1 |      0 |      1 |      4 | t           |          1
+ sales       | cart_items           |         3 |      1 |      2 |      0 |      1 | t           |          1
+ sales       | carts                |         3 |      1 |      1 |      1 |      0 | t           |          3
+ sales       | order_items          |         5 |      1 |      2 |      1 |      2 | t           |          3
+ sales       | order_status_history |         5 |      1 |      1 |      0 |      3 | t           |          1
+ sales       | orders               |        11 |      1 |      2 |      0 |      8 | t           |          1
+ sales       | reviews              |         4 |      1 |      1 |      0 |      1 | t           |          1
+ warehouse   | inventory            |         2 |      1 |      1 |      0 |      1 | t           |          3
+ warehouse   | stock_receipt_items  |         4 |      1 |      2 |      0 |      2 | t           |          1
+ warehouse   | stock_receipts       |         7 |      1 |      2 |      0 |      2 | t           |          4
+ warehouse   | suppliers            |         6 |      1 |      0 |      0 |      1 | t           |          1
+(20 rows)
+
+          child_table          |               fk_name               |                              fk_definition                               
+-------------------------------+-------------------------------------+--------------------------------------------------------------------------
+ accounts.addresses            | addresses_user_id_fkey              | FOREIGN KEY (user_id) REFERENCES accounts.users(user_id)
+ catalog.product_images        | product_images_product_id_fkey      | FOREIGN KEY (product_id) REFERENCES catalog.products(product_id)
+ catalog.product_variants      | product_variants_color_id_fkey      | FOREIGN KEY (color_id) REFERENCES catalog.colors(color_id)
+ catalog.product_variants      | product_variants_product_id_fkey    | FOREIGN KEY (product_id) REFERENCES catalog.products(product_id)
+ catalog.product_variants      | product_variants_size_id_fkey       | FOREIGN KEY (size_id) REFERENCES catalog.sizes(size_id)
+ catalog.products              | products_brand_id_fkey              | FOREIGN KEY (brand_id) REFERENCES catalog.brands(brand_id)
+ catalog.products              | products_category_id_fkey           | FOREIGN KEY (category_id) REFERENCES catalog.categories(category_id)
+ sales.cart_items              | cart_items_cart_id_fkey             | FOREIGN KEY (cart_id) REFERENCES sales.carts(cart_id) ON DELETE CASCADE
+ sales.cart_items              | cart_items_variant_id_fkey          | FOREIGN KEY (variant_id) REFERENCES catalog.product_variants(variant_id)
+ sales.carts                   | carts_user_id_fkey                  | FOREIGN KEY (user_id) REFERENCES accounts.users(user_id)
+ sales.order_items             | order_items_order_id_fkey           | FOREIGN KEY (order_id) REFERENCES sales.orders(order_id)
+ sales.order_items             | order_items_variant_id_fkey         | FOREIGN KEY (variant_id) REFERENCES catalog.product_variants(variant_id)
+ sales.order_status_history    | order_status_history_order_id_fkey  | FOREIGN KEY (order_id) REFERENCES sales.orders(order_id)
+ sales.orders                  | orders_user_id_fkey                 | FOREIGN KEY (user_id) REFERENCES accounts.users(user_id)
+ sales.orders                  | orders_voucher_id_fkey              | FOREIGN KEY (voucher_id) REFERENCES marketing.vouchers(voucher_id)
+ sales.reviews                 | reviews_order_item_id_fkey          | FOREIGN KEY (order_item_id) REFERENCES sales.order_items(order_item_id)
+ warehouse.inventory           | inventory_variant_id_fkey           | FOREIGN KEY (variant_id) REFERENCES catalog.product_variants(variant_id)
+ warehouse.stock_receipt_items | stock_receipt_items_receipt_id_fkey | FOREIGN KEY (receipt_id) REFERENCES warehouse.stock_receipts(receipt_id)
+ warehouse.stock_receipt_items | stock_receipt_items_variant_id_fkey | FOREIGN KEY (variant_id) REFERENCES catalog.product_variants(variant_id)
+ warehouse.stock_receipts      | stock_receipts_created_by_fkey      | FOREIGN KEY (created_by) REFERENCES accounts.users(user_id)
+ warehouse.stock_receipts      | stock_receipts_supplier_id_fkey     | FOREIGN KEY (supplier_id) REFERENCES warehouse.suppliers(supplier_id)
+(21 rows)
+
+ schema_name |      table_name      |               index_name               | index_origin | is_valid |                                                              index_definition                                                              
+-------------+----------------------+----------------------------------------+--------------+----------+--------------------------------------------------------------------------------------------------------------------------------------------
+ accounts    | addresses            | idx_addresses_user                     | CUSTOM_BTREE | t        | CREATE INDEX idx_addresses_user ON accounts.addresses USING btree (user_id)
+ catalog     | products             | idx_products_brand_product             | CUSTOM_BTREE | t        | CREATE INDEX idx_products_brand_product ON catalog.products USING btree (brand_id, product_id DESC)
+ catalog     | products             | idx_products_category_product          | CUSTOM_BTREE | t        | CREATE INDEX idx_products_category_product ON catalog.products USING btree (category_id, product_id DESC)
+ sales       | order_status_history | idx_order_status_history_order_created | CUSTOM_BTREE | t        | CREATE INDEX idx_order_status_history_order_created ON sales.order_status_history USING btree (order_id, created_at DESC, history_id DESC)
+ sales       | orders               | idx_orders_status_created              | CUSTOM_BTREE | t        | CREATE INDEX idx_orders_status_created ON sales.orders USING btree (status, created_at DESC, order_id DESC)
+ sales       | orders               | idx_orders_user_created                | CUSTOM_BTREE | t        | CREATE INDEX idx_orders_user_created ON sales.orders USING btree (user_id, created_at DESC, order_id DESC)
+ warehouse   | stock_receipts       | idx_stock_receipts_supplier_created    | CUSTOM_BTREE | t        | CREATE INDEX idx_stock_receipts_supplier_created ON warehouse.stock_receipts USING btree (supplier_id, created_at DESC, receipt_id DESC)
+ accounts    | addresses            | addresses_pkey                         | PK           | t        | CREATE UNIQUE INDEX addresses_pkey ON accounts.addresses USING btree (address_id)
+ accounts    | users                | users_pkey                             | PK           | t        | CREATE UNIQUE INDEX users_pkey ON accounts.users USING btree (user_id)
+ catalog     | brands               | brands_pkey                            | PK           | t        | CREATE UNIQUE INDEX brands_pkey ON catalog.brands USING btree (brand_id)
+ catalog     | categories           | categories_pkey                        | PK           | t        | CREATE UNIQUE INDEX categories_pkey ON catalog.categories USING btree (category_id)
+ catalog     | colors               | colors_pkey                            | PK           | t        | CREATE UNIQUE INDEX colors_pkey ON catalog.colors USING btree (color_id)
+ catalog     | product_images       | product_images_pkey                    | PK           | t        | CREATE UNIQUE INDEX product_images_pkey ON catalog.product_images USING btree (image_id)
+ catalog     | product_variants     | product_variants_pkey                  | PK           | t        | CREATE UNIQUE INDEX product_variants_pkey ON catalog.product_variants USING btree (variant_id)
+ catalog     | products             | products_pkey                          | PK           | t        | CREATE UNIQUE INDEX products_pkey ON catalog.products USING btree (product_id)
+ catalog     | sizes                | sizes_pkey                             | PK           | t        | CREATE UNIQUE INDEX sizes_pkey ON catalog.sizes USING btree (size_id)
+ marketing   | vouchers             | vouchers_pkey                          | PK           | t        | CREATE UNIQUE INDEX vouchers_pkey ON marketing.vouchers USING btree (voucher_id)
+ sales       | cart_items           | cart_items_pkey                        | PK           | t        | CREATE UNIQUE INDEX cart_items_pkey ON sales.cart_items USING btree (cart_id, variant_id)
+ sales       | carts                | carts_pkey                             | PK           | t        | CREATE UNIQUE INDEX carts_pkey ON sales.carts USING btree (cart_id)
+ sales       | order_items          | order_items_pkey                       | PK           | t        | CREATE UNIQUE INDEX order_items_pkey ON sales.order_items USING btree (order_item_id)
+ sales       | order_status_history | order_status_history_pkey              | PK           | t        | CREATE UNIQUE INDEX order_status_history_pkey ON sales.order_status_history USING btree (history_id)
+ sales       | orders               | orders_pkey                            | PK           | t        | CREATE UNIQUE INDEX orders_pkey ON sales.orders USING btree (order_id)
+ sales       | reviews              | reviews_pkey                           | PK           | t        | CREATE UNIQUE INDEX reviews_pkey ON sales.reviews USING btree (order_item_id)
+ warehouse   | inventory            | inventory_pkey                         | PK           | t        | CREATE UNIQUE INDEX inventory_pkey ON warehouse.inventory USING btree (variant_id)
+ warehouse   | stock_receipt_items  | stock_receipt_items_pkey               | PK           | t        | CREATE UNIQUE INDEX stock_receipt_items_pkey ON warehouse.stock_receipt_items USING btree (receipt_id, variant_id)
+ warehouse   | stock_receipts       | stock_receipts_pkey                    | PK           | t        | CREATE UNIQUE INDEX stock_receipts_pkey ON warehouse.stock_receipts USING btree (receipt_id)
+ warehouse   | suppliers            | suppliers_pkey                         | PK           | t        | CREATE UNIQUE INDEX suppliers_pkey ON warehouse.suppliers USING btree (supplier_id)
+ accounts    | users                | users_email_key                        | UNIQUE       | t        | CREATE UNIQUE INDEX users_email_key ON accounts.users USING btree (email)
+ catalog     | brands               | brands_name_key                        | UNIQUE       | t        | CREATE UNIQUE INDEX brands_name_key ON catalog.brands USING btree (name)
+ catalog     | categories           | categories_name_key                    | UNIQUE       | t        | CREATE UNIQUE INDEX categories_name_key ON catalog.categories USING btree (name)
+ catalog     | colors               | colors_name_key                        | UNIQUE       | t        | CREATE UNIQUE INDEX colors_name_key ON catalog.colors USING btree (name)
+ catalog     | product_images       | uq_product_image_object                | UNIQUE       | t        | CREATE UNIQUE INDEX uq_product_image_object ON catalog.product_images USING btree (product_id, object_key)
+ catalog     | product_variants     | product_variants_sku_key               | UNIQUE       | t        | CREATE UNIQUE INDEX product_variants_sku_key ON catalog.product_variants USING btree (sku)
+ catalog     | product_variants     | uq_variant_product_color_size          | UNIQUE       | t        | CREATE UNIQUE INDEX uq_variant_product_color_size ON catalog.product_variants USING btree (product_id, color_id, size_id)
+ catalog     | products             | products_slug_key                      | UNIQUE       | t        | CREATE UNIQUE INDEX products_slug_key ON catalog.products USING btree (slug)
+ catalog     | sizes                | sizes_size_code_key                    | UNIQUE       | t        | CREATE UNIQUE INDEX sizes_size_code_key ON catalog.sizes USING btree (size_code)
+ marketing   | vouchers             | vouchers_code_key                      | UNIQUE       | t        | CREATE UNIQUE INDEX vouchers_code_key ON marketing.vouchers USING btree (code)
+ sales       | carts                | carts_user_id_key                      | UNIQUE       | t        | CREATE UNIQUE INDEX carts_user_id_key ON sales.carts USING btree (user_id)
+ sales       | order_items          | uq_order_variant                       | UNIQUE       | t        | CREATE UNIQUE INDEX uq_order_variant ON sales.order_items USING btree (order_id, variant_id)
+(39 rows)
+
+ schema_name |         routine_name         |   routine_type    |                                               identity_args                                               | is_security_definer | volatility 
+-------------+------------------------------+-------------------+-----------------------------------------------------------------------------------------------------------+---------------------+------------
+ catalog     | fn_search_products           | BUSINESS_FUNCTION | p_keyword text, p_category_id bigint, p_brand_id bigint, p_gender text, p_limit integer, p_offset integer | f                   | s
+ marketing   | fn_voucher_discount          | BUSINESS_FUNCTION | p_voucher_id bigint, p_subtotal numeric, p_at timestamp with time zone                                    | f                   | s
+ reporting   | fn_revenue_summary           | BUSINESS_FUNCTION | p_from date, p_to date                                                                                    | f                   | s
+ sales       | fn_can_review                | BUSINESS_FUNCTION | p_user_id bigint, p_order_item_id bigint                                                                  | f                   | s
+ sales       | sp_change_order_status       | PROCEDURE         | IN p_actor_id bigint, IN p_order_id bigint, IN p_new_status text                                          | f                   | v
+ sales       | sp_checkout                  | PROCEDURE         | IN p_user_id bigint, IN p_address_id bigint, IN p_voucher_code text, INOUT p_order_id bigint              | f                   | v
+ sales       | sp_upsert_cart_item          | PROCEDURE         | IN p_user_id bigint, IN p_variant_id bigint, IN p_quantity integer                                        | f                   | v
+ warehouse   | sp_post_receipt              | PROCEDURE         | IN p_actor_id bigint, IN p_receipt_id bigint                                                              | f                   | v
+ sales       | fn_trg_order_status_history  | TRIGGER_FUNCTION  |                                                                                                           | f                   | v
+ sales       | fn_trg_validate_review       | TRIGGER_FUNCTION  |                                                                                                           | f                   | v
+ warehouse   | fn_trg_init_inventory        | TRIGGER_FUNCTION  |                                                                                                           | f                   | v
+ warehouse   | fn_trg_protect_receipt_items | TRIGGER_FUNCTION  |                                                                                                           | f                   | v
+(12 rows)
+
+         target_table          |       trigger_name        | enabled_mode |            trigger_function            
+-------------------------------+---------------------------+--------------+----------------------------------------
+ catalog.product_variants      | trg_init_inventory        | O            | warehouse.fn_trg_init_inventory
+ sales.orders                  | trg_order_status_history  | O            | sales.fn_trg_order_status_history
+ sales.reviews                 | trg_validate_review       | O            | sales.fn_trg_validate_review
+ warehouse.stock_receipt_items | trg_protect_receipt_items | O            | warehouse.fn_trg_protect_receipt_items
+(4 rows)
+
+ schema_name |        view_name         |      view_options       
+-------------+--------------------------+-------------------------
+ reporting   | vw_best_selling_products | {security_invoker=true}
+ reporting   | vw_daily_revenue         | {security_invoker=true}
+ reporting   | vw_low_stock             | {security_invoker=true}
+ reporting   | vw_order_totals          | {security_invoker=true}
+ reporting   | vw_product_summary       | {security_invoker=true}
+(5 rows)
+

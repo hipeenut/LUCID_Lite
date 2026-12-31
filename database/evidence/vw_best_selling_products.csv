@@ -1,0 +1,23 @@
+product_id,product_name,slug,sold_quantity,completed_orders,gross_merchandise_sales
+3,Áo thun Cotton Essential,ao-thun-cotton-essential,13,7,3307000
+9,Áo sơ mi Soft Drape,ao-so-mi-soft-drape,12,7,5698000
+11,Áo khoác Urban Light,ao-khoac-urban-light,12,6,8458000
+21,Quần short Linen,quan-short-linen,12,6,4358000
+6,Áo thun Minimal Crew,ao-thun-minimal-crew,11,5,3349000
+14,Áo khoác Cotton Work,ao-khoac-cotton-work,11,6,8289000
+19,Quần short Cotton,quan-short-cotton,11,6,3659000
+22,Quần short Pleated,quan-short-pleated,11,5,4429000
+5,Áo thun Ribbed,ao-thun-ribbed,10,5,2620000
+16,Quần dài Wide Leg,quan-dai-wide-leg,10,5,6040000
+8,Áo sơ mi Oxford,ao-so-mi-oxford,8,5,3962000
+4,Áo thun Relaxed Fit,ao-thun-relaxed-fit,7,4,2083000
+17,Quần dài Daily Denim,quan-dai-daily-denim,7,5,4583000
+12,Áo khoác Structured,ao-khoac-structured,6,3,5444000
+15,Quần dài Straight Chino,quan-dai-straight-chino,6,3,3334000
+20,Quần short Utility,quan-short-utility,6,4,2314000
+23,Đầm Minimal Midi,dam-minimal-midi,6,4,3954000
+24,Váy Daily A-line,vay-daily-a-line,6,3,2574000
+7,Áo sơ mi Linen Classic,ao-so-mi-linen-classic,5,3,2265000
+10,Áo sơ mi Weekend Stripe,ao-so-mi-weekend-stripe,5,3,2155000
+13,Áo khoác Cropped,ao-khoac-cropped,5,3,4015000
+18,Quần dài Tapered,quan-dai-tapered,5,2,2915000

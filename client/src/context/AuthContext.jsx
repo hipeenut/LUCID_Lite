@@ -10,7 +10,7 @@ export function AuthProvider({ children }) {
 
   const refreshUser = useCallback(async (signal) => {
     try {
-      const data = await authApi.me(signal);
+      const data = await authApi.session(signal);
       setUser(data?.user ?? null);
       return data?.user ?? null;
     } catch (err) {
@@ -30,7 +30,7 @@ export function AuthProvider({ children }) {
 
     (async () => {
       try {
-        const data = await authApi.me(controller.signal);
+        const data = await authApi.session(controller.signal);
         if (active) setUser(data?.user ?? null);
       } catch (err) {
         if (err?.name === 'AbortError') return;

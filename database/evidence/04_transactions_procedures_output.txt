@@ -1,0 +1,70 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:03:15.842Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/04_transactions_procedures.sql (sha256:30e6872e132a99ae)
+# Execution Mode  : TRANSACTION ROLLBACK
+# Exit Code       : 0
+# Duration        : 10418 ms
+========================================================================
+BEGIN
+DO
+    snapshot_stage     | receipt_id | receipt_status | posted_at | variant_id |         sku          | receipt_qty | current_stock 
+-----------------------+------------+----------------+-----------+------------+----------------------+-------------+---------------
+ 1_BEFORE_POST_RECEIPT |         10 | DRAFT          |           |        105 | DEMO-TX-1-F839AC203C |          10 |             0
+ 1_BEFORE_POST_RECEIPT |         10 | DRAFT          |           |        106 | DEMO-TX-2-F839AC203C |           5 |             0
+(2 rows)
+
+DO
+    snapshot_stage    | receipt_id | receipt_status | has_posted_at | variant_id |         sku          | stock_after_post 
+----------------------+------------+----------------+---------------+------------+----------------------+------------------
+ 2_AFTER_POST_RECEIPT |         10 | POSTED         | t             |        105 | DEMO-TX-1-F839AC203C |               10
+ 2_AFTER_POST_RECEIPT |         10 | POSTED         | t             |        106 | DEMO-TX-2-F839AC203C |                5
+(2 rows)
+
+DO
+   snapshot_stage    | variant_id |         sku          | cart_qty | unit_price_vnd | stock_unchanged 
+---------------------+------------+----------------------+----------+----------------+-----------------
+ 3_AFTER_UPSERT_CART |        105 | DEMO-TX-1-F839AC203C |        2 |         200000 |              10
+ 3_AFTER_UPSERT_CART |        106 | DEMO-TX-2-F839AC203C |        1 |         150000 |               5
+(2 rows)
+
+DO
+      snapshot_stage      | order_id | status  | line_count | total_quantity | subtotal_vnd | discount_vnd | shipping_fee_vnd | total_cod_vnd | remaining_cart_lines 
+--------------------------+----------+---------+------------+----------------+--------------+--------------+------------------+---------------+----------------------
+ 4A_ORDER1_AFTER_CHECKOUT |      101 | PENDING |          2 |              3 |       550000 |        30000 |            30000 |        550000 |                    0
+(1 row)
+
+       snapshot_stage        | variant_id |         sku          | stock_after_checkout 
+-----------------------------+------------+----------------------+----------------------
+ 4B_INVENTORY_AFTER_CHECKOUT |        105 | DEMO-TX-1-F839AC203C |                    8
+ 4B_INVENTORY_AFTER_CHECKOUT |        106 | DEMO-TX-2-F839AC203C |                    4
+(2 rows)
+
+DO
+  snapshot_stage   | demo_order_label  | order_id | old_status | new_status | final_order_status | has_completed_at 
+-------------------+-------------------+----------+------------+------------+--------------------+------------------
+ 5_ORDER_TIMELINES | ORDER_1_COMPLETED |      101 |            | PENDING    | COMPLETED          | t
+ 5_ORDER_TIMELINES | ORDER_1_COMPLETED |      101 | PENDING    | CONFIRMED  | COMPLETED          | t
+ 5_ORDER_TIMELINES | ORDER_1_COMPLETED |      101 | CONFIRMED  | SHIPPING   | COMPLETED          | t
+ 5_ORDER_TIMELINES | ORDER_1_COMPLETED |      101 | SHIPPING   | COMPLETED  | COMPLETED          | t
+ 5_ORDER_TIMELINES | ORDER_2_CANCELLED |      102 |            | PENDING    | CANCELLED          | f
+ 5_ORDER_TIMELINES | ORDER_2_CANCELLED |      102 | PENDING    | CONFIRMED  | CANCELLED          | f
+ 5_ORDER_TIMELINES | ORDER_2_CANCELLED |      102 | CONFIRMED  | CANCELLED  | CANCELLED          | f
+(7 rows)
+
+DO
+ tc_id |        procedure_name        |                 scenario                  |                          result                           
+-------+------------------------------+-------------------------------------------+-----------------------------------------------------------
+ N1    | warehouse.sp_post_receipt    | Customer không được chốt phiếu nhập       | PASS (42501: Active staff or admin required)
+ N2    | warehouse.sp_post_receipt    | Chặn chốt phiếu POSTED lần 2              | PASS (55000: Receipt already posted; stock=8 unchanged)
+ N3    | sales.sp_upsert_cart_item    | Chặn thêm vào giỏ vượt tồn kho            | PASS (55000: Insufficient stock for cart quantity)
+ N4    | sales.sp_checkout            | Chặn checkout dùng địa chỉ của khách khác | PASS (42501: Address not owned by customer)
+ N5    | sales.sp_checkout            | Chặn voucher sai, bảo toàn tính nguyên tử | PASS (22023: Voucher not found; cart & stock intact)
+ N6    | sales.sp_change_order_status | Chặn khách tự xác nhận đơn CONFIRMED      | PASS (42501: Customer can only cancel own order)
+ N7    | sales.sp_change_order_status | Chặn hủy đơn đang SHIPPING                | PASS (55000: Illegal transition SHIPPING -> CANCELLED)
+ N8    | sales.sp_change_order_status | Chặn hủy đơn lần 2 (chống hoàn tồn kép)   | PASS (55000: Duplicate cancel blocked; no double restock)
+(8 rows)
+
+ROLLBACK

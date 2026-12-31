@@ -40,7 +40,7 @@
 
 | Runtime Layer | Status | Verification Command | Blocker (if any) |
 |---|---|---|---|
-| Node `pg` → Supabase (`lucid_lite_backend`) | **FAIL (`28P01` auth mismatch)** | `npm run db:check` | Host `aws-0-eu-west-1.pooler.supabase.com:6543` and TLS `verify-full` handshake PASSED; `lucid_lite_backend` has `rolcanlogin=true`, but password in `.env` had `[...]` brackets and did not match role password in Postgres. |
-| Node AWS SDK v3 → Cloudflare R2 (`lucid-lite-images`) | **PASS** | `npm run r2:check -- --write-smoke` | Verified `HeadBucket`, `ListObjectsV2` (clean empty bucket), `PutObject`, `HeadObject` (33 bytes), `GetObject` exact match, `DeleteObject` + cleanup verified. |
-| Local PostgreSQL 17 CLI (`psql` / `pg_dump`) | **PASS (Binary Ready)** | `pg17-tools\pgsql\bin\psql.exe --version` | PostgreSQL `17.12` client tools verified on disk; live connection awaits user credentials |
+| Node `pg` → Supabase (`lucid_lite_backend`) | **PASS** | `npm run db:check` | Connected via Transaction Pooler `:6543` (`verify-full` with `prod-ca-2021.crt`) as `lucid_lite_backend`, PostgreSQL `17.12`, 20 tables, 5 views, `fn_search_products(1)` OK. Evidence in `database/evidence/db_check_output.txt`. |
+| Node AWS SDK v3 → Cloudflare R2 (`lucid-lite-images`) | **PASS** | `npm run r2:check -- --write-smoke` | Verified `HeadBucket`, `ListObjectsV2`, `PutObject`, `HeadObject` (33 bytes), `GetObject`, `DeleteObject` cleanup, plus 24 real product images uploaded & verified over HTTPS (`HTTP 200`, `image/jpeg`, `immutable`). Evidence in `database/evidence/r2_check_output.txt`. |
+| Local PostgreSQL 17 CLI (`psql` / `pg_dump`) | **PASS (Verified Live)** | `psql (PostgreSQL) 17.12` | Executed all 8 SQL demo scripts (`01..08`) + 4 CSV exports via Session Pooler `:5432` (`verify-full`) with `exit=0` (8/8 PASS). Evidence in `database/evidence/EVIDENCE_INDEX.md`. |
 | Vercel Deployment Runtime | **READY (Awaiting Repo & Env)** | `vercel-plugin_vercel` | Authenticated (`Hailam1206`); awaiting user confirmation to create `hipeenut/LUCID_Lite` & new Vercel project `lucid-lite` with server env secrets |

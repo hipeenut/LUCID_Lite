@@ -1,0 +1,94 @@
+# LUCID_Lite SQL Execution Evidence
+# Timestamp (UTC) : 2026-12-31T02:03:34.827Z
+# Client Tool     : psql (PostgreSQL) 17.12
+# Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
+# Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
+# Script          : database/demo/07_permissions_rls.sql (sha256:01eab6b2df0d9b30)
+# Execution Mode  : READ-ONLY + ROLLBACK
+# Exit Code       : 0
+# Duration        : 6611 ms
+========================================================================
+      rolname       | rolcanlogin | rolinherit | rolsuper | rolcreaterole | rolcreatedb | rolreplication | rolbypassrls |           security_check            
+--------------------+-------------+------------+----------+---------------+-------------+----------------+--------------+-------------------------------------
+ lucid_lite_backend | t           | f          | f        | f             | f           | f              | f            | PASS (Least-Privilege Backend Role)
+(1 row)
+
+                            check_scope                             | leaked_privilege_count | status 
+--------------------------------------------------------------------+------------------------+--------
+ 1. Schema USAGE/CREATE cho anon & authenticated                    |                      0 | PASS
+ 2. Table/View SELECT/INSERT/UPDATE/DELETE cho anon & authenticated |                      0 | PASS
+ 3. Routine EXECUTE cho anon & authenticated                        |                      0 | PASS
+ 4. Schema CREATE (DDL) cho lucid_lite_backend                      |                      0 | PASS
+(4 rows)
+
+ schemaname |      tablename       |         policyname         |  cmd   |        roles         |            using_expr            |                                     with_check_expr                                      
+------------+----------------------+----------------------------+--------+----------------------+----------------------------------+------------------------------------------------------------------------------------------
+ accounts   | addresses            | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ accounts   | users                | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | brands               | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | categories           | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | colors               | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | product_images       | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | product_variants     | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | products             | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ catalog    | sizes                | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ marketing  | vouchers             | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ sales      | cart_items           | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ sales      | carts                | backend_carts_insert       | INSERT | {lucid_lite_backend} |                                  | true
+ sales      | carts                | backend_carts_lock         | UPDATE | {lucid_lite_backend} | true                             | false
+ sales      | carts                | backend_carts_select       | SELECT | {lucid_lite_backend} | true                             | 
+ sales      | order_items          | backend_order_items_insert | INSERT | {lucid_lite_backend} |                                  | (EXISTS ( SELECT 1                                                                      +
+            |                      |                            |        |                      |                                  |    FROM sales.orders o                                                                  +
+            |                      |                            |        |                      |                                  |   WHERE ((o.order_id = order_items.order_id) AND ((o.status)::text = 'PENDING'::text))))
+ sales      | order_items          | backend_order_items_lock   | UPDATE | {lucid_lite_backend} | true                             | false
+ sales      | order_items          | backend_order_items_select | SELECT | {lucid_lite_backend} | true                             | 
+ sales      | order_status_history | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ sales      | orders               | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ sales      | reviews              | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ warehouse  | inventory            | backend_inventory_insert   | INSERT | {lucid_lite_backend} |                                  | (stock_quantity = 0)
+ warehouse  | inventory            | backend_inventory_select   | SELECT | {lucid_lite_backend} | true                             | 
+ warehouse  | inventory            | backend_inventory_update   | UPDATE | {lucid_lite_backend} | true                             | (stock_quantity >= 0)
+ warehouse  | stock_receipt_items  | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+ warehouse  | stock_receipts       | backend_receipts_delete    | DELETE | {lucid_lite_backend} | ((status)::text = 'DRAFT'::text) | 
+ warehouse  | stock_receipts       | backend_receipts_insert    | INSERT | {lucid_lite_backend} |                                  | (((status)::text = 'DRAFT'::text) AND (posted_at IS NULL))
+ warehouse  | stock_receipts       | backend_receipts_select    | SELECT | {lucid_lite_backend} | true                             | 
+ warehouse  | stock_receipts       | backend_receipts_update    | UPDATE | {lucid_lite_backend} | true                             | (((status)::text = 'POSTED'::text) AND (posted_at IS NOT NULL))
+ warehouse  | suppliers            | backend_access             | ALL    | {lucid_lite_backend} | true                             | true
+(29 rows)
+
+         table_name         |                                                      insertable_cols                                                      |                     updatable_cols                      | can_delete 
+----------------------------+---------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------+------------
+ accounts.users             | email, password_hash, full_name, phone, role, is_active                                                                   | email, password_hash, full_name, phone, role, is_active | f
+ catalog.product_variants   | product_id, color_id, size_id, sku, selling_price, is_active                                                              | selling_price, is_active                                | f
+ sales.carts                | user_id                                                                                                                   | cart_id                                                 | f
+ sales.order_items          | order_id, variant_id, quantity, unit_price                                                                                | order_item_id                                           | f
+ sales.order_status_history | order_id, old_status, new_status, created_at                                                                              |                                                         | f
+ sales.orders               | user_id, voucher_id, recipient_name, recipient_phone, shipping_address, shipping_fee, discount_amount, status, created_at | status, completed_at                                    | f
+ sales.reviews              | order_item_id, rating, content                                                                                            | rating, content                                         | f
+ warehouse.inventory        | variant_id, stock_quantity                                                                                                | stock_quantity                                          | f
+ warehouse.stock_receipts   | supplier_id, created_by, note                                                                                             | status, posted_at                                       | t
+(9 rows)
+
+BEGIN
+SET
+DO
+ tc_id |        check_area         |                               result_summary                                
+-------+---------------------------+-----------------------------------------------------------------------------
+ P01   | Role & No DDL/DELETE      | PASS (current_user=lucid_lite_backend; không DDL/DELETE/TRUNCATE orders)
+ P02   | SECURITY INVOKER Read     | PASS (Đọc view/function SECURITY INVOKER hợp lệ)
+ P03   | Inventory Trigger + RLS   | PASS (Tạo SKU kích hoạt trg_init_inventory qua RLS stock_quantity=0)
+ P04   | Receipt Posting Runtime   | PASS (sp_post_receipt thành công dưới quyền runtime; tồn=4)
+ P05   | RLS Block Reopen Receipt  | PASS (42501: RLS chặn mở lại phiếu POSTED -> DRAFT)
+ P06   | Checkout Runtime Flow     | PASS (sp_checkout chạy trọn vẹn qua RLS; tồn 4->3, history=1)
+ P07   | RLS Block Carts UPDATE    | PASS (42501: RLS chặn UPDATE sales.carts SET cart_id = DEFAULT)
+ P08   | RLS Block Items UPDATE    | PASS (42501: RLS chặn UPDATE sales.order_items SET order_item_id = DEFAULT)
+ P09   | Complete & Review Runtime | PASS (COMPLETED + INSERT/UPDATE review hợp lệ dưới quyền backend)
+ P10   | RLS Block Item on DONE    | PASS (42501: RLS chặn INSERT dòng mới vào đơn đã COMPLETED)
+ P11   | Cancel & Restock Runtime  | PASS (Hủy đơn dưới quyền backend hoàn tồn về 3 & ghi đủ 2 history)
+ P12   | ACL Block Orders DELETE   | PASS (42501: ACL chặn DELETE trực tiếp trên sales.orders)
+ P13   | RLS Block POSTED DELETE   | PASS (RLS DELETE USING status=DRAFT bảo vệ phiếu POSTED: 0 dòng bị xóa)
+ P14   | Column GRANT SKU Immut.   | PASS (42501: Column GRANT khóa bất biến cột sku trên product_variants)
+(14 rows)
+
+RESET
+ROLLBACK

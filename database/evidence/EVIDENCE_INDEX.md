@@ -1,42 +1,42 @@
-# Chỉ mục Bằng chứng Thực thi Cơ sở dữ liệu — LUCID_Lite
+# Chỉ Mục Bằng Chứng Thực Thi SQL & Dịch Vụ — LUCID_Lite
 
-> **Nguyên tắc trung thực bằng chứng:**
-> Mọi tệp kết quả liệt kê dưới đây chỉ được chuyển sang trạng thái `CAPTURED / PASS` sau khi **thực sự chạy** trên database live `lucid-lite` (`hgcpnppywvycxjzfxnqr`) bằng `psql` / Node CLI / pgAdmin 4 và kiểm tra không chứa bí mật hay PII. **Không bịa đặt, không điền sẵn output giả.**
-
----
-
-## 1. Bằng chứng chạy 8 Script SQL Trình diễn (`database/demo/01..08`)
-
-Lệnh thực thi tiêu chuẩn (qua role runtime `lucid_lite_backend` hoặc `postgres` cho script 07):
-```powershell
-& ".\pg17-tools\pgsql\bin\psql.exe" "$env:DATABASE_URL" -X -v ON_ERROR_STOP=1 -P pager=off -f "database/demo/<script>.sql"
-```
-
-| STT | Script nguồn | Tệp bằng chứng dự kiến | Chế độ chạy | Trạng thái | Ghi chú |
-|---:|---|---|---|---|---|
-| 01 | [01_schema_constraints.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/01_schema_constraints.sql) | `database/evidence/01_schema_constraints_output.txt` | `READ-ONLY` | `PENDING LIVE RUN` | Chờ Lead Agent chạy `psql` sau khi kích hoạt `lucid_lite_backend` |
-| 02 | [02_select_join_aggregation.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/02_select_join_aggregation.sql) | `database/evidence/02_select_join_aggregation_output.txt` | `READ-ONLY` | `PENDING LIVE RUN` | Xác nhận 0 PII / 0 `password_hash` trong kết quả |
-| 03 | [03_views_functions.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/03_views_functions.sql) | `database/evidence/03_views_functions_output.txt` | `READ-ONLY` | `PENDING LIVE RUN` | Đối chiếu `vw_daily_revenue` khớp 100% bảng gốc (`diff = 0`) |
-| 04 | [04_transactions_procedures.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/04_transactions_procedures.sql) | `database/evidence/04_transactions_procedures_output.txt` | `TRANSACTION ROLLBACK` | `PENDING LIVE RUN` | Snapshot TRƯỚC/SAU 4 procedure + 8/8 ca lỗi nghiệp vụ PASS |
-| 05 | [05_triggers_constraints.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/05_triggers_constraints.sql) | `database/evidence/05_triggers_constraints_output.txt` | `TRANSACTION ROLLBACK` | `PENDING LIVE RUN` | 18/18 ca kiểm thử 4 trigger + CHECK/FK/UNIQUE/IDENTITY PASS |
-| 06 | [06_indexes_explain.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/06_indexes_explain.sql) | `database/evidence/06_indexes_explain_output.txt` | `READ-ONLY` | `PENDING LIVE RUN` | Kế hoạch `EXPLAIN (ANALYZE, BUFFERS)` Q1–Q7 không tắt `enable_seqscan` |
-| 07 | [07_permissions_rls.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/07_permissions_rls.sql) | `database/evidence/07_permissions_rls_output.txt` | `SQL EDITOR ADMIN + ROLLBACK` | `PENDING LIVE RUN` | 0 quyền `anon`/`authenticated`, 29 RLS policy, 14/14 ca runtime PASS |
-| 08 | [08_integrity_audit.sql](file:///c:/ProjectGit/LUCID%20Lite/database/demo/08_integrity_audit.sql) | `database/evidence/08_integrity_audit_output.txt` | `READ-ONLY` | `PENDING LIVE RUN` | 37/37 kiểm toán nghiệm thu + 4 bảng đối chiếu tồn/đơn/review/doanh thu |
+> **Thời điểm thực thi thực tế:** `2026-12-31T02:02:57Z` – `2026-12-31T02:03:57Z` (`09:02–09:03 +07:00`)  
+> **Đích đã xác minh:** Supabase project `lucid-lite` (ref `hgcpnppywvycxjzfxnqr`, region `eu-west-1`, PostgreSQL `17.12`), kết nối qua Session Pooler `aws-0-eu-west-1.pooler.supabase.com:5432/postgres` với `sslmode=verify-full` + `prod-ca-2021.crt`.  
+> **Công cụ thực thi:** `psql (PostgreSQL) 17.12` (`%LOCALAPPDATA%\LUCID\pg17-tools\pgsql\bin\psql.exe`), cờ `-X -v ON_ERROR_STOP=1`, role hạn chế `lucid_lite_backend`.  
+> **Làm sạch bảo mật:** Toàn bộ file trong thư mục này đã được rà soát bằng `npm run security:scan` — không chứa mật khẩu, URI secret, token, `password_hash`, hay PII.
 
 ---
 
-## 2. Bằng chứng Kiểm tra Kết nối Runtime & Công cụ Quản trị
+## 1. Bằng chứng 8 kịch bản SQL Demo (`psql 17.12`)
 
-| Hạng mục | Lệnh / Quy trình | Tệp bằng chứng dự kiến | Trạng thái | Ghi chú |
-|---|---|---|---|---|
-| **Kiểm tra runtime DB (`pg` pool)** | `npm run db:check` | `database/evidence/runtime_db_check_output.txt` | `PENDING LIVE RUN` | Chờ user đặt mật khẩu & `ALTER ROLE lucid_lite_backend LOGIN` + `.env` |
-| **Kiểm tra runtime R2 (`@aws-sdk/client-s3`)** | `npm run r2:check` | `database/evidence/runtime_r2_check_output.txt` | `PENDING LIVE RUN` | Chờ user tạo bucket `lucid-lite-images` + S3 API token trong `.env` |
-| **pgAdmin 4 Query Tool & Export CSV** | Mở `08_integrity_audit.sql` → `F5` → Export CSV (`F8`) | `database/evidence/pgadmin_08_audit_export.csv` | `PENDING LIVE RUN` | Xuất trực tiếp từ pgAdmin 4; kèm ảnh chụp màn hình Explain Q1–Q7 nếu cần |
-| **pgAdmin 4 Visual Explain (`Shift + F7`)** | Chạy Visual Explain trên Q4 (`idx_orders_user_created`) | `database/evidence/pgadmin_explain_q4.png` | `PENDING LIVE RUN` | Xác nhận sử dụng công cụ đồ họa pgAdmin 4 ngoài CLI `psql` |
+| ID | Kịch bản SQL (`database/demo/`) | SHA-256 (16 ký tự) | Chế độ chạy | Thời gian (UTC) | Thời lượng | Exit | Kết quả | File bằng chứng |
+|---|---|---|---|---|---:|---:|---|---|
+| **01** | [`01_schema_constraints.sql`](../demo/01_schema_constraints.sql) | `dceb84cf98bf42a0` | `READ-ONLY` | `2026-12-31T02:02:57Z` | 5,593 ms | `0` | **PASS** (6 schema, 20 bảng, 100 cột, 20 PK, 21 FK, 12 UQ, 44 CHECK, 29 policy, 39 index) | [`01_schema_constraints_output.txt`](01_schema_constraints_output.txt) |
+| **02** | [`02_select_join_aggregation.sql`](../demo/02_select_join_aggregation.sql) | `f63b66a030385e30` | `READ-ONLY` | `2026-12-31T02:03:02Z` | 6,501 ms | `0` | **PASS** (JOIN đa schema, GROUP BY/HAVING, CTE Window, NOT EXISTS, 0 PII) | [`02_select_join_aggregation_output.txt`](02_select_join_aggregation_output.txt) |
+| **03** | [`03_views_functions.sql`](../demo/03_views_functions.sql) | `f4a2fc16cb702218` | `READ-ONLY` | `2026-12-31T02:03:09Z` | 6,653 ms | `0` | **PASS** (5 views + 4 FN + đối chiếu `vw_daily_revenue` lệch `0` VND) | [`03_views_functions_output.txt`](03_views_functions_output.txt) |
+| **04** | [`04_transactions_procedures.sql`](../demo/04_transactions_procedures.sql) | `30e6872e132a99ae` | `TRANSACTION ROLLBACK` | `2026-12-31T02:03:15Z` | 10,418 ms | `0` | **PASS** (Đủ 4 SP + `INOUT p_order_id` + 8/8 ca lỗi SQLSTATE + `ROLLBACK`) | [`04_transactions_procedures_output.txt`](04_transactions_procedures_output.txt) |
+| **05** | [`05_triggers_constraints.sql`](../demo/05_triggers_constraints.sql) | `6441abfed96878a1` | `TRANSACTION ROLLBACK` | `2026-12-31T02:03:26Z` | 3,708 ms | `0` | **PASS** (18/18 ca trigger, CHECK, UNIQUE, FK, `428C9` identity v2 + `ROLLBACK`) | [`05_triggers_constraints_output.txt`](05_triggers_constraints_output.txt) |
+| **06** | [`06_indexes_explain.sql`](../demo/06_indexes_explain.sql) | `b43a85017786d266` | `READ-ONLY (EXPLAIN ANALYZE)` | `2026-12-31T02:03:29Z` | 4,855 ms | `0` | **PASS** (7 custom indexes: `Index Scan` tự nhiên ở Q4/Q5/Q6, `Seq Scan` bảng 1 trang ở Q1/Q2/Q3/Q7; không tắt `enable_seqscan`) | [`06_indexes_explain_output.txt`](06_indexes_explain_output.txt) |
+| **07** | [`07_permissions_rls.sql`](../demo/07_permissions_rls.sql) | `01eab6b2df0d9b30` | `READ-ONLY + ROLLBACK` | `2026-12-31T02:03:34Z` | 6,611 ms | `0` | **PASS** (0 quyền `anon`/`authenticated`, 29 RLS policy, 14/14 ca ACL/RLS v2 `42501` + `ROLLBACK`) | [`07_permissions_rls_output.txt`](07_permissions_rls_output.txt) |
+| **08** | [`08_integrity_audit.sql`](../demo/08_integrity_audit.sql) | `99e151649344df25` | `READ-ONLY (REPEATABLE READ)` | `2026-12-31T02:03:41Z` | 5,544 ms | `0` | **PASS (37/37)** — tồn kho khớp `3451 - 290 = 3161`, 50 đơn COMPLETED, Net `89,005,000` VND, COD `90,505,000` VND | [`08_integrity_audit_output.txt`](08_integrity_audit_output.txt) |
 
 ---
 
-## 3. Bằng chứng đã xác nhận ở Pre-Flight (Chỉ đọc qua Supabase MCP)
+## 2. Xuất CSV báo cáo (sanitized, không PII) & Metadata chạy
 
-- Kết quả kiểm tra Pre-Flight bằng Supabase MCP (`hgcpnppywvycxjzfxnqr`, PostgreSQL `17.12`, 37/37 PASS) đã được ghi nhận riêng tại [docs/MCP_CONNECTION_REPORT.md](file:///c:/ProjectGit/LUCID%20Lite/docs/MCP_CONNECTION_REPORT.md).
-- Lưu ý: Kết quả MCP **không thay thế** cho bằng chứng thực thi thực tế qua `psql` và `npm run db:check` dưới role runtime `lucid_lite_backend`.
+| File CSV / JSON | Nội dung | Số dòng dữ liệu | Trạng thái |
+|---|---|---:|---|
+| [`vw_product_summary.csv`](vw_product_summary.csv) | Tổng hợp 24 sản phẩm, khoảng giá, tổng tồn, đã có ảnh R2 (`24/24`) | 24 | **PASS** |
+| [`vw_daily_revenue.csv`](vw_daily_revenue.csv) | Doanh thu theo ngày (`Asia/Ho_Chi_Minh`): Net Merchandise vs Shipping vs COD | 30 | **PASS** |
+| [`vw_best_selling_products.csv`](vw_best_selling_products.csv) | Top sản phẩm bán chạy (chỉ đơn `COMPLETED`) | 22 | **PASS** |
+| [`vw_low_stock.csv`](vw_low_stock.csv) | Danh sách SKU cảnh báo tồn thấp (`<= 5`, bao gồm 3 SKU tồn `0`) | 8 | **PASS** |
+| [`run_summary.json`](run_summary.json) | Metadata JSON (UTC timestamp, SHA-256, durationMs, exitCode) | 8 runs | **PASS** |
+
+---
+
+## 3. Bằng chứng kết nối Runtime DB & Cloudflare R2
+
+| Hạng mục | Lệnh đã chạy | Kết quả | File bằng chứng |
+|---|---|---|---|
+| **Node.js `pg` → Supabase Pooler (`:6543`)** | `npm run db:check` | **PASS** (`verify-full`, role `lucid_lite_backend`, 20 tables, 5 views, `fn_search_products(1)` OK) | [`db_check_output.txt`](db_check_output.txt) |
+| **AWS SDK v3 → Cloudflare R2 (`lucid-lite-images`)** | `npm run r2:check -- --write-smoke` | **PASS** (`HeadBucket`, `ListObjectsV2`, `PutObject`, `HeadObject`, `GetObject`, `DeleteObject` + xác minh xóa sạch) | [`r2_check_output.txt`](r2_check_output.txt) |
