@@ -30,6 +30,9 @@ yarn-error.log*
 *.zip
 *.tar.gz
 
+# Local offline image storage & downloaded assets
+server/local-uploads/
+
 # Dependencies & build outputs
 node_modules/
 client/dist/

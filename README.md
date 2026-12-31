@@ -27,6 +27,7 @@ LUCID Lite/
 │   └── tests/                    # Frontend formatter & helper tests
 ├── database/
 │   ├── reference/                # SQL lịch sử bước 2–10 (CHỈ ĐỌC, không replay)
+│   ├── offline/                  # Script khởi tạo PostgreSQL 17.12 Local Offline & mở rộng 2.000 SP
 │   ├── demo/                     # 8 kịch bản SQL tiếng Việt mở trực tiếp trong pgAdmin 4
 │   └── evidence/                 # Bằng chứng thực thi SQL đã làm sạch (output/EXPLAIN/CSV)
 ├── docs/                         # Báo cáo MCP, API Contract, Tools Setup, SQL Defense Guide, Test & Deploy
@@ -74,8 +75,12 @@ npm run r2:check
 # 4. (Tùy chọn) Tạo 3 tài khoản demo có kiểm soát với mật khẩu tự đặt (không sửa user seed cũ)
 npm run demo:bootstrap -- --confirm-target=lucid-lite
 
-# 5. Chạy đồng thời API (port 4000) và Web (port 5173)
+# 5. Chạy đồng thời API (port 4000) và Web (port 5173) kết nối Supabase Online
 npm run dev
+
+# 6. (Chế độ bảo vệ OFFLINE 100% — không cần Internet, PostgreSQL 17.12 cổng 5433, 2.000 sản phẩm)
+npm run pg:offline:init
+npm run dev:offline
 ```
 
 ### Các lệnh kiểm thử & chất lượng mã nguồn
@@ -96,11 +101,12 @@ npm run build             # Build production bundle (client/dist)
 - Thư mục [`database/reference/`](database/README.md) chỉ lưu trữ lịch sử bước 2–10; thư mục `database/reference/private/` (chứa seed gốc có bcrypt hash ngẫu nhiên) đã bị chặn vĩnh viễn trong `.gitignore`.
 - **8 kịch bản SQL vấn đáp mở trực tiếp trong pgAdmin 4:** xem [`database/demo/README.md`](database/demo/README.md) (`01_schema_constraints.sql` → `08_integrity_audit.sql`).
 - **Tài liệu hướng dẫn chi tiết:**
+  - [Vận hành 2 môi trường Offline Local (2.000 SP) & Online Song song](docs/OFFLINE_SETUP.md)
   - [Cài đặt PostgreSQL 17 & pgAdmin 4](docs/TOOLS_SETUP.md)
   - [Cẩm nang vấn đáp SQL (ERD, Data Dictionary 20 bảng, chứng minh 3NF, 18 Q&A)](docs/SQL_DEFENSE_GUIDE.md)
   - [Chỉ mục bằng chứng thực thi SQL (`psql 17.12`, 8/8 PASS + 4 CSV)](database/evidence/EVIDENCE_INDEX.md)
   - [Hợp đồng API & Ma trận phân quyền](docs/API_CONTRACT.md)
-  - [Nguồn ảnh sản phẩm & bản quyền Unsplash](docs/IMAGE_ATTRIBUTION.md)
+  - [Nguồn ảnh sản phẩm (Google Drive `images 01` & R2/Local)](docs/IMAGE_ATTRIBUTION.md)
   - [Báo cáo kiểm nối MCP & dịch vụ](docs/MCP_CONNECTION_REPORT.md)
   - [Báo cáo kiểm thử toàn hệ thống](docs/TEST_REPORT.md)
   - [Báo cáo triển khai Vercel & GitHub](docs/DEPLOYMENT.md)

@@ -13,6 +13,7 @@
   ],
   "scripts": {
     "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "dev:offline": "node server/scripts/dev-offline.js",
     "dev:server": "npm --workspace=server run dev",
     "dev:client": "npm --workspace=client run dev",
     "build": "npm --workspace=client run build",
@@ -24,6 +25,13 @@
     "r2:check": "node server/scripts/r2-check.js",
     "demo:bootstrap": "node server/scripts/bootstrap-demo-users.js",
     "r2:seed-images": "node server/scripts/seed-r2-images.js",
+    "drive:download": "node server/scripts/download-drive-images.js",
+    "drive:sync-online": "node server/scripts/sync-drive-images-online.js",
+    "pg:offline:init": "node server/scripts/pg-offline.js init",
+    "pg:offline:start": "node server/scripts/pg-offline.js start",
+    "pg:offline:stop": "node server/scripts/pg-offline.js stop",
+    "pg:offline:status": "node server/scripts/pg-offline.js status",
+    "pg:offline:reset": "node server/scripts/pg-offline.js reset",
     "security:scan": "node server/scripts/secret-scan.js"
   },
   "devDependencies": {

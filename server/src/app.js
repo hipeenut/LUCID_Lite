@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import cookieParser from 'cookie-parser';
 import cors from 'cors';
 import express from 'express';
@@ -11,7 +13,7 @@ import { createAuthRouter } from './routes/auth.routes.js';
 import { createCatalogRouter } from './routes/catalog.routes.js';
 import { createCustomerRouter } from './routes/customer.routes.js';
 import { createHealthRouter } from './routes/health.routes.js';
-import { defaultR2Service } from './services/r2.service.js';
+import { defaultR2Service, isOwnedProductKey } from './services/r2.service.js';
 import { AppError } from './utils/errors.js';
 
 export function createApp({ db = null, r2 = null, disableRateLimit = false } = {}) {
@@ -49,6 +51,29 @@ export function createApp({ db = null, r2 = null, disableRateLimit = false } = {
   app.use(express.json({ limit: '256kb' }));
 
   app.use('/api', csrfProtection({ allowedOrigins: cfg.appOrigins }));
+
+  if (cfg.storage?.driver === 'local') {
+    const localRoot = path.resolve(cfg.storage.localDir);
+    const mimeMap = { '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
+    app.use('/api/local-media', (req, res, next) => {
+      if (req.method !== 'GET' && req.method !== 'HEAD') {
+        return next(new AppError(405, 'METHOD_NOT_ALLOWED', 'Chỉ hỗ trợ GET cho tệp ảnh.'));
+      }
+      const key = decodeURIComponent(String(req.path || '')).replace(/^\/+/, '');
+      if (!isOwnedProductKey(key, null, cfg.r2.keyPrefix)) {
+        return next(new AppError(404, 'IMAGE_NOT_FOUND', 'Không tìm thấy ảnh sản phẩm.'));
+      }
+      const resolved = path.resolve(localRoot, key);
+      if (!resolved.startsWith(`${localRoot}${path.sep}`) || !fs.existsSync(resolved)) {
+        return next(new AppError(404, 'IMAGE_NOT_FOUND', 'Không tìm thấy ảnh sản phẩm.'));
+      }
+      const ext = path.extname(resolved).toLowerCase();
+      res.setHeader('Content-Type', mimeMap[ext] || 'application/octet-stream');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+      return res.sendFile(resolved);
+    });
+  }
 
   app.use('/api', createHealthRouter({ db: dbAdapter }));
   app.use('/api/auth', createAuthRouter({ db: dbAdapter, disableRateLimit }));

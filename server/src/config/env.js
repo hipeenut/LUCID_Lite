@@ -10,8 +10,16 @@ let envLoaded = false;
 
 export function loadEnv() {
   if (envLoaded) return;
-  dotenv.config({ path: ROOT_ENV_PATH, quiet: true });
-  dotenv.config({ path: SERVER_ENV_PATH, quiet: true });
+  const customEnvFile = process.env.ENV_FILE ? String(process.env.ENV_FILE).trim() : '';
+  if (customEnvFile) {
+    const resolved = path.isAbsolute(customEnvFile)
+      ? customEnvFile
+      : path.resolve(__dirname, '../../..', customEnvFile);
+    dotenv.config({ path: resolved, override: true, quiet: true });
+  } else {
+    dotenv.config({ path: ROOT_ENV_PATH, quiet: true });
+    dotenv.config({ path: SERVER_ENV_PATH, quiet: true });
+  }
   envLoaded = true;
 }
 
@@ -88,6 +96,14 @@ export function getConfig() {
       bucket: cleanString(process.env.R2_BUCKET, 'lucid-lite-images'),
       publicBaseUrl: cleanString(process.env.R2_PUBLIC_BASE_URL).replace(/\/+$/, ''),
       keyPrefix: cleanString(process.env.R2_KEY_PREFIX, 'lucid-lite').replace(/^\/+|\/+$/g, ''),
+    },
+    storage: {
+      driver: cleanString(process.env.STORAGE_DRIVER, 'r2').toLowerCase() === 'local' ? 'local' : 'r2',
+      localDir: (() => {
+        const raw = cleanString(process.env.LOCAL_STORAGE_DIR);
+        if (!raw) return path.resolve(__dirname, '../../local-uploads/media');
+        return path.isAbsolute(raw) ? raw : path.resolve(__dirname, '../../..', raw);
+      })(),
     },
   };
 }

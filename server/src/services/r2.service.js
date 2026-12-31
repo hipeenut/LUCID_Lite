@@ -1,4 +1,6 @@
 import crypto from 'node:crypto';
+import fs from 'node:fs/promises';
+import path from 'node:path';
 import {
   DeleteObjectCommand,
   GetObjectCommand,
@@ -70,15 +72,40 @@ export function generateProductImageKey(productId, ext, prefixOverride = null) {
   return `${prefix}/products/${safeProductId}/${Date.now()}-${crypto.randomUUID()}.${safeExt}`;
 }
 
+const EXT_TO_MIME = Object.freeze({
+  jpg: 'image/jpeg',
+  png: 'image/png',
+  webp: 'image/webp',
+});
+
 export function createR2Service({ client: injectedClient, r2Config: injectedConfig } = {}) {
   let cachedClient = injectedClient || null;
   const signedGetCache = new Map();
+
+  function isLocalMode() {
+    if (injectedClient || injectedConfig) return false;
+    return getConfig().storage?.driver === 'local';
+  }
+
+  function getLocalRoot() {
+    return path.resolve(getConfig().storage?.localDir || 'server/local-uploads/media');
+  }
+
+  function resolveSafeLocalPath(objectKey) {
+    const root = getLocalRoot();
+    const target = path.resolve(root, objectKey);
+    if (!target.startsWith(`${root}${path.sep}`)) {
+      throw new AppError(400, 'INVALID_OBJECT_KEY', 'Đường dẫn tệp không hợp lệ.');
+    }
+    return target;
+  }
 
   function getR2Cfg() {
     return injectedConfig || getConfig().r2;
   }
 
   function isConfigured() {
+    if (isLocalMode()) return true;
     if (cachedClient) return true;
     const cfg = getR2Cfg();
     return (
@@ -125,6 +152,10 @@ export function createR2Service({ client: injectedClient, r2Config: injectedConf
     if (!objectKey || typeof objectKey !== 'string') return null;
     const cleanKey = objectKey.trim().replace(/^\/+/, '');
     if (!cleanKey || cleanKey.includes('..') || cleanKey.includes('\\')) return null;
+
+    if (isLocalMode()) {
+      return `/api/local-media/${cleanKey}`;
+    }
 
     const cfg = getR2Cfg();
     if (isConfiguredValue(cfg.publicBaseUrl)) {
@@ -186,15 +217,21 @@ export function createR2Service({ client: injectedClient, r2Config: injectedConf
 
     const objectKey = generateProductImageKey(safeProductId, detected.ext, getPrefix());
 
-    await getClient().send(
-      new PutObjectCommand({
-        Bucket: getBucket(),
-        Key: objectKey,
-        Body: buffer,
-        ContentType: detected.mime,
-        CacheControl: 'public, max-age=31536000, immutable',
-      }),
-    );
+    if (isLocalMode()) {
+      const dest = resolveSafeLocalPath(objectKey);
+      await fs.mkdir(path.dirname(dest), { recursive: true });
+      await fs.writeFile(dest, buffer);
+    } else {
+      await getClient().send(
+        new PutObjectCommand({
+          Bucket: getBucket(),
+          Key: objectKey,
+          Body: buffer,
+          ContentType: detected.mime,
+          CacheControl: 'public, max-age=31536000, immutable',
+        }),
+      );
+    }
 
     const imageUrl = await resolveImageUrl(objectKey);
     return {
@@ -257,6 +294,22 @@ export function createR2Service({ client: injectedClient, r2Config: injectedConf
       throw new AppError(400, 'INVALID_OBJECT_KEY', 'Đường dẫn object_key không hợp lệ.');
     }
 
+    if (isLocalMode()) {
+      const filePath = resolveSafeLocalPath(objectKey);
+      let stat;
+      try {
+        stat = await fs.stat(filePath);
+      } catch {
+        throw new AppError(400, 'OBJECT_NOT_FOUND', 'Không tìm thấy tệp ảnh cục bộ.');
+      }
+      const ext = path.extname(objectKey).slice(1).toLowerCase();
+      const mime = EXT_TO_MIME[ext];
+      if (!mime || stat.size <= 0 || stat.size > MAX_PRESIGN_UPLOAD_BYTES) {
+        throw new AppError(400, 'INVALID_OBJECT_SIZE', 'Tệp ảnh cục bộ không hợp lệ.');
+      }
+      return { objectKey, contentType: mime, contentLength: stat.size };
+    }
+
     let head;
     try {
       head = await getClient().send(
@@ -306,6 +359,14 @@ export function createR2Service({ client: injectedClient, r2Config: injectedConf
         'INVALID_OBJECT_KEY',
         'Từ chối xóa object_key ngoài phạm vi sản phẩm LUCID_Lite.',
       );
+    }
+
+    if (isLocalMode()) {
+      const filePath = resolveSafeLocalPath(objectKey);
+      await fs.unlink(filePath).catch((err) => {
+        if (err?.code !== 'ENOENT') throw err;
+      });
+      return { deleted: true, objectKey };
     }
 
     await getClient().send(
