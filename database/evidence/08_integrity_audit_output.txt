@@ -1,12 +1,12 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:03:41.439Z
+# Timestamp (UTC) : 2026-12-31T11:57:03.782Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/08_integrity_audit.sql (sha256:99e151649344df25)
 # Execution Mode  : READ-ONLY (REPEATABLE READ)
 # Exit Code       : 0
-# Duration        : 5544 ms
+# Duration        : 3482 ms
 ========================================================================
 BEGIN
      section      |                   item                   | actual | expected | result 
@@ -52,7 +52,7 @@ BEGIN
 
  sku_count | total_received_units | total_non_cancelled_ordered_units | expected_inventory_units | actual_inventory_units | inventory_delta | out_of_stock_skus | low_stock_skus 
 -----------+----------------------+-----------------------------------+--------------------------+------------------------+-----------------+-------------------+----------------
-        96 |                 3451 |                               290 |                     3161 |                   3161 |               0 |                 3 |              5
+      4048 |                86443 |                               290 |                    86153 |                  86153 |               0 |                 3 |              5
 (1 row)
 
  total_orders | pending_orders | confirmed_orders | shipping_orders | completed_orders | cancelled_orders | history_rows | total_reviews | avg_rating 

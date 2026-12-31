@@ -1,5 +1,5 @@
 {
-  "executedAt": "2026-12-31T02:03:57.639Z",
+  "executedAt": "2026-12-31T11:57:15.693Z",
   "psqlVersion": "psql (PostgreSQL) 17.12",
   "summary": [
     {
@@ -7,9 +7,9 @@
       "file": "01_schema_constraints.sql",
       "sha256": "dceb84cf98bf42a0",
       "mode": "READ-ONLY",
-      "timestamp": "2026-12-31T02:02:57.089Z",
+      "timestamp": "2026-12-31T11:56:31.289Z",
       "exitCode": 0,
-      "durationMs": 5593,
+      "durationMs": 4234,
       "status": "PASS",
       "output": "01_schema_constraints_output.txt"
     },
@@ -18,9 +18,9 @@
       "file": "02_select_join_aggregation.sql",
       "sha256": "f63b66a030385e30",
       "mode": "READ-ONLY",
-      "timestamp": "2026-12-31T02:03:02.685Z",
+      "timestamp": "2026-12-31T11:56:35.527Z",
       "exitCode": 0,
-      "durationMs": 6501,
+      "durationMs": 3673,
       "status": "PASS",
       "output": "02_select_join_aggregation_output.txt"
     },
@@ -29,9 +29,9 @@
       "file": "03_views_functions.sql",
       "sha256": "f4a2fc16cb702218",
       "mode": "READ-ONLY",
-      "timestamp": "2026-12-31T02:03:09.187Z",
+      "timestamp": "2026-12-31T11:56:39.204Z",
       "exitCode": 0,
-      "durationMs": 6653,
+      "durationMs": 5323,
       "status": "PASS",
       "output": "03_views_functions_output.txt"
     },
@@ -40,9 +40,9 @@
       "file": "04_transactions_procedures.sql",
       "sha256": "30e6872e132a99ae",
       "mode": "TRANSACTION ROLLBACK",
-      "timestamp": "2026-12-31T02:03:15.842Z",
+      "timestamp": "2026-12-31T11:56:44.531Z",
       "exitCode": 0,
-      "durationMs": 10418,
+      "durationMs": 7780,
       "status": "PASS",
       "output": "04_transactions_procedures_output.txt"
     },
@@ -51,9 +51,9 @@
       "file": "05_triggers_constraints.sql",
       "sha256": "6441abfed96878a1",
       "mode": "TRANSACTION ROLLBACK",
-      "timestamp": "2026-12-31T02:03:26.261Z",
+      "timestamp": "2026-12-31T11:56:52.320Z",
       "exitCode": 0,
-      "durationMs": 3708,
+      "durationMs": 2951,
       "status": "PASS",
       "output": "05_triggers_constraints_output.txt"
     },
@@ -62,9 +62,9 @@
       "file": "06_indexes_explain.sql",
       "sha256": "b43a85017786d266",
       "mode": "READ-ONLY (EXPLAIN ANALYZE)",
-      "timestamp": "2026-12-31T02:03:29.970Z",
+      "timestamp": "2026-12-31T11:56:55.274Z",
       "exitCode": 0,
-      "durationMs": 4855,
+      "durationMs": 4157,
       "status": "PASS",
       "output": "06_indexes_explain_output.txt"
     },
@@ -73,9 +73,9 @@
       "file": "07_permissions_rls.sql",
       "sha256": "01eab6b2df0d9b30",
       "mode": "READ-ONLY + ROLLBACK",
-      "timestamp": "2026-12-31T02:03:34.827Z",
+      "timestamp": "2026-12-31T11:56:59.435Z",
       "exitCode": 0,
-      "durationMs": 6611,
+      "durationMs": 4342,
       "status": "PASS",
       "output": "07_permissions_rls_output.txt"
     },
@@ -84,9 +84,9 @@
       "file": "08_integrity_audit.sql",
       "sha256": "99e151649344df25",
       "mode": "READ-ONLY (REPEATABLE READ)",
-      "timestamp": "2026-12-31T02:03:41.439Z",
+      "timestamp": "2026-12-31T11:57:03.782Z",
       "exitCode": 0,
-      "durationMs": 5544,
+      "durationMs": 3482,
       "status": "PASS",
       "output": "08_integrity_audit_output.txt"
     }

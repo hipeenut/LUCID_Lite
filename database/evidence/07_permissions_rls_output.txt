@@ -1,12 +1,12 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:03:34.827Z
+# Timestamp (UTC) : 2026-12-31T11:56:59.435Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/07_permissions_rls.sql (sha256:01eab6b2df0d9b30)
 # Execution Mode  : READ-ONLY + ROLLBACK
 # Exit Code       : 0
-# Duration        : 6611 ms
+# Duration        : 4342 ms
 ========================================================================
       rolname       | rolcanlogin | rolinherit | rolsuper | rolcreaterole | rolcreatedb | rolreplication | rolbypassrls |           security_check            
 --------------------+-------------+------------+----------+---------------+-------------+----------------+--------------+-------------------------------------

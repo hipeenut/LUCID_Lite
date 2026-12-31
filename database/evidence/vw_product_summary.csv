@@ -23,3 +23,1979 @@ product_id,product_name,slug,gender,is_active,category_name,brand_name,active_va
 24,Váy Daily A-line,vay-daily-a-line,WOMEN,t,Váy và đầm,LUCID Essentials,4,429000,439000,133,t
 25,Đầm Linen Summer,dam-linen-summer,WOMEN,t,Váy và đầm,LUCID Weekend,4,699000,709000,10,t
 26,Váy Structured Pleat,vay-structured-pleat,WOMEN,t,Váy và đầm,LUCID Form,4,499000,509000,5,t
+30,Áo thun Minimal #0025,lucid-lite-sp-0025,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,29,t
+31,Áo sơ mi Essential #0026,lucid-lite-sp-0026,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,33,t
+32,Áo khoác Studio #0027,lucid-lite-sp-0027,MEN,t,Áo khoác,LUCID Form,2,329000,339000,37,t
+33,Quần dài Tailored #0028,lucid-lite-sp-0028,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,41,t
+34,Quần short Urban #0029,lucid-lite-sp-0029,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,45,t
+35,Váy và đầm Classic #0030,lucid-lite-sp-0030,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,49,t
+36,Áo thun Soft #0031,lucid-lite-sp-0031,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,53,t
+37,Áo sơ mi Relaxed #0032,lucid-lite-sp-0032,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,57,t
+38,Áo khoác Minimal #0033,lucid-lite-sp-0033,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,42,t
+39,Quần dài Essential #0034,lucid-lite-sp-0034,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,27,t
+40,Quần short Studio #0035,lucid-lite-sp-0035,UNISEX,t,Quần short,LUCID Form,2,689000,699000,31,t
+41,Váy và đầm Tailored #0036,lucid-lite-sp-0036,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,35,t
+42,Áo thun Urban #0037,lucid-lite-sp-0037,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,39,t
+43,Áo sơ mi Classic #0038,lucid-lite-sp-0038,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,43,t
+44,Áo khoác Soft #0039,lucid-lite-sp-0039,MEN,t,Áo khoác,LUCID Form,2,869000,879000,47,t
+45,Quần dài Relaxed #0040,lucid-lite-sp-0040,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,51,t
+46,Quần short Minimal #0041,lucid-lite-sp-0041,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,55,t
+47,Váy và đầm Essential #0042,lucid-lite-sp-0042,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,59,t
+48,Áo thun Studio #0043,lucid-lite-sp-0043,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,25,t
+49,Áo sơ mi Tailored #0044,lucid-lite-sp-0044,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,29,t
+50,Áo khoác Urban #0045,lucid-lite-sp-0045,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,33,t
+51,Quần dài Classic #0046,lucid-lite-sp-0046,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,37,t
+52,Quần short Soft #0047,lucid-lite-sp-0047,UNISEX,t,Quần short,LUCID Form,2,554000,564000,41,t
+53,Váy và đầm Relaxed #0048,lucid-lite-sp-0048,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,45,t
+54,Áo thun Minimal #0049,lucid-lite-sp-0049,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,49,t
+55,Áo sơ mi Essential #0050,lucid-lite-sp-0050,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,53,t
+56,Áo khoác Studio #0051,lucid-lite-sp-0051,MEN,t,Áo khoác,LUCID Form,2,734000,744000,57,t
+57,Quần dài Tailored #0052,lucid-lite-sp-0052,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,42,t
+58,Quần short Urban #0053,lucid-lite-sp-0053,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,27,t
+59,Váy và đầm Classic #0054,lucid-lite-sp-0054,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,31,t
+60,Áo thun Soft #0055,lucid-lite-sp-0055,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,35,t
+61,Áo sơ mi Relaxed #0056,lucid-lite-sp-0056,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,39,t
+62,Áo khoác Minimal #0057,lucid-lite-sp-0057,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,43,t
+63,Quần dài Essential #0058,lucid-lite-sp-0058,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,47,t
+64,Quần short Studio #0059,lucid-lite-sp-0059,UNISEX,t,Quần short,LUCID Form,2,419000,429000,51,t
+65,Váy và đầm Tailored #0060,lucid-lite-sp-0060,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,55,t
+66,Áo thun Urban #0061,lucid-lite-sp-0061,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,59,t
+67,Áo sơ mi Classic #0062,lucid-lite-sp-0062,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,25,t
+68,Áo khoác Soft #0063,lucid-lite-sp-0063,MEN,t,Áo khoác,LUCID Form,2,599000,609000,29,t
+69,Quần dài Relaxed #0064,lucid-lite-sp-0064,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,33,t
+70,Quần short Minimal #0065,lucid-lite-sp-0065,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,37,t
+71,Váy và đầm Essential #0066,lucid-lite-sp-0066,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,41,t
+72,Áo thun Studio #0067,lucid-lite-sp-0067,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,45,t
+73,Áo sơ mi Tailored #0068,lucid-lite-sp-0068,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,49,t
+74,Áo khoác Urban #0069,lucid-lite-sp-0069,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,53,t
+75,Quần dài Classic #0070,lucid-lite-sp-0070,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,57,t
+76,Quần short Soft #0071,lucid-lite-sp-0071,UNISEX,t,Quần short,LUCID Form,2,284000,294000,42,t
+77,Váy và đầm Relaxed #0072,lucid-lite-sp-0072,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,27,t
+78,Áo thun Minimal #0073,lucid-lite-sp-0073,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,31,t
+79,Áo sơ mi Essential #0074,lucid-lite-sp-0074,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,35,t
+80,Áo khoác Studio #0075,lucid-lite-sp-0075,MEN,t,Áo khoác,LUCID Form,2,464000,474000,39,t
+81,Quần dài Tailored #0076,lucid-lite-sp-0076,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,43,t
+82,Quần short Urban #0077,lucid-lite-sp-0077,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,47,t
+83,Váy và đầm Classic #0078,lucid-lite-sp-0078,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,51,t
+84,Áo thun Soft #0079,lucid-lite-sp-0079,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,55,t
+85,Áo sơ mi Relaxed #0080,lucid-lite-sp-0080,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,59,t
+86,Áo khoác Minimal #0081,lucid-lite-sp-0081,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,25,t
+87,Quần dài Essential #0082,lucid-lite-sp-0082,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,29,t
+88,Quần short Studio #0083,lucid-lite-sp-0083,UNISEX,t,Quần short,LUCID Form,2,824000,834000,33,t
+89,Váy và đầm Tailored #0084,lucid-lite-sp-0084,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,37,t
+90,Áo thun Urban #0085,lucid-lite-sp-0085,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,41,t
+91,Áo sơ mi Classic #0086,lucid-lite-sp-0086,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,45,t
+92,Áo khoác Soft #0087,lucid-lite-sp-0087,MEN,t,Áo khoác,LUCID Form,2,329000,339000,49,t
+93,Quần dài Relaxed #0088,lucid-lite-sp-0088,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,53,t
+94,Quần short Minimal #0089,lucid-lite-sp-0089,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,57,t
+95,Váy và đầm Essential #0090,lucid-lite-sp-0090,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,42,t
+96,Áo thun Studio #0091,lucid-lite-sp-0091,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,27,t
+97,Áo sơ mi Tailored #0092,lucid-lite-sp-0092,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,31,t
+98,Áo khoác Urban #0093,lucid-lite-sp-0093,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,35,t
+99,Quần dài Classic #0094,lucid-lite-sp-0094,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,39,t
+100,Quần short Soft #0095,lucid-lite-sp-0095,UNISEX,t,Quần short,LUCID Form,2,689000,699000,43,t
+101,Váy và đầm Relaxed #0096,lucid-lite-sp-0096,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,47,t
+102,Áo thun Minimal #0097,lucid-lite-sp-0097,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,51,t
+103,Áo sơ mi Essential #0098,lucid-lite-sp-0098,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,55,t
+104,Áo khoác Studio #0099,lucid-lite-sp-0099,MEN,t,Áo khoác,LUCID Form,2,869000,879000,59,t
+105,Quần dài Tailored #0100,lucid-lite-sp-0100,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,25,t
+106,Quần short Urban #0101,lucid-lite-sp-0101,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,29,t
+107,Váy và đầm Classic #0102,lucid-lite-sp-0102,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,33,t
+108,Áo thun Soft #0103,lucid-lite-sp-0103,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,37,t
+109,Áo sơ mi Relaxed #0104,lucid-lite-sp-0104,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,41,t
+110,Áo khoác Minimal #0105,lucid-lite-sp-0105,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,45,t
+111,Quần dài Essential #0106,lucid-lite-sp-0106,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,49,t
+112,Quần short Studio #0107,lucid-lite-sp-0107,UNISEX,t,Quần short,LUCID Form,2,554000,564000,53,t
+113,Váy và đầm Tailored #0108,lucid-lite-sp-0108,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,57,t
+114,Áo thun Urban #0109,lucid-lite-sp-0109,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,42,t
+115,Áo sơ mi Classic #0110,lucid-lite-sp-0110,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,27,t
+116,Áo khoác Soft #0111,lucid-lite-sp-0111,MEN,t,Áo khoác,LUCID Form,2,734000,744000,31,t
+117,Quần dài Relaxed #0112,lucid-lite-sp-0112,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,35,t
+118,Quần short Minimal #0113,lucid-lite-sp-0113,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,39,t
+119,Váy và đầm Essential #0114,lucid-lite-sp-0114,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,43,t
+120,Áo thun Studio #0115,lucid-lite-sp-0115,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,47,t
+121,Áo sơ mi Tailored #0116,lucid-lite-sp-0116,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,51,t
+122,Áo khoác Urban #0117,lucid-lite-sp-0117,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,55,t
+123,Quần dài Classic #0118,lucid-lite-sp-0118,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,59,t
+124,Quần short Soft #0119,lucid-lite-sp-0119,UNISEX,t,Quần short,LUCID Form,2,419000,429000,25,t
+125,Váy và đầm Relaxed #0120,lucid-lite-sp-0120,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,29,t
+126,Áo thun Minimal #0121,lucid-lite-sp-0121,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,33,t
+127,Áo sơ mi Essential #0122,lucid-lite-sp-0122,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,37,t
+128,Áo khoác Studio #0123,lucid-lite-sp-0123,MEN,t,Áo khoác,LUCID Form,2,599000,609000,41,t
+129,Quần dài Tailored #0124,lucid-lite-sp-0124,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,45,t
+130,Quần short Urban #0125,lucid-lite-sp-0125,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,49,t
+131,Váy và đầm Classic #0126,lucid-lite-sp-0126,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,53,t
+132,Áo thun Soft #0127,lucid-lite-sp-0127,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,57,t
+133,Áo sơ mi Relaxed #0128,lucid-lite-sp-0128,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,42,t
+134,Áo khoác Minimal #0129,lucid-lite-sp-0129,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,27,t
+135,Quần dài Essential #0130,lucid-lite-sp-0130,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,31,t
+136,Quần short Studio #0131,lucid-lite-sp-0131,UNISEX,t,Quần short,LUCID Form,2,284000,294000,35,t
+137,Váy và đầm Tailored #0132,lucid-lite-sp-0132,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,39,t
+138,Áo thun Urban #0133,lucid-lite-sp-0133,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,43,t
+139,Áo sơ mi Classic #0134,lucid-lite-sp-0134,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,47,t
+140,Áo khoác Soft #0135,lucid-lite-sp-0135,MEN,t,Áo khoác,LUCID Form,2,464000,474000,51,t
+141,Quần dài Relaxed #0136,lucid-lite-sp-0136,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,55,t
+142,Quần short Minimal #0137,lucid-lite-sp-0137,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,59,t
+143,Váy và đầm Essential #0138,lucid-lite-sp-0138,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,25,t
+144,Áo thun Studio #0139,lucid-lite-sp-0139,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,29,t
+145,Áo sơ mi Tailored #0140,lucid-lite-sp-0140,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,33,t
+146,Áo khoác Urban #0141,lucid-lite-sp-0141,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,37,t
+147,Quần dài Classic #0142,lucid-lite-sp-0142,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,41,t
+148,Quần short Soft #0143,lucid-lite-sp-0143,UNISEX,t,Quần short,LUCID Form,2,824000,834000,45,t
+149,Váy và đầm Relaxed #0144,lucid-lite-sp-0144,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,49,t
+150,Áo thun Minimal #0145,lucid-lite-sp-0145,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,53,t
+151,Áo sơ mi Essential #0146,lucid-lite-sp-0146,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,57,t
+152,Áo khoác Studio #0147,lucid-lite-sp-0147,MEN,t,Áo khoác,LUCID Form,2,329000,339000,42,t
+153,Quần dài Tailored #0148,lucid-lite-sp-0148,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,27,t
+154,Quần short Urban #0149,lucid-lite-sp-0149,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,31,t
+155,Váy và đầm Classic #0150,lucid-lite-sp-0150,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,35,t
+156,Áo thun Soft #0151,lucid-lite-sp-0151,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,39,t
+157,Áo sơ mi Relaxed #0152,lucid-lite-sp-0152,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,43,t
+158,Áo khoác Minimal #0153,lucid-lite-sp-0153,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,47,t
+159,Quần dài Essential #0154,lucid-lite-sp-0154,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,51,t
+160,Quần short Studio #0155,lucid-lite-sp-0155,UNISEX,t,Quần short,LUCID Form,2,689000,699000,55,t
+161,Váy và đầm Tailored #0156,lucid-lite-sp-0156,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,59,t
+162,Áo thun Urban #0157,lucid-lite-sp-0157,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,25,t
+163,Áo sơ mi Classic #0158,lucid-lite-sp-0158,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,29,t
+164,Áo khoác Soft #0159,lucid-lite-sp-0159,MEN,t,Áo khoác,LUCID Form,2,869000,879000,33,t
+165,Quần dài Relaxed #0160,lucid-lite-sp-0160,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,37,t
+166,Quần short Minimal #0161,lucid-lite-sp-0161,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,41,t
+167,Váy và đầm Essential #0162,lucid-lite-sp-0162,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,45,t
+168,Áo thun Studio #0163,lucid-lite-sp-0163,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,49,t
+169,Áo sơ mi Tailored #0164,lucid-lite-sp-0164,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,53,t
+170,Áo khoác Urban #0165,lucid-lite-sp-0165,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,57,t
+171,Quần dài Classic #0166,lucid-lite-sp-0166,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,42,t
+172,Quần short Soft #0167,lucid-lite-sp-0167,UNISEX,t,Quần short,LUCID Form,2,554000,564000,27,t
+173,Váy và đầm Relaxed #0168,lucid-lite-sp-0168,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,31,t
+174,Áo thun Minimal #0169,lucid-lite-sp-0169,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,35,t
+175,Áo sơ mi Essential #0170,lucid-lite-sp-0170,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,39,t
+176,Áo khoác Studio #0171,lucid-lite-sp-0171,MEN,t,Áo khoác,LUCID Form,2,734000,744000,43,t
+177,Quần dài Tailored #0172,lucid-lite-sp-0172,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,47,t
+178,Quần short Urban #0173,lucid-lite-sp-0173,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,51,t
+179,Váy và đầm Classic #0174,lucid-lite-sp-0174,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,55,t
+180,Áo thun Soft #0175,lucid-lite-sp-0175,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,59,t
+181,Áo sơ mi Relaxed #0176,lucid-lite-sp-0176,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,25,t
+182,Áo khoác Minimal #0177,lucid-lite-sp-0177,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,29,t
+183,Quần dài Essential #0178,lucid-lite-sp-0178,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,33,t
+184,Quần short Studio #0179,lucid-lite-sp-0179,UNISEX,t,Quần short,LUCID Form,2,419000,429000,37,t
+185,Váy và đầm Tailored #0180,lucid-lite-sp-0180,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,41,t
+186,Áo thun Urban #0181,lucid-lite-sp-0181,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,45,t
+187,Áo sơ mi Classic #0182,lucid-lite-sp-0182,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,49,t
+188,Áo khoác Soft #0183,lucid-lite-sp-0183,MEN,t,Áo khoác,LUCID Form,2,599000,609000,53,t
+189,Quần dài Relaxed #0184,lucid-lite-sp-0184,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,57,t
+190,Quần short Minimal #0185,lucid-lite-sp-0185,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,42,t
+191,Váy và đầm Essential #0186,lucid-lite-sp-0186,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,27,t
+192,Áo thun Studio #0187,lucid-lite-sp-0187,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,31,t
+193,Áo sơ mi Tailored #0188,lucid-lite-sp-0188,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,35,t
+194,Áo khoác Urban #0189,lucid-lite-sp-0189,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,39,t
+195,Quần dài Classic #0190,lucid-lite-sp-0190,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,43,t
+196,Quần short Soft #0191,lucid-lite-sp-0191,UNISEX,t,Quần short,LUCID Form,2,284000,294000,47,t
+197,Váy và đầm Relaxed #0192,lucid-lite-sp-0192,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,51,t
+198,Áo thun Minimal #0193,lucid-lite-sp-0193,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,55,t
+199,Áo sơ mi Essential #0194,lucid-lite-sp-0194,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,59,t
+200,Áo khoác Studio #0195,lucid-lite-sp-0195,MEN,t,Áo khoác,LUCID Form,2,464000,474000,25,t
+201,Quần dài Tailored #0196,lucid-lite-sp-0196,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,29,t
+202,Quần short Urban #0197,lucid-lite-sp-0197,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,33,t
+203,Váy và đầm Classic #0198,lucid-lite-sp-0198,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,37,t
+204,Áo thun Soft #0199,lucid-lite-sp-0199,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,41,t
+205,Áo sơ mi Relaxed #0200,lucid-lite-sp-0200,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,45,t
+206,Áo khoác Minimal #0201,lucid-lite-sp-0201,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,49,t
+207,Quần dài Essential #0202,lucid-lite-sp-0202,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,53,t
+208,Quần short Studio #0203,lucid-lite-sp-0203,UNISEX,t,Quần short,LUCID Form,2,824000,834000,57,t
+209,Váy và đầm Tailored #0204,lucid-lite-sp-0204,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,42,t
+210,Áo thun Urban #0205,lucid-lite-sp-0205,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,27,t
+211,Áo sơ mi Classic #0206,lucid-lite-sp-0206,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,31,t
+212,Áo khoác Soft #0207,lucid-lite-sp-0207,MEN,t,Áo khoác,LUCID Form,2,329000,339000,35,t
+213,Quần dài Relaxed #0208,lucid-lite-sp-0208,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,39,t
+214,Quần short Minimal #0209,lucid-lite-sp-0209,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,43,t
+215,Váy và đầm Essential #0210,lucid-lite-sp-0210,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,47,t
+216,Áo thun Studio #0211,lucid-lite-sp-0211,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,51,t
+217,Áo sơ mi Tailored #0212,lucid-lite-sp-0212,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,55,t
+218,Áo khoác Urban #0213,lucid-lite-sp-0213,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,59,t
+219,Quần dài Classic #0214,lucid-lite-sp-0214,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,25,t
+220,Quần short Soft #0215,lucid-lite-sp-0215,UNISEX,t,Quần short,LUCID Form,2,689000,699000,29,t
+221,Váy và đầm Relaxed #0216,lucid-lite-sp-0216,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,33,t
+222,Áo thun Minimal #0217,lucid-lite-sp-0217,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,37,t
+223,Áo sơ mi Essential #0218,lucid-lite-sp-0218,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,41,t
+224,Áo khoác Studio #0219,lucid-lite-sp-0219,MEN,t,Áo khoác,LUCID Form,2,869000,879000,45,t
+225,Quần dài Tailored #0220,lucid-lite-sp-0220,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,49,t
+226,Quần short Urban #0221,lucid-lite-sp-0221,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,53,t
+227,Váy và đầm Classic #0222,lucid-lite-sp-0222,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,57,t
+228,Áo thun Soft #0223,lucid-lite-sp-0223,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,42,t
+229,Áo sơ mi Relaxed #0224,lucid-lite-sp-0224,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,27,t
+230,Áo khoác Minimal #0225,lucid-lite-sp-0225,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,31,t
+231,Quần dài Essential #0226,lucid-lite-sp-0226,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,35,t
+232,Quần short Studio #0227,lucid-lite-sp-0227,UNISEX,t,Quần short,LUCID Form,2,554000,564000,39,t
+233,Váy và đầm Tailored #0228,lucid-lite-sp-0228,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,43,t
+234,Áo thun Urban #0229,lucid-lite-sp-0229,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,47,t
+235,Áo sơ mi Classic #0230,lucid-lite-sp-0230,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,51,t
+236,Áo khoác Soft #0231,lucid-lite-sp-0231,MEN,t,Áo khoác,LUCID Form,2,734000,744000,55,t
+237,Quần dài Relaxed #0232,lucid-lite-sp-0232,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,59,t
+238,Quần short Minimal #0233,lucid-lite-sp-0233,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,25,t
+239,Váy và đầm Essential #0234,lucid-lite-sp-0234,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,29,t
+240,Áo thun Studio #0235,lucid-lite-sp-0235,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,33,t
+241,Áo sơ mi Tailored #0236,lucid-lite-sp-0236,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,37,t
+242,Áo khoác Urban #0237,lucid-lite-sp-0237,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,41,t
+243,Quần dài Classic #0238,lucid-lite-sp-0238,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,45,t
+244,Quần short Soft #0239,lucid-lite-sp-0239,UNISEX,t,Quần short,LUCID Form,2,419000,429000,49,t
+245,Váy và đầm Relaxed #0240,lucid-lite-sp-0240,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,53,t
+246,Áo thun Minimal #0241,lucid-lite-sp-0241,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,57,t
+247,Áo sơ mi Essential #0242,lucid-lite-sp-0242,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,42,t
+248,Áo khoác Studio #0243,lucid-lite-sp-0243,MEN,t,Áo khoác,LUCID Form,2,599000,609000,27,t
+249,Quần dài Tailored #0244,lucid-lite-sp-0244,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,31,t
+250,Quần short Urban #0245,lucid-lite-sp-0245,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,35,t
+251,Váy và đầm Classic #0246,lucid-lite-sp-0246,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,39,t
+252,Áo thun Soft #0247,lucid-lite-sp-0247,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,43,t
+253,Áo sơ mi Relaxed #0248,lucid-lite-sp-0248,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,47,t
+254,Áo khoác Minimal #0249,lucid-lite-sp-0249,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,51,t
+255,Quần dài Essential #0250,lucid-lite-sp-0250,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,55,t
+256,Quần short Studio #0251,lucid-lite-sp-0251,UNISEX,t,Quần short,LUCID Form,2,284000,294000,59,t
+257,Váy và đầm Tailored #0252,lucid-lite-sp-0252,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,25,t
+258,Áo thun Urban #0253,lucid-lite-sp-0253,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,29,t
+259,Áo sơ mi Classic #0254,lucid-lite-sp-0254,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,33,t
+260,Áo khoác Soft #0255,lucid-lite-sp-0255,MEN,t,Áo khoác,LUCID Form,2,464000,474000,37,t
+261,Quần dài Relaxed #0256,lucid-lite-sp-0256,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,41,t
+262,Quần short Minimal #0257,lucid-lite-sp-0257,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,45,t
+263,Váy và đầm Essential #0258,lucid-lite-sp-0258,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,49,t
+264,Áo thun Studio #0259,lucid-lite-sp-0259,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,53,t
+265,Áo sơ mi Tailored #0260,lucid-lite-sp-0260,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,57,t
+266,Áo khoác Urban #0261,lucid-lite-sp-0261,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,42,t
+267,Quần dài Classic #0262,lucid-lite-sp-0262,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,27,t
+268,Quần short Soft #0263,lucid-lite-sp-0263,UNISEX,t,Quần short,LUCID Form,2,824000,834000,31,t
+269,Váy và đầm Relaxed #0264,lucid-lite-sp-0264,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,35,t
+270,Áo thun Minimal #0265,lucid-lite-sp-0265,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,39,t
+271,Áo sơ mi Essential #0266,lucid-lite-sp-0266,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,43,t
+272,Áo khoác Studio #0267,lucid-lite-sp-0267,MEN,t,Áo khoác,LUCID Form,2,329000,339000,47,t
+273,Quần dài Tailored #0268,lucid-lite-sp-0268,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,51,t
+274,Quần short Urban #0269,lucid-lite-sp-0269,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,55,t
+275,Váy và đầm Classic #0270,lucid-lite-sp-0270,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,59,t
+276,Áo thun Soft #0271,lucid-lite-sp-0271,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,25,t
+277,Áo sơ mi Relaxed #0272,lucid-lite-sp-0272,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,29,t
+278,Áo khoác Minimal #0273,lucid-lite-sp-0273,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,33,t
+279,Quần dài Essential #0274,lucid-lite-sp-0274,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,37,t
+280,Quần short Studio #0275,lucid-lite-sp-0275,UNISEX,t,Quần short,LUCID Form,2,689000,699000,41,t
+281,Váy và đầm Tailored #0276,lucid-lite-sp-0276,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,45,t
+282,Áo thun Urban #0277,lucid-lite-sp-0277,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,49,t
+283,Áo sơ mi Classic #0278,lucid-lite-sp-0278,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,53,t
+284,Áo khoác Soft #0279,lucid-lite-sp-0279,MEN,t,Áo khoác,LUCID Form,2,869000,879000,57,t
+285,Quần dài Relaxed #0280,lucid-lite-sp-0280,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,42,t
+286,Quần short Minimal #0281,lucid-lite-sp-0281,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,27,t
+287,Váy và đầm Essential #0282,lucid-lite-sp-0282,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,31,t
+288,Áo thun Studio #0283,lucid-lite-sp-0283,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,35,t
+289,Áo sơ mi Tailored #0284,lucid-lite-sp-0284,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,39,t
+290,Áo khoác Urban #0285,lucid-lite-sp-0285,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,43,t
+291,Quần dài Classic #0286,lucid-lite-sp-0286,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,47,t
+292,Quần short Soft #0287,lucid-lite-sp-0287,UNISEX,t,Quần short,LUCID Form,2,554000,564000,51,t
+293,Váy và đầm Relaxed #0288,lucid-lite-sp-0288,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,55,t
+294,Áo thun Minimal #0289,lucid-lite-sp-0289,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,59,t
+295,Áo sơ mi Essential #0290,lucid-lite-sp-0290,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,25,t
+296,Áo khoác Studio #0291,lucid-lite-sp-0291,MEN,t,Áo khoác,LUCID Form,2,734000,744000,29,t
+297,Quần dài Tailored #0292,lucid-lite-sp-0292,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,33,t
+298,Quần short Urban #0293,lucid-lite-sp-0293,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,37,t
+299,Váy và đầm Classic #0294,lucid-lite-sp-0294,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,41,t
+300,Áo thun Soft #0295,lucid-lite-sp-0295,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,45,t
+301,Áo sơ mi Relaxed #0296,lucid-lite-sp-0296,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,49,t
+302,Áo khoác Minimal #0297,lucid-lite-sp-0297,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,53,t
+303,Quần dài Essential #0298,lucid-lite-sp-0298,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,57,t
+304,Quần short Studio #0299,lucid-lite-sp-0299,UNISEX,t,Quần short,LUCID Form,2,419000,429000,42,t
+305,Váy và đầm Tailored #0300,lucid-lite-sp-0300,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,27,t
+306,Áo thun Urban #0301,lucid-lite-sp-0301,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,31,t
+307,Áo sơ mi Classic #0302,lucid-lite-sp-0302,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,35,t
+308,Áo khoác Soft #0303,lucid-lite-sp-0303,MEN,t,Áo khoác,LUCID Form,2,599000,609000,39,t
+309,Quần dài Relaxed #0304,lucid-lite-sp-0304,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,43,t
+310,Quần short Minimal #0305,lucid-lite-sp-0305,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,47,t
+311,Váy và đầm Essential #0306,lucid-lite-sp-0306,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,51,t
+312,Áo thun Studio #0307,lucid-lite-sp-0307,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,55,t
+313,Áo sơ mi Tailored #0308,lucid-lite-sp-0308,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,59,t
+314,Áo khoác Urban #0309,lucid-lite-sp-0309,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,25,t
+315,Quần dài Classic #0310,lucid-lite-sp-0310,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,29,t
+316,Quần short Soft #0311,lucid-lite-sp-0311,UNISEX,t,Quần short,LUCID Form,2,284000,294000,33,t
+317,Váy và đầm Relaxed #0312,lucid-lite-sp-0312,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,37,t
+318,Áo thun Minimal #0313,lucid-lite-sp-0313,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,41,t
+319,Áo sơ mi Essential #0314,lucid-lite-sp-0314,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,45,t
+320,Áo khoác Studio #0315,lucid-lite-sp-0315,MEN,t,Áo khoác,LUCID Form,2,464000,474000,49,t
+321,Quần dài Tailored #0316,lucid-lite-sp-0316,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,53,t
+322,Quần short Urban #0317,lucid-lite-sp-0317,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,57,t
+323,Váy và đầm Classic #0318,lucid-lite-sp-0318,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,42,t
+324,Áo thun Soft #0319,lucid-lite-sp-0319,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,27,t
+325,Áo sơ mi Relaxed #0320,lucid-lite-sp-0320,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,31,t
+326,Áo khoác Minimal #0321,lucid-lite-sp-0321,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,35,t
+327,Quần dài Essential #0322,lucid-lite-sp-0322,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,39,t
+328,Quần short Studio #0323,lucid-lite-sp-0323,UNISEX,t,Quần short,LUCID Form,2,824000,834000,43,t
+329,Váy và đầm Tailored #0324,lucid-lite-sp-0324,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,47,t
+330,Áo thun Urban #0325,lucid-lite-sp-0325,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,51,t
+331,Áo sơ mi Classic #0326,lucid-lite-sp-0326,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,55,t
+332,Áo khoác Soft #0327,lucid-lite-sp-0327,MEN,t,Áo khoác,LUCID Form,2,329000,339000,59,t
+333,Quần dài Relaxed #0328,lucid-lite-sp-0328,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,25,t
+334,Quần short Minimal #0329,lucid-lite-sp-0329,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,29,t
+335,Váy và đầm Essential #0330,lucid-lite-sp-0330,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,33,t
+336,Áo thun Studio #0331,lucid-lite-sp-0331,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,37,t
+337,Áo sơ mi Tailored #0332,lucid-lite-sp-0332,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,41,t
+338,Áo khoác Urban #0333,lucid-lite-sp-0333,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,45,t
+339,Quần dài Classic #0334,lucid-lite-sp-0334,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,49,t
+340,Quần short Soft #0335,lucid-lite-sp-0335,UNISEX,t,Quần short,LUCID Form,2,689000,699000,53,t
+341,Váy và đầm Relaxed #0336,lucid-lite-sp-0336,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,57,t
+342,Áo thun Minimal #0337,lucid-lite-sp-0337,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,42,t
+343,Áo sơ mi Essential #0338,lucid-lite-sp-0338,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,27,t
+344,Áo khoác Studio #0339,lucid-lite-sp-0339,MEN,t,Áo khoác,LUCID Form,2,869000,879000,31,t
+345,Quần dài Tailored #0340,lucid-lite-sp-0340,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,35,t
+346,Quần short Urban #0341,lucid-lite-sp-0341,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,39,t
+347,Váy và đầm Classic #0342,lucid-lite-sp-0342,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,43,t
+348,Áo thun Soft #0343,lucid-lite-sp-0343,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,47,t
+349,Áo sơ mi Relaxed #0344,lucid-lite-sp-0344,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,51,t
+350,Áo khoác Minimal #0345,lucid-lite-sp-0345,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,55,t
+351,Quần dài Essential #0346,lucid-lite-sp-0346,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,59,t
+352,Quần short Studio #0347,lucid-lite-sp-0347,UNISEX,t,Quần short,LUCID Form,2,554000,564000,25,t
+353,Váy và đầm Tailored #0348,lucid-lite-sp-0348,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,29,t
+354,Áo thun Urban #0349,lucid-lite-sp-0349,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,33,t
+355,Áo sơ mi Classic #0350,lucid-lite-sp-0350,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,37,t
+356,Áo khoác Soft #0351,lucid-lite-sp-0351,MEN,t,Áo khoác,LUCID Form,2,734000,744000,41,t
+357,Quần dài Relaxed #0352,lucid-lite-sp-0352,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,45,t
+358,Quần short Minimal #0353,lucid-lite-sp-0353,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,49,t
+359,Váy và đầm Essential #0354,lucid-lite-sp-0354,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,53,t
+360,Áo thun Studio #0355,lucid-lite-sp-0355,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,57,t
+361,Áo sơ mi Tailored #0356,lucid-lite-sp-0356,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,42,t
+362,Áo khoác Urban #0357,lucid-lite-sp-0357,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,27,t
+363,Quần dài Classic #0358,lucid-lite-sp-0358,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,31,t
+364,Quần short Soft #0359,lucid-lite-sp-0359,UNISEX,t,Quần short,LUCID Form,2,419000,429000,35,t
+365,Váy và đầm Relaxed #0360,lucid-lite-sp-0360,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,39,t
+366,Áo thun Minimal #0361,lucid-lite-sp-0361,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,43,t
+367,Áo sơ mi Essential #0362,lucid-lite-sp-0362,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,47,t
+368,Áo khoác Studio #0363,lucid-lite-sp-0363,MEN,t,Áo khoác,LUCID Form,2,599000,609000,51,t
+369,Quần dài Tailored #0364,lucid-lite-sp-0364,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,55,t
+370,Quần short Urban #0365,lucid-lite-sp-0365,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,59,t
+371,Váy và đầm Classic #0366,lucid-lite-sp-0366,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,25,t
+372,Áo thun Soft #0367,lucid-lite-sp-0367,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,29,t
+373,Áo sơ mi Relaxed #0368,lucid-lite-sp-0368,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,33,t
+374,Áo khoác Minimal #0369,lucid-lite-sp-0369,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,37,t
+375,Quần dài Essential #0370,lucid-lite-sp-0370,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,41,t
+376,Quần short Studio #0371,lucid-lite-sp-0371,UNISEX,t,Quần short,LUCID Form,2,284000,294000,45,t
+377,Váy và đầm Tailored #0372,lucid-lite-sp-0372,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,49,t
+378,Áo thun Urban #0373,lucid-lite-sp-0373,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,53,t
+379,Áo sơ mi Classic #0374,lucid-lite-sp-0374,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,57,t
+380,Áo khoác Soft #0375,lucid-lite-sp-0375,MEN,t,Áo khoác,LUCID Form,2,464000,474000,42,t
+381,Quần dài Relaxed #0376,lucid-lite-sp-0376,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,27,t
+382,Quần short Minimal #0377,lucid-lite-sp-0377,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,31,t
+383,Váy và đầm Essential #0378,lucid-lite-sp-0378,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,35,t
+384,Áo thun Studio #0379,lucid-lite-sp-0379,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,39,t
+385,Áo sơ mi Tailored #0380,lucid-lite-sp-0380,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,43,t
+386,Áo khoác Urban #0381,lucid-lite-sp-0381,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,47,t
+387,Quần dài Classic #0382,lucid-lite-sp-0382,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,51,t
+388,Quần short Soft #0383,lucid-lite-sp-0383,UNISEX,t,Quần short,LUCID Form,2,824000,834000,55,t
+389,Váy và đầm Relaxed #0384,lucid-lite-sp-0384,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,59,t
+390,Áo thun Minimal #0385,lucid-lite-sp-0385,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,25,t
+391,Áo sơ mi Essential #0386,lucid-lite-sp-0386,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,29,t
+392,Áo khoác Studio #0387,lucid-lite-sp-0387,MEN,t,Áo khoác,LUCID Form,2,329000,339000,33,t
+393,Quần dài Tailored #0388,lucid-lite-sp-0388,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,37,t
+394,Quần short Urban #0389,lucid-lite-sp-0389,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,41,t
+395,Váy và đầm Classic #0390,lucid-lite-sp-0390,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,45,t
+396,Áo thun Soft #0391,lucid-lite-sp-0391,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,49,t
+397,Áo sơ mi Relaxed #0392,lucid-lite-sp-0392,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,53,t
+398,Áo khoác Minimal #0393,lucid-lite-sp-0393,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,57,t
+399,Quần dài Essential #0394,lucid-lite-sp-0394,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,42,t
+400,Quần short Studio #0395,lucid-lite-sp-0395,UNISEX,t,Quần short,LUCID Form,2,689000,699000,27,t
+401,Váy và đầm Tailored #0396,lucid-lite-sp-0396,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,31,t
+402,Áo thun Urban #0397,lucid-lite-sp-0397,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,35,t
+403,Áo sơ mi Classic #0398,lucid-lite-sp-0398,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,39,t
+404,Áo khoác Soft #0399,lucid-lite-sp-0399,MEN,t,Áo khoác,LUCID Form,2,869000,879000,43,t
+405,Quần dài Relaxed #0400,lucid-lite-sp-0400,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,47,t
+406,Quần short Minimal #0401,lucid-lite-sp-0401,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,51,t
+407,Váy và đầm Essential #0402,lucid-lite-sp-0402,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,55,t
+408,Áo thun Studio #0403,lucid-lite-sp-0403,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,59,t
+409,Áo sơ mi Tailored #0404,lucid-lite-sp-0404,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,25,t
+410,Áo khoác Urban #0405,lucid-lite-sp-0405,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,29,t
+411,Quần dài Classic #0406,lucid-lite-sp-0406,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,33,t
+412,Quần short Soft #0407,lucid-lite-sp-0407,UNISEX,t,Quần short,LUCID Form,2,554000,564000,37,t
+413,Váy và đầm Relaxed #0408,lucid-lite-sp-0408,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,41,t
+414,Áo thun Minimal #0409,lucid-lite-sp-0409,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,45,t
+415,Áo sơ mi Essential #0410,lucid-lite-sp-0410,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,49,t
+416,Áo khoác Studio #0411,lucid-lite-sp-0411,MEN,t,Áo khoác,LUCID Form,2,734000,744000,53,t
+417,Quần dài Tailored #0412,lucid-lite-sp-0412,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,57,t
+418,Quần short Urban #0413,lucid-lite-sp-0413,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,42,t
+419,Váy và đầm Classic #0414,lucid-lite-sp-0414,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,27,t
+420,Áo thun Soft #0415,lucid-lite-sp-0415,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,31,t
+421,Áo sơ mi Relaxed #0416,lucid-lite-sp-0416,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,35,t
+422,Áo khoác Minimal #0417,lucid-lite-sp-0417,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,39,t
+423,Quần dài Essential #0418,lucid-lite-sp-0418,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,43,t
+424,Quần short Studio #0419,lucid-lite-sp-0419,UNISEX,t,Quần short,LUCID Form,2,419000,429000,47,t
+425,Váy và đầm Tailored #0420,lucid-lite-sp-0420,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,51,t
+426,Áo thun Urban #0421,lucid-lite-sp-0421,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,55,t
+427,Áo sơ mi Classic #0422,lucid-lite-sp-0422,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,59,t
+428,Áo khoác Soft #0423,lucid-lite-sp-0423,MEN,t,Áo khoác,LUCID Form,2,599000,609000,25,t
+429,Quần dài Relaxed #0424,lucid-lite-sp-0424,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,29,t
+430,Quần short Minimal #0425,lucid-lite-sp-0425,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,33,t
+431,Váy và đầm Essential #0426,lucid-lite-sp-0426,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,37,t
+432,Áo thun Studio #0427,lucid-lite-sp-0427,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,41,t
+433,Áo sơ mi Tailored #0428,lucid-lite-sp-0428,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,45,t
+434,Áo khoác Urban #0429,lucid-lite-sp-0429,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,49,t
+435,Quần dài Classic #0430,lucid-lite-sp-0430,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,53,t
+436,Quần short Soft #0431,lucid-lite-sp-0431,UNISEX,t,Quần short,LUCID Form,2,284000,294000,57,t
+437,Váy và đầm Relaxed #0432,lucid-lite-sp-0432,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,42,t
+438,Áo thun Minimal #0433,lucid-lite-sp-0433,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,27,t
+439,Áo sơ mi Essential #0434,lucid-lite-sp-0434,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,31,t
+440,Áo khoác Studio #0435,lucid-lite-sp-0435,MEN,t,Áo khoác,LUCID Form,2,464000,474000,35,t
+441,Quần dài Tailored #0436,lucid-lite-sp-0436,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,39,t
+442,Quần short Urban #0437,lucid-lite-sp-0437,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,43,t
+443,Váy và đầm Classic #0438,lucid-lite-sp-0438,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,47,t
+444,Áo thun Soft #0439,lucid-lite-sp-0439,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,51,t
+445,Áo sơ mi Relaxed #0440,lucid-lite-sp-0440,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,55,t
+446,Áo khoác Minimal #0441,lucid-lite-sp-0441,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,59,t
+447,Quần dài Essential #0442,lucid-lite-sp-0442,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,25,t
+448,Quần short Studio #0443,lucid-lite-sp-0443,UNISEX,t,Quần short,LUCID Form,2,824000,834000,29,t
+449,Váy và đầm Tailored #0444,lucid-lite-sp-0444,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,33,t
+450,Áo thun Urban #0445,lucid-lite-sp-0445,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,37,t
+451,Áo sơ mi Classic #0446,lucid-lite-sp-0446,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,41,t
+452,Áo khoác Soft #0447,lucid-lite-sp-0447,MEN,t,Áo khoác,LUCID Form,2,329000,339000,45,t
+453,Quần dài Relaxed #0448,lucid-lite-sp-0448,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,49,t
+454,Quần short Minimal #0449,lucid-lite-sp-0449,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,53,t
+455,Váy và đầm Essential #0450,lucid-lite-sp-0450,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,57,t
+456,Áo thun Studio #0451,lucid-lite-sp-0451,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,42,t
+457,Áo sơ mi Tailored #0452,lucid-lite-sp-0452,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,27,t
+458,Áo khoác Urban #0453,lucid-lite-sp-0453,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,31,t
+459,Quần dài Classic #0454,lucid-lite-sp-0454,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,35,t
+460,Quần short Soft #0455,lucid-lite-sp-0455,UNISEX,t,Quần short,LUCID Form,2,689000,699000,39,t
+461,Váy và đầm Relaxed #0456,lucid-lite-sp-0456,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,43,t
+462,Áo thun Minimal #0457,lucid-lite-sp-0457,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,47,t
+463,Áo sơ mi Essential #0458,lucid-lite-sp-0458,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,51,t
+464,Áo khoác Studio #0459,lucid-lite-sp-0459,MEN,t,Áo khoác,LUCID Form,2,869000,879000,55,t
+465,Quần dài Tailored #0460,lucid-lite-sp-0460,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,59,t
+466,Quần short Urban #0461,lucid-lite-sp-0461,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,25,t
+467,Váy và đầm Classic #0462,lucid-lite-sp-0462,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,29,t
+468,Áo thun Soft #0463,lucid-lite-sp-0463,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,33,t
+469,Áo sơ mi Relaxed #0464,lucid-lite-sp-0464,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,37,t
+470,Áo khoác Minimal #0465,lucid-lite-sp-0465,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,41,t
+471,Quần dài Essential #0466,lucid-lite-sp-0466,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,45,t
+472,Quần short Studio #0467,lucid-lite-sp-0467,UNISEX,t,Quần short,LUCID Form,2,554000,564000,49,t
+473,Váy và đầm Tailored #0468,lucid-lite-sp-0468,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,53,t
+474,Áo thun Urban #0469,lucid-lite-sp-0469,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,57,t
+475,Áo sơ mi Classic #0470,lucid-lite-sp-0470,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,42,t
+476,Áo khoác Soft #0471,lucid-lite-sp-0471,MEN,t,Áo khoác,LUCID Form,2,734000,744000,27,t
+477,Quần dài Relaxed #0472,lucid-lite-sp-0472,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,31,t
+478,Quần short Minimal #0473,lucid-lite-sp-0473,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,35,t
+479,Váy và đầm Essential #0474,lucid-lite-sp-0474,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,39,t
+480,Áo thun Studio #0475,lucid-lite-sp-0475,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,43,t
+481,Áo sơ mi Tailored #0476,lucid-lite-sp-0476,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,47,t
+482,Áo khoác Urban #0477,lucid-lite-sp-0477,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,51,t
+483,Quần dài Classic #0478,lucid-lite-sp-0478,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,55,t
+484,Quần short Soft #0479,lucid-lite-sp-0479,UNISEX,t,Quần short,LUCID Form,2,419000,429000,59,t
+485,Váy và đầm Relaxed #0480,lucid-lite-sp-0480,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,25,t
+486,Áo thun Minimal #0481,lucid-lite-sp-0481,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,29,t
+487,Áo sơ mi Essential #0482,lucid-lite-sp-0482,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,33,t
+488,Áo khoác Studio #0483,lucid-lite-sp-0483,MEN,t,Áo khoác,LUCID Form,2,599000,609000,37,t
+489,Quần dài Tailored #0484,lucid-lite-sp-0484,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,41,t
+490,Quần short Urban #0485,lucid-lite-sp-0485,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,45,t
+491,Váy và đầm Classic #0486,lucid-lite-sp-0486,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,49,t
+492,Áo thun Soft #0487,lucid-lite-sp-0487,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,53,t
+493,Áo sơ mi Relaxed #0488,lucid-lite-sp-0488,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,57,t
+494,Áo khoác Minimal #0489,lucid-lite-sp-0489,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,42,t
+495,Quần dài Essential #0490,lucid-lite-sp-0490,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,27,t
+496,Quần short Studio #0491,lucid-lite-sp-0491,UNISEX,t,Quần short,LUCID Form,2,284000,294000,31,t
+497,Váy và đầm Tailored #0492,lucid-lite-sp-0492,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,35,t
+498,Áo thun Urban #0493,lucid-lite-sp-0493,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,39,t
+499,Áo sơ mi Classic #0494,lucid-lite-sp-0494,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,43,t
+500,Áo khoác Soft #0495,lucid-lite-sp-0495,MEN,t,Áo khoác,LUCID Form,2,464000,474000,47,t
+501,Quần dài Relaxed #0496,lucid-lite-sp-0496,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,51,t
+502,Quần short Minimal #0497,lucid-lite-sp-0497,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,55,t
+503,Váy và đầm Essential #0498,lucid-lite-sp-0498,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,59,t
+504,Áo thun Studio #0499,lucid-lite-sp-0499,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,25,t
+505,Áo sơ mi Tailored #0500,lucid-lite-sp-0500,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,29,t
+506,Áo khoác Urban #0501,lucid-lite-sp-0501,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,33,t
+507,Quần dài Classic #0502,lucid-lite-sp-0502,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,37,t
+508,Quần short Soft #0503,lucid-lite-sp-0503,UNISEX,t,Quần short,LUCID Form,2,824000,834000,41,t
+509,Váy và đầm Relaxed #0504,lucid-lite-sp-0504,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,45,t
+510,Áo thun Minimal #0505,lucid-lite-sp-0505,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,49,t
+511,Áo sơ mi Essential #0506,lucid-lite-sp-0506,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,53,t
+512,Áo khoác Studio #0507,lucid-lite-sp-0507,MEN,t,Áo khoác,LUCID Form,2,329000,339000,57,t
+513,Quần dài Tailored #0508,lucid-lite-sp-0508,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,42,t
+514,Quần short Urban #0509,lucid-lite-sp-0509,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,27,t
+515,Váy và đầm Classic #0510,lucid-lite-sp-0510,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,31,t
+516,Áo thun Soft #0511,lucid-lite-sp-0511,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,35,t
+517,Áo sơ mi Relaxed #0512,lucid-lite-sp-0512,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,39,t
+518,Áo khoác Minimal #0513,lucid-lite-sp-0513,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,43,t
+519,Quần dài Essential #0514,lucid-lite-sp-0514,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,47,t
+520,Quần short Studio #0515,lucid-lite-sp-0515,UNISEX,t,Quần short,LUCID Form,2,689000,699000,51,t
+521,Váy và đầm Tailored #0516,lucid-lite-sp-0516,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,55,t
+522,Áo thun Urban #0517,lucid-lite-sp-0517,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,59,t
+523,Áo sơ mi Classic #0518,lucid-lite-sp-0518,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,25,t
+524,Áo khoác Soft #0519,lucid-lite-sp-0519,MEN,t,Áo khoác,LUCID Form,2,869000,879000,29,t
+525,Quần dài Relaxed #0520,lucid-lite-sp-0520,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,33,t
+526,Quần short Minimal #0521,lucid-lite-sp-0521,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,37,t
+527,Váy và đầm Essential #0522,lucid-lite-sp-0522,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,41,t
+528,Áo thun Studio #0523,lucid-lite-sp-0523,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,45,t
+529,Áo sơ mi Tailored #0524,lucid-lite-sp-0524,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,49,t
+530,Áo khoác Urban #0525,lucid-lite-sp-0525,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,53,t
+531,Quần dài Classic #0526,lucid-lite-sp-0526,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,57,t
+532,Quần short Soft #0527,lucid-lite-sp-0527,UNISEX,t,Quần short,LUCID Form,2,554000,564000,42,t
+533,Váy và đầm Relaxed #0528,lucid-lite-sp-0528,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,27,t
+534,Áo thun Minimal #0529,lucid-lite-sp-0529,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,31,t
+535,Áo sơ mi Essential #0530,lucid-lite-sp-0530,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,35,t
+536,Áo khoác Studio #0531,lucid-lite-sp-0531,MEN,t,Áo khoác,LUCID Form,2,734000,744000,39,t
+537,Quần dài Tailored #0532,lucid-lite-sp-0532,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,43,t
+538,Quần short Urban #0533,lucid-lite-sp-0533,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,47,t
+539,Váy và đầm Classic #0534,lucid-lite-sp-0534,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,51,t
+540,Áo thun Soft #0535,lucid-lite-sp-0535,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,55,t
+541,Áo sơ mi Relaxed #0536,lucid-lite-sp-0536,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,59,t
+542,Áo khoác Minimal #0537,lucid-lite-sp-0537,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,25,t
+543,Quần dài Essential #0538,lucid-lite-sp-0538,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,29,t
+544,Quần short Studio #0539,lucid-lite-sp-0539,UNISEX,t,Quần short,LUCID Form,2,419000,429000,33,t
+545,Váy và đầm Tailored #0540,lucid-lite-sp-0540,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,37,t
+546,Áo thun Urban #0541,lucid-lite-sp-0541,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,41,t
+547,Áo sơ mi Classic #0542,lucid-lite-sp-0542,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,45,t
+548,Áo khoác Soft #0543,lucid-lite-sp-0543,MEN,t,Áo khoác,LUCID Form,2,599000,609000,49,t
+549,Quần dài Relaxed #0544,lucid-lite-sp-0544,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,53,t
+550,Quần short Minimal #0545,lucid-lite-sp-0545,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,57,t
+551,Váy và đầm Essential #0546,lucid-lite-sp-0546,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,42,t
+552,Áo thun Studio #0547,lucid-lite-sp-0547,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,27,t
+553,Áo sơ mi Tailored #0548,lucid-lite-sp-0548,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,31,t
+554,Áo khoác Urban #0549,lucid-lite-sp-0549,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,35,t
+555,Quần dài Classic #0550,lucid-lite-sp-0550,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,39,t
+556,Quần short Soft #0551,lucid-lite-sp-0551,UNISEX,t,Quần short,LUCID Form,2,284000,294000,43,t
+557,Váy và đầm Relaxed #0552,lucid-lite-sp-0552,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,47,t
+558,Áo thun Minimal #0553,lucid-lite-sp-0553,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,51,t
+559,Áo sơ mi Essential #0554,lucid-lite-sp-0554,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,55,t
+560,Áo khoác Studio #0555,lucid-lite-sp-0555,MEN,t,Áo khoác,LUCID Form,2,464000,474000,59,t
+561,Quần dài Tailored #0556,lucid-lite-sp-0556,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,25,t
+562,Quần short Urban #0557,lucid-lite-sp-0557,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,29,t
+563,Váy và đầm Classic #0558,lucid-lite-sp-0558,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,33,t
+564,Áo thun Soft #0559,lucid-lite-sp-0559,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,37,t
+565,Áo sơ mi Relaxed #0560,lucid-lite-sp-0560,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,41,t
+566,Áo khoác Minimal #0561,lucid-lite-sp-0561,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,45,t
+567,Quần dài Essential #0562,lucid-lite-sp-0562,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,49,t
+568,Quần short Studio #0563,lucid-lite-sp-0563,UNISEX,t,Quần short,LUCID Form,2,824000,834000,53,t
+569,Váy và đầm Tailored #0564,lucid-lite-sp-0564,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,57,t
+570,Áo thun Urban #0565,lucid-lite-sp-0565,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,42,t
+571,Áo sơ mi Classic #0566,lucid-lite-sp-0566,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,27,t
+572,Áo khoác Soft #0567,lucid-lite-sp-0567,MEN,t,Áo khoác,LUCID Form,2,329000,339000,31,t
+573,Quần dài Relaxed #0568,lucid-lite-sp-0568,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,35,t
+574,Quần short Minimal #0569,lucid-lite-sp-0569,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,39,t
+575,Váy và đầm Essential #0570,lucid-lite-sp-0570,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,43,t
+576,Áo thun Studio #0571,lucid-lite-sp-0571,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,47,t
+577,Áo sơ mi Tailored #0572,lucid-lite-sp-0572,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,51,t
+578,Áo khoác Urban #0573,lucid-lite-sp-0573,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,55,t
+579,Quần dài Classic #0574,lucid-lite-sp-0574,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,59,t
+580,Quần short Soft #0575,lucid-lite-sp-0575,UNISEX,t,Quần short,LUCID Form,2,689000,699000,25,t
+581,Váy và đầm Relaxed #0576,lucid-lite-sp-0576,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,29,t
+582,Áo thun Minimal #0577,lucid-lite-sp-0577,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,33,t
+583,Áo sơ mi Essential #0578,lucid-lite-sp-0578,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,37,t
+584,Áo khoác Studio #0579,lucid-lite-sp-0579,MEN,t,Áo khoác,LUCID Form,2,869000,879000,41,t
+585,Quần dài Tailored #0580,lucid-lite-sp-0580,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,45,t
+586,Quần short Urban #0581,lucid-lite-sp-0581,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,49,t
+587,Váy và đầm Classic #0582,lucid-lite-sp-0582,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,53,t
+588,Áo thun Soft #0583,lucid-lite-sp-0583,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,57,t
+589,Áo sơ mi Relaxed #0584,lucid-lite-sp-0584,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,42,t
+590,Áo khoác Minimal #0585,lucid-lite-sp-0585,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,27,t
+591,Quần dài Essential #0586,lucid-lite-sp-0586,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,31,t
+592,Quần short Studio #0587,lucid-lite-sp-0587,UNISEX,t,Quần short,LUCID Form,2,554000,564000,35,t
+593,Váy và đầm Tailored #0588,lucid-lite-sp-0588,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,39,t
+594,Áo thun Urban #0589,lucid-lite-sp-0589,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,43,t
+595,Áo sơ mi Classic #0590,lucid-lite-sp-0590,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,47,t
+596,Áo khoác Soft #0591,lucid-lite-sp-0591,MEN,t,Áo khoác,LUCID Form,2,734000,744000,51,t
+597,Quần dài Relaxed #0592,lucid-lite-sp-0592,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,55,t
+598,Quần short Minimal #0593,lucid-lite-sp-0593,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,59,t
+599,Váy và đầm Essential #0594,lucid-lite-sp-0594,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,25,t
+600,Áo thun Studio #0595,lucid-lite-sp-0595,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,29,t
+601,Áo sơ mi Tailored #0596,lucid-lite-sp-0596,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,33,t
+602,Áo khoác Urban #0597,lucid-lite-sp-0597,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,37,t
+603,Quần dài Classic #0598,lucid-lite-sp-0598,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,41,t
+604,Quần short Soft #0599,lucid-lite-sp-0599,UNISEX,t,Quần short,LUCID Form,2,419000,429000,45,t
+605,Váy và đầm Relaxed #0600,lucid-lite-sp-0600,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,49,t
+606,Áo thun Minimal #0601,lucid-lite-sp-0601,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,53,t
+607,Áo sơ mi Essential #0602,lucid-lite-sp-0602,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,57,t
+608,Áo khoác Studio #0603,lucid-lite-sp-0603,MEN,t,Áo khoác,LUCID Form,2,599000,609000,42,t
+609,Quần dài Tailored #0604,lucid-lite-sp-0604,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,27,t
+610,Quần short Urban #0605,lucid-lite-sp-0605,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,31,t
+611,Váy và đầm Classic #0606,lucid-lite-sp-0606,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,35,t
+612,Áo thun Soft #0607,lucid-lite-sp-0607,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,39,t
+613,Áo sơ mi Relaxed #0608,lucid-lite-sp-0608,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,43,t
+614,Áo khoác Minimal #0609,lucid-lite-sp-0609,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,47,t
+615,Quần dài Essential #0610,lucid-lite-sp-0610,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,51,t
+616,Quần short Studio #0611,lucid-lite-sp-0611,UNISEX,t,Quần short,LUCID Form,2,284000,294000,55,t
+617,Váy và đầm Tailored #0612,lucid-lite-sp-0612,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,59,t
+618,Áo thun Urban #0613,lucid-lite-sp-0613,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,25,t
+619,Áo sơ mi Classic #0614,lucid-lite-sp-0614,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,29,t
+620,Áo khoác Soft #0615,lucid-lite-sp-0615,MEN,t,Áo khoác,LUCID Form,2,464000,474000,33,t
+621,Quần dài Relaxed #0616,lucid-lite-sp-0616,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,37,t
+622,Quần short Minimal #0617,lucid-lite-sp-0617,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,41,t
+623,Váy và đầm Essential #0618,lucid-lite-sp-0618,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,45,t
+624,Áo thun Studio #0619,lucid-lite-sp-0619,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,49,t
+625,Áo sơ mi Tailored #0620,lucid-lite-sp-0620,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,53,t
+626,Áo khoác Urban #0621,lucid-lite-sp-0621,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,57,t
+627,Quần dài Classic #0622,lucid-lite-sp-0622,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,42,t
+628,Quần short Soft #0623,lucid-lite-sp-0623,UNISEX,t,Quần short,LUCID Form,2,824000,834000,27,t
+629,Váy và đầm Relaxed #0624,lucid-lite-sp-0624,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,31,t
+630,Áo thun Minimal #0625,lucid-lite-sp-0625,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,35,t
+631,Áo sơ mi Essential #0626,lucid-lite-sp-0626,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,39,t
+632,Áo khoác Studio #0627,lucid-lite-sp-0627,MEN,t,Áo khoác,LUCID Form,2,329000,339000,43,t
+633,Quần dài Tailored #0628,lucid-lite-sp-0628,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,47,t
+634,Quần short Urban #0629,lucid-lite-sp-0629,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,51,t
+635,Váy và đầm Classic #0630,lucid-lite-sp-0630,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,55,t
+636,Áo thun Soft #0631,lucid-lite-sp-0631,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,59,t
+637,Áo sơ mi Relaxed #0632,lucid-lite-sp-0632,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,25,t
+638,Áo khoác Minimal #0633,lucid-lite-sp-0633,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,29,t
+639,Quần dài Essential #0634,lucid-lite-sp-0634,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,33,t
+640,Quần short Studio #0635,lucid-lite-sp-0635,UNISEX,t,Quần short,LUCID Form,2,689000,699000,37,t
+641,Váy và đầm Tailored #0636,lucid-lite-sp-0636,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,41,t
+642,Áo thun Urban #0637,lucid-lite-sp-0637,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,45,t
+643,Áo sơ mi Classic #0638,lucid-lite-sp-0638,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,49,t
+644,Áo khoác Soft #0639,lucid-lite-sp-0639,MEN,t,Áo khoác,LUCID Form,2,869000,879000,53,t
+645,Quần dài Relaxed #0640,lucid-lite-sp-0640,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,57,t
+646,Quần short Minimal #0641,lucid-lite-sp-0641,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,42,t
+647,Váy và đầm Essential #0642,lucid-lite-sp-0642,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,27,t
+648,Áo thun Studio #0643,lucid-lite-sp-0643,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,31,t
+649,Áo sơ mi Tailored #0644,lucid-lite-sp-0644,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,35,t
+650,Áo khoác Urban #0645,lucid-lite-sp-0645,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,39,t
+651,Quần dài Classic #0646,lucid-lite-sp-0646,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,43,t
+652,Quần short Soft #0647,lucid-lite-sp-0647,UNISEX,t,Quần short,LUCID Form,2,554000,564000,47,t
+653,Váy và đầm Relaxed #0648,lucid-lite-sp-0648,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,51,t
+654,Áo thun Minimal #0649,lucid-lite-sp-0649,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,55,t
+655,Áo sơ mi Essential #0650,lucid-lite-sp-0650,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,59,t
+656,Áo khoác Studio #0651,lucid-lite-sp-0651,MEN,t,Áo khoác,LUCID Form,2,734000,744000,25,t
+657,Quần dài Tailored #0652,lucid-lite-sp-0652,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,29,t
+658,Quần short Urban #0653,lucid-lite-sp-0653,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,33,t
+659,Váy và đầm Classic #0654,lucid-lite-sp-0654,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,37,t
+660,Áo thun Soft #0655,lucid-lite-sp-0655,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,41,t
+661,Áo sơ mi Relaxed #0656,lucid-lite-sp-0656,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,45,t
+662,Áo khoác Minimal #0657,lucid-lite-sp-0657,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,49,t
+663,Quần dài Essential #0658,lucid-lite-sp-0658,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,53,t
+664,Quần short Studio #0659,lucid-lite-sp-0659,UNISEX,t,Quần short,LUCID Form,2,419000,429000,57,t
+665,Váy và đầm Tailored #0660,lucid-lite-sp-0660,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,42,t
+666,Áo thun Urban #0661,lucid-lite-sp-0661,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,27,t
+667,Áo sơ mi Classic #0662,lucid-lite-sp-0662,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,31,t
+668,Áo khoác Soft #0663,lucid-lite-sp-0663,MEN,t,Áo khoác,LUCID Form,2,599000,609000,35,t
+669,Quần dài Relaxed #0664,lucid-lite-sp-0664,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,39,t
+670,Quần short Minimal #0665,lucid-lite-sp-0665,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,43,t
+671,Váy và đầm Essential #0666,lucid-lite-sp-0666,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,47,t
+672,Áo thun Studio #0667,lucid-lite-sp-0667,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,51,t
+673,Áo sơ mi Tailored #0668,lucid-lite-sp-0668,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,55,t
+674,Áo khoác Urban #0669,lucid-lite-sp-0669,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,59,t
+675,Quần dài Classic #0670,lucid-lite-sp-0670,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,25,t
+676,Quần short Soft #0671,lucid-lite-sp-0671,UNISEX,t,Quần short,LUCID Form,2,284000,294000,29,t
+677,Váy và đầm Relaxed #0672,lucid-lite-sp-0672,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,33,t
+678,Áo thun Minimal #0673,lucid-lite-sp-0673,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,37,t
+679,Áo sơ mi Essential #0674,lucid-lite-sp-0674,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,41,t
+680,Áo khoác Studio #0675,lucid-lite-sp-0675,MEN,t,Áo khoác,LUCID Form,2,464000,474000,45,t
+681,Quần dài Tailored #0676,lucid-lite-sp-0676,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,49,t
+682,Quần short Urban #0677,lucid-lite-sp-0677,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,53,t
+683,Váy và đầm Classic #0678,lucid-lite-sp-0678,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,57,t
+684,Áo thun Soft #0679,lucid-lite-sp-0679,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,42,t
+685,Áo sơ mi Relaxed #0680,lucid-lite-sp-0680,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,27,t
+686,Áo khoác Minimal #0681,lucid-lite-sp-0681,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,31,t
+687,Quần dài Essential #0682,lucid-lite-sp-0682,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,35,t
+688,Quần short Studio #0683,lucid-lite-sp-0683,UNISEX,t,Quần short,LUCID Form,2,824000,834000,39,t
+689,Váy và đầm Tailored #0684,lucid-lite-sp-0684,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,43,t
+690,Áo thun Urban #0685,lucid-lite-sp-0685,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,47,t
+691,Áo sơ mi Classic #0686,lucid-lite-sp-0686,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,51,t
+692,Áo khoác Soft #0687,lucid-lite-sp-0687,MEN,t,Áo khoác,LUCID Form,2,329000,339000,55,t
+693,Quần dài Relaxed #0688,lucid-lite-sp-0688,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,59,t
+694,Quần short Minimal #0689,lucid-lite-sp-0689,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,25,t
+695,Váy và đầm Essential #0690,lucid-lite-sp-0690,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,29,t
+696,Áo thun Studio #0691,lucid-lite-sp-0691,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,33,t
+697,Áo sơ mi Tailored #0692,lucid-lite-sp-0692,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,37,t
+698,Áo khoác Urban #0693,lucid-lite-sp-0693,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,41,t
+699,Quần dài Classic #0694,lucid-lite-sp-0694,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,45,t
+700,Quần short Soft #0695,lucid-lite-sp-0695,UNISEX,t,Quần short,LUCID Form,2,689000,699000,49,t
+701,Váy và đầm Relaxed #0696,lucid-lite-sp-0696,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,53,t
+702,Áo thun Minimal #0697,lucid-lite-sp-0697,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,57,t
+703,Áo sơ mi Essential #0698,lucid-lite-sp-0698,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,42,t
+704,Áo khoác Studio #0699,lucid-lite-sp-0699,MEN,t,Áo khoác,LUCID Form,2,869000,879000,27,t
+705,Quần dài Tailored #0700,lucid-lite-sp-0700,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,31,t
+706,Quần short Urban #0701,lucid-lite-sp-0701,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,35,t
+707,Váy và đầm Classic #0702,lucid-lite-sp-0702,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,39,t
+708,Áo thun Soft #0703,lucid-lite-sp-0703,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,43,t
+709,Áo sơ mi Relaxed #0704,lucid-lite-sp-0704,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,47,t
+710,Áo khoác Minimal #0705,lucid-lite-sp-0705,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,51,t
+711,Quần dài Essential #0706,lucid-lite-sp-0706,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,55,t
+712,Quần short Studio #0707,lucid-lite-sp-0707,UNISEX,t,Quần short,LUCID Form,2,554000,564000,59,t
+713,Váy và đầm Tailored #0708,lucid-lite-sp-0708,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,25,t
+714,Áo thun Urban #0709,lucid-lite-sp-0709,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,29,t
+715,Áo sơ mi Classic #0710,lucid-lite-sp-0710,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,33,t
+716,Áo khoác Soft #0711,lucid-lite-sp-0711,MEN,t,Áo khoác,LUCID Form,2,734000,744000,37,t
+717,Quần dài Relaxed #0712,lucid-lite-sp-0712,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,41,t
+718,Quần short Minimal #0713,lucid-lite-sp-0713,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,45,t
+719,Váy và đầm Essential #0714,lucid-lite-sp-0714,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,49,t
+720,Áo thun Studio #0715,lucid-lite-sp-0715,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,53,t
+721,Áo sơ mi Tailored #0716,lucid-lite-sp-0716,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,57,t
+722,Áo khoác Urban #0717,lucid-lite-sp-0717,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,42,t
+723,Quần dài Classic #0718,lucid-lite-sp-0718,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,27,t
+724,Quần short Soft #0719,lucid-lite-sp-0719,UNISEX,t,Quần short,LUCID Form,2,419000,429000,31,t
+725,Váy và đầm Relaxed #0720,lucid-lite-sp-0720,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,35,t
+726,Áo thun Minimal #0721,lucid-lite-sp-0721,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,39,t
+727,Áo sơ mi Essential #0722,lucid-lite-sp-0722,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,43,t
+728,Áo khoác Studio #0723,lucid-lite-sp-0723,MEN,t,Áo khoác,LUCID Form,2,599000,609000,47,t
+729,Quần dài Tailored #0724,lucid-lite-sp-0724,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,51,t
+730,Quần short Urban #0725,lucid-lite-sp-0725,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,55,t
+731,Váy và đầm Classic #0726,lucid-lite-sp-0726,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,59,t
+732,Áo thun Soft #0727,lucid-lite-sp-0727,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,25,t
+733,Áo sơ mi Relaxed #0728,lucid-lite-sp-0728,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,29,t
+734,Áo khoác Minimal #0729,lucid-lite-sp-0729,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,33,t
+735,Quần dài Essential #0730,lucid-lite-sp-0730,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,37,t
+736,Quần short Studio #0731,lucid-lite-sp-0731,UNISEX,t,Quần short,LUCID Form,2,284000,294000,41,t
+737,Váy và đầm Tailored #0732,lucid-lite-sp-0732,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,45,t
+738,Áo thun Urban #0733,lucid-lite-sp-0733,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,49,t
+739,Áo sơ mi Classic #0734,lucid-lite-sp-0734,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,53,t
+740,Áo khoác Soft #0735,lucid-lite-sp-0735,MEN,t,Áo khoác,LUCID Form,2,464000,474000,57,t
+741,Quần dài Relaxed #0736,lucid-lite-sp-0736,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,42,t
+742,Quần short Minimal #0737,lucid-lite-sp-0737,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,27,t
+743,Váy và đầm Essential #0738,lucid-lite-sp-0738,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,31,t
+744,Áo thun Studio #0739,lucid-lite-sp-0739,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,35,t
+745,Áo sơ mi Tailored #0740,lucid-lite-sp-0740,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,39,t
+746,Áo khoác Urban #0741,lucid-lite-sp-0741,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,43,t
+747,Quần dài Classic #0742,lucid-lite-sp-0742,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,47,t
+748,Quần short Soft #0743,lucid-lite-sp-0743,UNISEX,t,Quần short,LUCID Form,2,824000,834000,51,t
+749,Váy và đầm Relaxed #0744,lucid-lite-sp-0744,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,55,t
+750,Áo thun Minimal #0745,lucid-lite-sp-0745,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,59,t
+751,Áo sơ mi Essential #0746,lucid-lite-sp-0746,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,25,t
+752,Áo khoác Studio #0747,lucid-lite-sp-0747,MEN,t,Áo khoác,LUCID Form,2,329000,339000,29,t
+753,Quần dài Tailored #0748,lucid-lite-sp-0748,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,33,t
+754,Quần short Urban #0749,lucid-lite-sp-0749,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,37,t
+755,Váy và đầm Classic #0750,lucid-lite-sp-0750,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,41,t
+756,Áo thun Soft #0751,lucid-lite-sp-0751,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,45,t
+757,Áo sơ mi Relaxed #0752,lucid-lite-sp-0752,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,49,t
+758,Áo khoác Minimal #0753,lucid-lite-sp-0753,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,53,t
+759,Quần dài Essential #0754,lucid-lite-sp-0754,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,57,t
+760,Quần short Studio #0755,lucid-lite-sp-0755,UNISEX,t,Quần short,LUCID Form,2,689000,699000,42,t
+761,Váy và đầm Tailored #0756,lucid-lite-sp-0756,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,27,t
+762,Áo thun Urban #0757,lucid-lite-sp-0757,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,31,t
+763,Áo sơ mi Classic #0758,lucid-lite-sp-0758,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,35,t
+764,Áo khoác Soft #0759,lucid-lite-sp-0759,MEN,t,Áo khoác,LUCID Form,2,869000,879000,39,t
+765,Quần dài Relaxed #0760,lucid-lite-sp-0760,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,43,t
+766,Quần short Minimal #0761,lucid-lite-sp-0761,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,47,t
+767,Váy và đầm Essential #0762,lucid-lite-sp-0762,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,51,t
+768,Áo thun Studio #0763,lucid-lite-sp-0763,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,55,t
+769,Áo sơ mi Tailored #0764,lucid-lite-sp-0764,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,59,t
+770,Áo khoác Urban #0765,lucid-lite-sp-0765,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,25,t
+771,Quần dài Classic #0766,lucid-lite-sp-0766,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,29,t
+772,Quần short Soft #0767,lucid-lite-sp-0767,UNISEX,t,Quần short,LUCID Form,2,554000,564000,33,t
+773,Váy và đầm Relaxed #0768,lucid-lite-sp-0768,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,37,t
+774,Áo thun Minimal #0769,lucid-lite-sp-0769,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,41,t
+775,Áo sơ mi Essential #0770,lucid-lite-sp-0770,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,45,t
+776,Áo khoác Studio #0771,lucid-lite-sp-0771,MEN,t,Áo khoác,LUCID Form,2,734000,744000,49,t
+777,Quần dài Tailored #0772,lucid-lite-sp-0772,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,53,t
+778,Quần short Urban #0773,lucid-lite-sp-0773,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,57,t
+779,Váy và đầm Classic #0774,lucid-lite-sp-0774,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,42,t
+780,Áo thun Soft #0775,lucid-lite-sp-0775,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,27,t
+781,Áo sơ mi Relaxed #0776,lucid-lite-sp-0776,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,31,t
+782,Áo khoác Minimal #0777,lucid-lite-sp-0777,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,35,t
+783,Quần dài Essential #0778,lucid-lite-sp-0778,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,39,t
+784,Quần short Studio #0779,lucid-lite-sp-0779,UNISEX,t,Quần short,LUCID Form,2,419000,429000,43,t
+785,Váy và đầm Tailored #0780,lucid-lite-sp-0780,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,47,t
+786,Áo thun Urban #0781,lucid-lite-sp-0781,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,51,t
+787,Áo sơ mi Classic #0782,lucid-lite-sp-0782,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,55,t
+788,Áo khoác Soft #0783,lucid-lite-sp-0783,MEN,t,Áo khoác,LUCID Form,2,599000,609000,59,t
+789,Quần dài Relaxed #0784,lucid-lite-sp-0784,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,25,t
+790,Quần short Minimal #0785,lucid-lite-sp-0785,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,29,t
+791,Váy và đầm Essential #0786,lucid-lite-sp-0786,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,33,t
+792,Áo thun Studio #0787,lucid-lite-sp-0787,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,37,t
+793,Áo sơ mi Tailored #0788,lucid-lite-sp-0788,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,41,t
+794,Áo khoác Urban #0789,lucid-lite-sp-0789,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,45,t
+795,Quần dài Classic #0790,lucid-lite-sp-0790,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,49,t
+796,Quần short Soft #0791,lucid-lite-sp-0791,UNISEX,t,Quần short,LUCID Form,2,284000,294000,53,t
+797,Váy và đầm Relaxed #0792,lucid-lite-sp-0792,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,57,t
+798,Áo thun Minimal #0793,lucid-lite-sp-0793,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,42,t
+799,Áo sơ mi Essential #0794,lucid-lite-sp-0794,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,27,t
+800,Áo khoác Studio #0795,lucid-lite-sp-0795,MEN,t,Áo khoác,LUCID Form,2,464000,474000,31,t
+801,Quần dài Tailored #0796,lucid-lite-sp-0796,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,35,t
+802,Quần short Urban #0797,lucid-lite-sp-0797,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,39,t
+803,Váy và đầm Classic #0798,lucid-lite-sp-0798,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,43,t
+804,Áo thun Soft #0799,lucid-lite-sp-0799,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,47,t
+805,Áo sơ mi Relaxed #0800,lucid-lite-sp-0800,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,51,t
+806,Áo khoác Minimal #0801,lucid-lite-sp-0801,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,55,t
+807,Quần dài Essential #0802,lucid-lite-sp-0802,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,59,t
+808,Quần short Studio #0803,lucid-lite-sp-0803,UNISEX,t,Quần short,LUCID Form,2,824000,834000,25,t
+809,Váy và đầm Tailored #0804,lucid-lite-sp-0804,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,29,t
+810,Áo thun Urban #0805,lucid-lite-sp-0805,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,33,t
+811,Áo sơ mi Classic #0806,lucid-lite-sp-0806,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,37,t
+812,Áo khoác Soft #0807,lucid-lite-sp-0807,MEN,t,Áo khoác,LUCID Form,2,329000,339000,41,t
+813,Quần dài Relaxed #0808,lucid-lite-sp-0808,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,45,t
+814,Quần short Minimal #0809,lucid-lite-sp-0809,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,49,t
+815,Váy và đầm Essential #0810,lucid-lite-sp-0810,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,53,t
+816,Áo thun Studio #0811,lucid-lite-sp-0811,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,57,t
+817,Áo sơ mi Tailored #0812,lucid-lite-sp-0812,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,42,t
+818,Áo khoác Urban #0813,lucid-lite-sp-0813,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,27,t
+819,Quần dài Classic #0814,lucid-lite-sp-0814,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,31,t
+820,Quần short Soft #0815,lucid-lite-sp-0815,UNISEX,t,Quần short,LUCID Form,2,689000,699000,35,t
+821,Váy và đầm Relaxed #0816,lucid-lite-sp-0816,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,39,t
+822,Áo thun Minimal #0817,lucid-lite-sp-0817,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,43,t
+823,Áo sơ mi Essential #0818,lucid-lite-sp-0818,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,47,t
+824,Áo khoác Studio #0819,lucid-lite-sp-0819,MEN,t,Áo khoác,LUCID Form,2,869000,879000,51,t
+825,Quần dài Tailored #0820,lucid-lite-sp-0820,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,55,t
+826,Quần short Urban #0821,lucid-lite-sp-0821,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,59,t
+827,Váy và đầm Classic #0822,lucid-lite-sp-0822,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,25,t
+828,Áo thun Soft #0823,lucid-lite-sp-0823,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,29,t
+829,Áo sơ mi Relaxed #0824,lucid-lite-sp-0824,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,33,t
+830,Áo khoác Minimal #0825,lucid-lite-sp-0825,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,37,t
+831,Quần dài Essential #0826,lucid-lite-sp-0826,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,41,t
+832,Quần short Studio #0827,lucid-lite-sp-0827,UNISEX,t,Quần short,LUCID Form,2,554000,564000,45,t
+833,Váy và đầm Tailored #0828,lucid-lite-sp-0828,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,49,t
+834,Áo thun Urban #0829,lucid-lite-sp-0829,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,53,t
+835,Áo sơ mi Classic #0830,lucid-lite-sp-0830,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,57,t
+836,Áo khoác Soft #0831,lucid-lite-sp-0831,MEN,t,Áo khoác,LUCID Form,2,734000,744000,42,t
+837,Quần dài Relaxed #0832,lucid-lite-sp-0832,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,27,t
+838,Quần short Minimal #0833,lucid-lite-sp-0833,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,31,t
+839,Váy và đầm Essential #0834,lucid-lite-sp-0834,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,35,t
+840,Áo thun Studio #0835,lucid-lite-sp-0835,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,39,t
+841,Áo sơ mi Tailored #0836,lucid-lite-sp-0836,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,43,t
+842,Áo khoác Urban #0837,lucid-lite-sp-0837,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,47,t
+843,Quần dài Classic #0838,lucid-lite-sp-0838,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,51,t
+844,Quần short Soft #0839,lucid-lite-sp-0839,UNISEX,t,Quần short,LUCID Form,2,419000,429000,55,t
+845,Váy và đầm Relaxed #0840,lucid-lite-sp-0840,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,59,t
+846,Áo thun Minimal #0841,lucid-lite-sp-0841,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,25,t
+847,Áo sơ mi Essential #0842,lucid-lite-sp-0842,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,29,t
+848,Áo khoác Studio #0843,lucid-lite-sp-0843,MEN,t,Áo khoác,LUCID Form,2,599000,609000,33,t
+849,Quần dài Tailored #0844,lucid-lite-sp-0844,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,37,t
+850,Quần short Urban #0845,lucid-lite-sp-0845,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,41,t
+851,Váy và đầm Classic #0846,lucid-lite-sp-0846,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,45,t
+852,Áo thun Soft #0847,lucid-lite-sp-0847,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,49,t
+853,Áo sơ mi Relaxed #0848,lucid-lite-sp-0848,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,53,t
+854,Áo khoác Minimal #0849,lucid-lite-sp-0849,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,57,t
+855,Quần dài Essential #0850,lucid-lite-sp-0850,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,42,t
+856,Quần short Studio #0851,lucid-lite-sp-0851,UNISEX,t,Quần short,LUCID Form,2,284000,294000,27,t
+857,Váy và đầm Tailored #0852,lucid-lite-sp-0852,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,31,t
+858,Áo thun Urban #0853,lucid-lite-sp-0853,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,35,t
+859,Áo sơ mi Classic #0854,lucid-lite-sp-0854,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,39,t
+860,Áo khoác Soft #0855,lucid-lite-sp-0855,MEN,t,Áo khoác,LUCID Form,2,464000,474000,43,t
+861,Quần dài Relaxed #0856,lucid-lite-sp-0856,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,47,t
+862,Quần short Minimal #0857,lucid-lite-sp-0857,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,51,t
+863,Váy và đầm Essential #0858,lucid-lite-sp-0858,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,55,t
+864,Áo thun Studio #0859,lucid-lite-sp-0859,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,59,t
+865,Áo sơ mi Tailored #0860,lucid-lite-sp-0860,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,25,t
+866,Áo khoác Urban #0861,lucid-lite-sp-0861,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,29,t
+867,Quần dài Classic #0862,lucid-lite-sp-0862,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,33,t
+868,Quần short Soft #0863,lucid-lite-sp-0863,UNISEX,t,Quần short,LUCID Form,2,824000,834000,37,t
+869,Váy và đầm Relaxed #0864,lucid-lite-sp-0864,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,41,t
+870,Áo thun Minimal #0865,lucid-lite-sp-0865,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,45,t
+871,Áo sơ mi Essential #0866,lucid-lite-sp-0866,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,49,t
+872,Áo khoác Studio #0867,lucid-lite-sp-0867,MEN,t,Áo khoác,LUCID Form,2,329000,339000,53,t
+873,Quần dài Tailored #0868,lucid-lite-sp-0868,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,57,t
+874,Quần short Urban #0869,lucid-lite-sp-0869,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,42,t
+875,Váy và đầm Classic #0870,lucid-lite-sp-0870,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,27,t
+876,Áo thun Soft #0871,lucid-lite-sp-0871,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,31,t
+877,Áo sơ mi Relaxed #0872,lucid-lite-sp-0872,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,35,t
+878,Áo khoác Minimal #0873,lucid-lite-sp-0873,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,39,t
+879,Quần dài Essential #0874,lucid-lite-sp-0874,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,43,t
+880,Quần short Studio #0875,lucid-lite-sp-0875,UNISEX,t,Quần short,LUCID Form,2,689000,699000,47,t
+881,Váy và đầm Tailored #0876,lucid-lite-sp-0876,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,51,t
+882,Áo thun Urban #0877,lucid-lite-sp-0877,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,55,t
+883,Áo sơ mi Classic #0878,lucid-lite-sp-0878,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,59,t
+884,Áo khoác Soft #0879,lucid-lite-sp-0879,MEN,t,Áo khoác,LUCID Form,2,869000,879000,25,t
+885,Quần dài Relaxed #0880,lucid-lite-sp-0880,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,29,t
+886,Quần short Minimal #0881,lucid-lite-sp-0881,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,33,t
+887,Váy và đầm Essential #0882,lucid-lite-sp-0882,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,37,t
+888,Áo thun Studio #0883,lucid-lite-sp-0883,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,41,t
+889,Áo sơ mi Tailored #0884,lucid-lite-sp-0884,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,45,t
+890,Áo khoác Urban #0885,lucid-lite-sp-0885,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,49,t
+891,Quần dài Classic #0886,lucid-lite-sp-0886,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,53,t
+892,Quần short Soft #0887,lucid-lite-sp-0887,UNISEX,t,Quần short,LUCID Form,2,554000,564000,57,t
+893,Váy và đầm Relaxed #0888,lucid-lite-sp-0888,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,42,t
+894,Áo thun Minimal #0889,lucid-lite-sp-0889,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,27,t
+895,Áo sơ mi Essential #0890,lucid-lite-sp-0890,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,31,t
+896,Áo khoác Studio #0891,lucid-lite-sp-0891,MEN,t,Áo khoác,LUCID Form,2,734000,744000,35,t
+897,Quần dài Tailored #0892,lucid-lite-sp-0892,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,39,t
+898,Quần short Urban #0893,lucid-lite-sp-0893,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,43,t
+899,Váy và đầm Classic #0894,lucid-lite-sp-0894,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,47,t
+900,Áo thun Soft #0895,lucid-lite-sp-0895,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,51,t
+901,Áo sơ mi Relaxed #0896,lucid-lite-sp-0896,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,55,t
+902,Áo khoác Minimal #0897,lucid-lite-sp-0897,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,59,t
+903,Quần dài Essential #0898,lucid-lite-sp-0898,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,25,t
+904,Quần short Studio #0899,lucid-lite-sp-0899,UNISEX,t,Quần short,LUCID Form,2,419000,429000,29,t
+905,Váy và đầm Tailored #0900,lucid-lite-sp-0900,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,33,t
+906,Áo thun Urban #0901,lucid-lite-sp-0901,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,37,t
+907,Áo sơ mi Classic #0902,lucid-lite-sp-0902,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,41,t
+908,Áo khoác Soft #0903,lucid-lite-sp-0903,MEN,t,Áo khoác,LUCID Form,2,599000,609000,45,t
+909,Quần dài Relaxed #0904,lucid-lite-sp-0904,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,49,t
+910,Quần short Minimal #0905,lucid-lite-sp-0905,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,53,t
+911,Váy và đầm Essential #0906,lucid-lite-sp-0906,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,57,t
+912,Áo thun Studio #0907,lucid-lite-sp-0907,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,42,t
+913,Áo sơ mi Tailored #0908,lucid-lite-sp-0908,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,27,t
+914,Áo khoác Urban #0909,lucid-lite-sp-0909,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,31,t
+915,Quần dài Classic #0910,lucid-lite-sp-0910,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,35,t
+916,Quần short Soft #0911,lucid-lite-sp-0911,UNISEX,t,Quần short,LUCID Form,2,284000,294000,39,t
+917,Váy và đầm Relaxed #0912,lucid-lite-sp-0912,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,43,t
+918,Áo thun Minimal #0913,lucid-lite-sp-0913,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,47,t
+919,Áo sơ mi Essential #0914,lucid-lite-sp-0914,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,51,t
+920,Áo khoác Studio #0915,lucid-lite-sp-0915,MEN,t,Áo khoác,LUCID Form,2,464000,474000,55,t
+921,Quần dài Tailored #0916,lucid-lite-sp-0916,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,59,t
+922,Quần short Urban #0917,lucid-lite-sp-0917,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,25,t
+923,Váy và đầm Classic #0918,lucid-lite-sp-0918,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,29,t
+924,Áo thun Soft #0919,lucid-lite-sp-0919,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,33,t
+925,Áo sơ mi Relaxed #0920,lucid-lite-sp-0920,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,37,t
+926,Áo khoác Minimal #0921,lucid-lite-sp-0921,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,41,t
+927,Quần dài Essential #0922,lucid-lite-sp-0922,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,45,t
+928,Quần short Studio #0923,lucid-lite-sp-0923,UNISEX,t,Quần short,LUCID Form,2,824000,834000,49,t
+929,Váy và đầm Tailored #0924,lucid-lite-sp-0924,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,53,t
+930,Áo thun Urban #0925,lucid-lite-sp-0925,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,57,t
+931,Áo sơ mi Classic #0926,lucid-lite-sp-0926,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,42,t
+932,Áo khoác Soft #0927,lucid-lite-sp-0927,MEN,t,Áo khoác,LUCID Form,2,329000,339000,27,t
+933,Quần dài Relaxed #0928,lucid-lite-sp-0928,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,31,t
+934,Quần short Minimal #0929,lucid-lite-sp-0929,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,35,t
+935,Váy và đầm Essential #0930,lucid-lite-sp-0930,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,39,t
+936,Áo thun Studio #0931,lucid-lite-sp-0931,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,43,t
+937,Áo sơ mi Tailored #0932,lucid-lite-sp-0932,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,47,t
+938,Áo khoác Urban #0933,lucid-lite-sp-0933,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,51,t
+939,Quần dài Classic #0934,lucid-lite-sp-0934,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,55,t
+940,Quần short Soft #0935,lucid-lite-sp-0935,UNISEX,t,Quần short,LUCID Form,2,689000,699000,59,t
+941,Váy và đầm Relaxed #0936,lucid-lite-sp-0936,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,25,t
+942,Áo thun Minimal #0937,lucid-lite-sp-0937,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,29,t
+943,Áo sơ mi Essential #0938,lucid-lite-sp-0938,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,33,t
+944,Áo khoác Studio #0939,lucid-lite-sp-0939,MEN,t,Áo khoác,LUCID Form,2,869000,879000,37,t
+945,Quần dài Tailored #0940,lucid-lite-sp-0940,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,41,t
+946,Quần short Urban #0941,lucid-lite-sp-0941,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,45,t
+947,Váy và đầm Classic #0942,lucid-lite-sp-0942,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,49,t
+948,Áo thun Soft #0943,lucid-lite-sp-0943,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,53,t
+949,Áo sơ mi Relaxed #0944,lucid-lite-sp-0944,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,57,t
+950,Áo khoác Minimal #0945,lucid-lite-sp-0945,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,42,t
+951,Quần dài Essential #0946,lucid-lite-sp-0946,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,27,t
+952,Quần short Studio #0947,lucid-lite-sp-0947,UNISEX,t,Quần short,LUCID Form,2,554000,564000,31,t
+953,Váy và đầm Tailored #0948,lucid-lite-sp-0948,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,35,t
+954,Áo thun Urban #0949,lucid-lite-sp-0949,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,39,t
+955,Áo sơ mi Classic #0950,lucid-lite-sp-0950,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,43,t
+956,Áo khoác Soft #0951,lucid-lite-sp-0951,MEN,t,Áo khoác,LUCID Form,2,734000,744000,47,t
+957,Quần dài Relaxed #0952,lucid-lite-sp-0952,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,51,t
+958,Quần short Minimal #0953,lucid-lite-sp-0953,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,55,t
+959,Váy và đầm Essential #0954,lucid-lite-sp-0954,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,59,t
+960,Áo thun Studio #0955,lucid-lite-sp-0955,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,25,t
+961,Áo sơ mi Tailored #0956,lucid-lite-sp-0956,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,29,t
+962,Áo khoác Urban #0957,lucid-lite-sp-0957,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,33,t
+963,Quần dài Classic #0958,lucid-lite-sp-0958,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,37,t
+964,Quần short Soft #0959,lucid-lite-sp-0959,UNISEX,t,Quần short,LUCID Form,2,419000,429000,41,t
+965,Váy và đầm Relaxed #0960,lucid-lite-sp-0960,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,45,t
+966,Áo thun Minimal #0961,lucid-lite-sp-0961,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,49,t
+967,Áo sơ mi Essential #0962,lucid-lite-sp-0962,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,53,t
+968,Áo khoác Studio #0963,lucid-lite-sp-0963,MEN,t,Áo khoác,LUCID Form,2,599000,609000,57,t
+969,Quần dài Tailored #0964,lucid-lite-sp-0964,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,42,t
+970,Quần short Urban #0965,lucid-lite-sp-0965,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,27,t
+971,Váy và đầm Classic #0966,lucid-lite-sp-0966,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,31,t
+972,Áo thun Soft #0967,lucid-lite-sp-0967,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,35,t
+973,Áo sơ mi Relaxed #0968,lucid-lite-sp-0968,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,39,t
+974,Áo khoác Minimal #0969,lucid-lite-sp-0969,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,43,t
+975,Quần dài Essential #0970,lucid-lite-sp-0970,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,47,t
+976,Quần short Studio #0971,lucid-lite-sp-0971,UNISEX,t,Quần short,LUCID Form,2,284000,294000,51,t
+977,Váy và đầm Tailored #0972,lucid-lite-sp-0972,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,55,t
+978,Áo thun Urban #0973,lucid-lite-sp-0973,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,59,t
+979,Áo sơ mi Classic #0974,lucid-lite-sp-0974,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,25,t
+980,Áo khoác Soft #0975,lucid-lite-sp-0975,MEN,t,Áo khoác,LUCID Form,2,464000,474000,29,t
+981,Quần dài Relaxed #0976,lucid-lite-sp-0976,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,33,t
+982,Quần short Minimal #0977,lucid-lite-sp-0977,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,37,t
+983,Váy và đầm Essential #0978,lucid-lite-sp-0978,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,41,t
+984,Áo thun Studio #0979,lucid-lite-sp-0979,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,45,t
+985,Áo sơ mi Tailored #0980,lucid-lite-sp-0980,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,49,t
+986,Áo khoác Urban #0981,lucid-lite-sp-0981,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,53,t
+987,Quần dài Classic #0982,lucid-lite-sp-0982,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,57,t
+988,Quần short Soft #0983,lucid-lite-sp-0983,UNISEX,t,Quần short,LUCID Form,2,824000,834000,42,t
+989,Váy và đầm Relaxed #0984,lucid-lite-sp-0984,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,27,t
+990,Áo thun Minimal #0985,lucid-lite-sp-0985,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,31,t
+991,Áo sơ mi Essential #0986,lucid-lite-sp-0986,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,35,t
+992,Áo khoác Studio #0987,lucid-lite-sp-0987,MEN,t,Áo khoác,LUCID Form,2,329000,339000,39,t
+993,Quần dài Tailored #0988,lucid-lite-sp-0988,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,43,t
+994,Quần short Urban #0989,lucid-lite-sp-0989,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,47,t
+995,Váy và đầm Classic #0990,lucid-lite-sp-0990,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,51,t
+996,Áo thun Soft #0991,lucid-lite-sp-0991,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,55,t
+997,Áo sơ mi Relaxed #0992,lucid-lite-sp-0992,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,59,t
+998,Áo khoác Minimal #0993,lucid-lite-sp-0993,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,25,t
+999,Quần dài Essential #0994,lucid-lite-sp-0994,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,29,t
+1000,Quần short Studio #0995,lucid-lite-sp-0995,UNISEX,t,Quần short,LUCID Form,2,689000,699000,33,t
+1001,Váy và đầm Tailored #0996,lucid-lite-sp-0996,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,37,t
+1002,Áo thun Urban #0997,lucid-lite-sp-0997,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,41,t
+1003,Áo sơ mi Classic #0998,lucid-lite-sp-0998,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,45,t
+1004,Áo khoác Soft #0999,lucid-lite-sp-0999,MEN,t,Áo khoác,LUCID Form,2,869000,879000,49,t
+1005,Quần dài Relaxed #1000,lucid-lite-sp-1000,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,53,t
+1006,Quần short Minimal #1001,lucid-lite-sp-1001,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,57,t
+1007,Váy và đầm Essential #1002,lucid-lite-sp-1002,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,42,t
+1008,Áo thun Studio #1003,lucid-lite-sp-1003,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,27,t
+1009,Áo sơ mi Tailored #1004,lucid-lite-sp-1004,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,31,t
+1010,Áo khoác Urban #1005,lucid-lite-sp-1005,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,35,t
+1011,Quần dài Classic #1006,lucid-lite-sp-1006,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,39,t
+1012,Quần short Soft #1007,lucid-lite-sp-1007,UNISEX,t,Quần short,LUCID Form,2,554000,564000,43,t
+1013,Váy và đầm Relaxed #1008,lucid-lite-sp-1008,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,47,t
+1014,Áo thun Minimal #1009,lucid-lite-sp-1009,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,51,t
+1015,Áo sơ mi Essential #1010,lucid-lite-sp-1010,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,55,t
+1016,Áo khoác Studio #1011,lucid-lite-sp-1011,MEN,t,Áo khoác,LUCID Form,2,734000,744000,59,t
+1017,Quần dài Tailored #1012,lucid-lite-sp-1012,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,25,t
+1018,Quần short Urban #1013,lucid-lite-sp-1013,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,29,t
+1019,Váy và đầm Classic #1014,lucid-lite-sp-1014,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,33,t
+1020,Áo thun Soft #1015,lucid-lite-sp-1015,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,37,t
+1021,Áo sơ mi Relaxed #1016,lucid-lite-sp-1016,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,41,t
+1022,Áo khoác Minimal #1017,lucid-lite-sp-1017,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,45,t
+1023,Quần dài Essential #1018,lucid-lite-sp-1018,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,49,t
+1024,Quần short Studio #1019,lucid-lite-sp-1019,UNISEX,t,Quần short,LUCID Form,2,419000,429000,53,t
+1025,Váy và đầm Tailored #1020,lucid-lite-sp-1020,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,57,t
+1026,Áo thun Urban #1021,lucid-lite-sp-1021,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,42,t
+1027,Áo sơ mi Classic #1022,lucid-lite-sp-1022,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,27,t
+1028,Áo khoác Soft #1023,lucid-lite-sp-1023,MEN,t,Áo khoác,LUCID Form,2,599000,609000,31,t
+1029,Quần dài Relaxed #1024,lucid-lite-sp-1024,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,35,t
+1030,Quần short Minimal #1025,lucid-lite-sp-1025,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,39,t
+1031,Váy và đầm Essential #1026,lucid-lite-sp-1026,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,43,t
+1032,Áo thun Studio #1027,lucid-lite-sp-1027,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,47,t
+1033,Áo sơ mi Tailored #1028,lucid-lite-sp-1028,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,51,t
+1034,Áo khoác Urban #1029,lucid-lite-sp-1029,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,55,t
+1035,Quần dài Classic #1030,lucid-lite-sp-1030,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,59,t
+1036,Quần short Soft #1031,lucid-lite-sp-1031,UNISEX,t,Quần short,LUCID Form,2,284000,294000,25,t
+1037,Váy và đầm Relaxed #1032,lucid-lite-sp-1032,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,29,t
+1038,Áo thun Minimal #1033,lucid-lite-sp-1033,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,33,t
+1039,Áo sơ mi Essential #1034,lucid-lite-sp-1034,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,37,t
+1040,Áo khoác Studio #1035,lucid-lite-sp-1035,MEN,t,Áo khoác,LUCID Form,2,464000,474000,41,t
+1041,Quần dài Tailored #1036,lucid-lite-sp-1036,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,45,t
+1042,Quần short Urban #1037,lucid-lite-sp-1037,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,49,t
+1043,Váy và đầm Classic #1038,lucid-lite-sp-1038,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,53,t
+1044,Áo thun Soft #1039,lucid-lite-sp-1039,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,57,t
+1045,Áo sơ mi Relaxed #1040,lucid-lite-sp-1040,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,42,t
+1046,Áo khoác Minimal #1041,lucid-lite-sp-1041,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,27,t
+1047,Quần dài Essential #1042,lucid-lite-sp-1042,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,31,t
+1048,Quần short Studio #1043,lucid-lite-sp-1043,UNISEX,t,Quần short,LUCID Form,2,824000,834000,35,t
+1049,Váy và đầm Tailored #1044,lucid-lite-sp-1044,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,39,t
+1050,Áo thun Urban #1045,lucid-lite-sp-1045,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,43,t
+1051,Áo sơ mi Classic #1046,lucid-lite-sp-1046,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,47,t
+1052,Áo khoác Soft #1047,lucid-lite-sp-1047,MEN,t,Áo khoác,LUCID Form,2,329000,339000,51,t
+1053,Quần dài Relaxed #1048,lucid-lite-sp-1048,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,55,t
+1054,Quần short Minimal #1049,lucid-lite-sp-1049,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,59,t
+1055,Váy và đầm Essential #1050,lucid-lite-sp-1050,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,25,t
+1056,Áo thun Studio #1051,lucid-lite-sp-1051,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,29,t
+1057,Áo sơ mi Tailored #1052,lucid-lite-sp-1052,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,33,t
+1058,Áo khoác Urban #1053,lucid-lite-sp-1053,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,37,t
+1059,Quần dài Classic #1054,lucid-lite-sp-1054,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,41,t
+1060,Quần short Soft #1055,lucid-lite-sp-1055,UNISEX,t,Quần short,LUCID Form,2,689000,699000,45,t
+1061,Váy và đầm Relaxed #1056,lucid-lite-sp-1056,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,49,t
+1062,Áo thun Minimal #1057,lucid-lite-sp-1057,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,53,t
+1063,Áo sơ mi Essential #1058,lucid-lite-sp-1058,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,57,t
+1064,Áo khoác Studio #1059,lucid-lite-sp-1059,MEN,t,Áo khoác,LUCID Form,2,869000,879000,42,t
+1065,Quần dài Tailored #1060,lucid-lite-sp-1060,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,27,t
+1066,Quần short Urban #1061,lucid-lite-sp-1061,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,31,t
+1067,Váy và đầm Classic #1062,lucid-lite-sp-1062,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,35,t
+1068,Áo thun Soft #1063,lucid-lite-sp-1063,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,39,t
+1069,Áo sơ mi Relaxed #1064,lucid-lite-sp-1064,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,43,t
+1070,Áo khoác Minimal #1065,lucid-lite-sp-1065,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,47,t
+1071,Quần dài Essential #1066,lucid-lite-sp-1066,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,51,t
+1072,Quần short Studio #1067,lucid-lite-sp-1067,UNISEX,t,Quần short,LUCID Form,2,554000,564000,55,t
+1073,Váy và đầm Tailored #1068,lucid-lite-sp-1068,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,59,t
+1074,Áo thun Urban #1069,lucid-lite-sp-1069,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,25,t
+1075,Áo sơ mi Classic #1070,lucid-lite-sp-1070,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,29,t
+1076,Áo khoác Soft #1071,lucid-lite-sp-1071,MEN,t,Áo khoác,LUCID Form,2,734000,744000,33,t
+1077,Quần dài Relaxed #1072,lucid-lite-sp-1072,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,37,t
+1078,Quần short Minimal #1073,lucid-lite-sp-1073,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,41,t
+1079,Váy và đầm Essential #1074,lucid-lite-sp-1074,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,45,t
+1080,Áo thun Studio #1075,lucid-lite-sp-1075,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,49,t
+1081,Áo sơ mi Tailored #1076,lucid-lite-sp-1076,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,53,t
+1082,Áo khoác Urban #1077,lucid-lite-sp-1077,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,57,t
+1083,Quần dài Classic #1078,lucid-lite-sp-1078,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,42,t
+1084,Quần short Soft #1079,lucid-lite-sp-1079,UNISEX,t,Quần short,LUCID Form,2,419000,429000,27,t
+1085,Váy và đầm Relaxed #1080,lucid-lite-sp-1080,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,31,t
+1086,Áo thun Minimal #1081,lucid-lite-sp-1081,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,35,t
+1087,Áo sơ mi Essential #1082,lucid-lite-sp-1082,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,39,t
+1088,Áo khoác Studio #1083,lucid-lite-sp-1083,MEN,t,Áo khoác,LUCID Form,2,599000,609000,43,t
+1089,Quần dài Tailored #1084,lucid-lite-sp-1084,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,47,t
+1090,Quần short Urban #1085,lucid-lite-sp-1085,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,51,t
+1091,Váy và đầm Classic #1086,lucid-lite-sp-1086,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,55,t
+1092,Áo thun Soft #1087,lucid-lite-sp-1087,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,59,t
+1093,Áo sơ mi Relaxed #1088,lucid-lite-sp-1088,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,25,t
+1094,Áo khoác Minimal #1089,lucid-lite-sp-1089,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,29,t
+1095,Quần dài Essential #1090,lucid-lite-sp-1090,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,33,t
+1096,Quần short Studio #1091,lucid-lite-sp-1091,UNISEX,t,Quần short,LUCID Form,2,284000,294000,37,t
+1097,Váy và đầm Tailored #1092,lucid-lite-sp-1092,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,41,t
+1098,Áo thun Urban #1093,lucid-lite-sp-1093,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,45,t
+1099,Áo sơ mi Classic #1094,lucid-lite-sp-1094,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,49,t
+1100,Áo khoác Soft #1095,lucid-lite-sp-1095,MEN,t,Áo khoác,LUCID Form,2,464000,474000,53,t
+1101,Quần dài Relaxed #1096,lucid-lite-sp-1096,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,57,t
+1102,Quần short Minimal #1097,lucid-lite-sp-1097,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,42,t
+1103,Váy và đầm Essential #1098,lucid-lite-sp-1098,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,27,t
+1104,Áo thun Studio #1099,lucid-lite-sp-1099,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,31,t
+1105,Áo sơ mi Tailored #1100,lucid-lite-sp-1100,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,35,t
+1106,Áo khoác Urban #1101,lucid-lite-sp-1101,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,39,t
+1107,Quần dài Classic #1102,lucid-lite-sp-1102,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,43,t
+1108,Quần short Soft #1103,lucid-lite-sp-1103,UNISEX,t,Quần short,LUCID Form,2,824000,834000,47,t
+1109,Váy và đầm Relaxed #1104,lucid-lite-sp-1104,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,51,t
+1110,Áo thun Minimal #1105,lucid-lite-sp-1105,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,55,t
+1111,Áo sơ mi Essential #1106,lucid-lite-sp-1106,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,59,t
+1112,Áo khoác Studio #1107,lucid-lite-sp-1107,MEN,t,Áo khoác,LUCID Form,2,329000,339000,25,t
+1113,Quần dài Tailored #1108,lucid-lite-sp-1108,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,29,t
+1114,Quần short Urban #1109,lucid-lite-sp-1109,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,33,t
+1115,Váy và đầm Classic #1110,lucid-lite-sp-1110,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,37,t
+1116,Áo thun Soft #1111,lucid-lite-sp-1111,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,41,t
+1117,Áo sơ mi Relaxed #1112,lucid-lite-sp-1112,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,45,t
+1118,Áo khoác Minimal #1113,lucid-lite-sp-1113,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,49,t
+1119,Quần dài Essential #1114,lucid-lite-sp-1114,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,53,t
+1120,Quần short Studio #1115,lucid-lite-sp-1115,UNISEX,t,Quần short,LUCID Form,2,689000,699000,57,t
+1121,Váy và đầm Tailored #1116,lucid-lite-sp-1116,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,42,t
+1122,Áo thun Urban #1117,lucid-lite-sp-1117,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,27,t
+1123,Áo sơ mi Classic #1118,lucid-lite-sp-1118,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,31,t
+1124,Áo khoác Soft #1119,lucid-lite-sp-1119,MEN,t,Áo khoác,LUCID Form,2,869000,879000,35,t
+1125,Quần dài Relaxed #1120,lucid-lite-sp-1120,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,39,t
+1126,Quần short Minimal #1121,lucid-lite-sp-1121,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,43,t
+1127,Váy và đầm Essential #1122,lucid-lite-sp-1122,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,47,t
+1128,Áo thun Studio #1123,lucid-lite-sp-1123,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,51,t
+1129,Áo sơ mi Tailored #1124,lucid-lite-sp-1124,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,55,t
+1130,Áo khoác Urban #1125,lucid-lite-sp-1125,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,59,t
+1131,Quần dài Classic #1126,lucid-lite-sp-1126,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,25,t
+1132,Quần short Soft #1127,lucid-lite-sp-1127,UNISEX,t,Quần short,LUCID Form,2,554000,564000,29,t
+1133,Váy và đầm Relaxed #1128,lucid-lite-sp-1128,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,33,t
+1134,Áo thun Minimal #1129,lucid-lite-sp-1129,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,37,t
+1135,Áo sơ mi Essential #1130,lucid-lite-sp-1130,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,41,t
+1136,Áo khoác Studio #1131,lucid-lite-sp-1131,MEN,t,Áo khoác,LUCID Form,2,734000,744000,45,t
+1137,Quần dài Tailored #1132,lucid-lite-sp-1132,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,49,t
+1138,Quần short Urban #1133,lucid-lite-sp-1133,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,53,t
+1139,Váy và đầm Classic #1134,lucid-lite-sp-1134,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,57,t
+1140,Áo thun Soft #1135,lucid-lite-sp-1135,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,42,t
+1141,Áo sơ mi Relaxed #1136,lucid-lite-sp-1136,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,27,t
+1142,Áo khoác Minimal #1137,lucid-lite-sp-1137,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,31,t
+1143,Quần dài Essential #1138,lucid-lite-sp-1138,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,35,t
+1144,Quần short Studio #1139,lucid-lite-sp-1139,UNISEX,t,Quần short,LUCID Form,2,419000,429000,39,t
+1145,Váy và đầm Tailored #1140,lucid-lite-sp-1140,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,43,t
+1146,Áo thun Urban #1141,lucid-lite-sp-1141,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,47,t
+1147,Áo sơ mi Classic #1142,lucid-lite-sp-1142,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,51,t
+1148,Áo khoác Soft #1143,lucid-lite-sp-1143,MEN,t,Áo khoác,LUCID Form,2,599000,609000,55,t
+1149,Quần dài Relaxed #1144,lucid-lite-sp-1144,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,59,t
+1150,Quần short Minimal #1145,lucid-lite-sp-1145,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,25,t
+1151,Váy và đầm Essential #1146,lucid-lite-sp-1146,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,29,t
+1152,Áo thun Studio #1147,lucid-lite-sp-1147,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,33,t
+1153,Áo sơ mi Tailored #1148,lucid-lite-sp-1148,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,37,t
+1154,Áo khoác Urban #1149,lucid-lite-sp-1149,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,41,t
+1155,Quần dài Classic #1150,lucid-lite-sp-1150,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,45,t
+1156,Quần short Soft #1151,lucid-lite-sp-1151,UNISEX,t,Quần short,LUCID Form,2,284000,294000,49,t
+1157,Váy và đầm Relaxed #1152,lucid-lite-sp-1152,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,53,t
+1158,Áo thun Minimal #1153,lucid-lite-sp-1153,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,57,t
+1159,Áo sơ mi Essential #1154,lucid-lite-sp-1154,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,42,t
+1160,Áo khoác Studio #1155,lucid-lite-sp-1155,MEN,t,Áo khoác,LUCID Form,2,464000,474000,27,t
+1161,Quần dài Tailored #1156,lucid-lite-sp-1156,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,31,t
+1162,Quần short Urban #1157,lucid-lite-sp-1157,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,35,t
+1163,Váy và đầm Classic #1158,lucid-lite-sp-1158,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,39,t
+1164,Áo thun Soft #1159,lucid-lite-sp-1159,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,43,t
+1165,Áo sơ mi Relaxed #1160,lucid-lite-sp-1160,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,47,t
+1166,Áo khoác Minimal #1161,lucid-lite-sp-1161,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,51,t
+1167,Quần dài Essential #1162,lucid-lite-sp-1162,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,55,t
+1168,Quần short Studio #1163,lucid-lite-sp-1163,UNISEX,t,Quần short,LUCID Form,2,824000,834000,59,t
+1169,Váy và đầm Tailored #1164,lucid-lite-sp-1164,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,25,t
+1170,Áo thun Urban #1165,lucid-lite-sp-1165,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,29,t
+1171,Áo sơ mi Classic #1166,lucid-lite-sp-1166,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,33,t
+1172,Áo khoác Soft #1167,lucid-lite-sp-1167,MEN,t,Áo khoác,LUCID Form,2,329000,339000,37,t
+1173,Quần dài Relaxed #1168,lucid-lite-sp-1168,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,41,t
+1174,Quần short Minimal #1169,lucid-lite-sp-1169,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,45,t
+1175,Váy và đầm Essential #1170,lucid-lite-sp-1170,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,49,t
+1176,Áo thun Studio #1171,lucid-lite-sp-1171,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,53,t
+1177,Áo sơ mi Tailored #1172,lucid-lite-sp-1172,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,57,t
+1178,Áo khoác Urban #1173,lucid-lite-sp-1173,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,42,t
+1179,Quần dài Classic #1174,lucid-lite-sp-1174,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,27,t
+1180,Quần short Soft #1175,lucid-lite-sp-1175,UNISEX,t,Quần short,LUCID Form,2,689000,699000,31,t
+1181,Váy và đầm Relaxed #1176,lucid-lite-sp-1176,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,35,t
+1182,Áo thun Minimal #1177,lucid-lite-sp-1177,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,39,t
+1183,Áo sơ mi Essential #1178,lucid-lite-sp-1178,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,43,t
+1184,Áo khoác Studio #1179,lucid-lite-sp-1179,MEN,t,Áo khoác,LUCID Form,2,869000,879000,47,t
+1185,Quần dài Tailored #1180,lucid-lite-sp-1180,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,51,t
+1186,Quần short Urban #1181,lucid-lite-sp-1181,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,55,t
+1187,Váy và đầm Classic #1182,lucid-lite-sp-1182,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,59,t
+1188,Áo thun Soft #1183,lucid-lite-sp-1183,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,25,t
+1189,Áo sơ mi Relaxed #1184,lucid-lite-sp-1184,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,29,t
+1190,Áo khoác Minimal #1185,lucid-lite-sp-1185,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,33,t
+1191,Quần dài Essential #1186,lucid-lite-sp-1186,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,37,t
+1192,Quần short Studio #1187,lucid-lite-sp-1187,UNISEX,t,Quần short,LUCID Form,2,554000,564000,41,t
+1193,Váy và đầm Tailored #1188,lucid-lite-sp-1188,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,45,t
+1194,Áo thun Urban #1189,lucid-lite-sp-1189,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,49,t
+1195,Áo sơ mi Classic #1190,lucid-lite-sp-1190,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,53,t
+1196,Áo khoác Soft #1191,lucid-lite-sp-1191,MEN,t,Áo khoác,LUCID Form,2,734000,744000,57,t
+1197,Quần dài Relaxed #1192,lucid-lite-sp-1192,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,42,t
+1198,Quần short Minimal #1193,lucid-lite-sp-1193,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,27,t
+1199,Váy và đầm Essential #1194,lucid-lite-sp-1194,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,31,t
+1200,Áo thun Studio #1195,lucid-lite-sp-1195,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,35,t
+1201,Áo sơ mi Tailored #1196,lucid-lite-sp-1196,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,39,t
+1202,Áo khoác Urban #1197,lucid-lite-sp-1197,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,43,t
+1203,Quần dài Classic #1198,lucid-lite-sp-1198,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,47,t
+1204,Quần short Soft #1199,lucid-lite-sp-1199,UNISEX,t,Quần short,LUCID Form,2,419000,429000,51,t
+1205,Váy và đầm Relaxed #1200,lucid-lite-sp-1200,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,55,t
+1206,Áo thun Minimal #1201,lucid-lite-sp-1201,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,59,t
+1207,Áo sơ mi Essential #1202,lucid-lite-sp-1202,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,25,t
+1208,Áo khoác Studio #1203,lucid-lite-sp-1203,MEN,t,Áo khoác,LUCID Form,2,599000,609000,29,t
+1209,Quần dài Tailored #1204,lucid-lite-sp-1204,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,33,t
+1210,Quần short Urban #1205,lucid-lite-sp-1205,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,37,t
+1211,Váy và đầm Classic #1206,lucid-lite-sp-1206,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,41,t
+1212,Áo thun Soft #1207,lucid-lite-sp-1207,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,45,t
+1213,Áo sơ mi Relaxed #1208,lucid-lite-sp-1208,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,49,t
+1214,Áo khoác Minimal #1209,lucid-lite-sp-1209,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,53,t
+1215,Quần dài Essential #1210,lucid-lite-sp-1210,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,57,t
+1216,Quần short Studio #1211,lucid-lite-sp-1211,UNISEX,t,Quần short,LUCID Form,2,284000,294000,42,t
+1217,Váy và đầm Tailored #1212,lucid-lite-sp-1212,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,27,t
+1218,Áo thun Urban #1213,lucid-lite-sp-1213,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,31,t
+1219,Áo sơ mi Classic #1214,lucid-lite-sp-1214,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,35,t
+1220,Áo khoác Soft #1215,lucid-lite-sp-1215,MEN,t,Áo khoác,LUCID Form,2,464000,474000,39,t
+1221,Quần dài Relaxed #1216,lucid-lite-sp-1216,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,43,t
+1222,Quần short Minimal #1217,lucid-lite-sp-1217,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,47,t
+1223,Váy và đầm Essential #1218,lucid-lite-sp-1218,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,51,t
+1224,Áo thun Studio #1219,lucid-lite-sp-1219,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,55,t
+1225,Áo sơ mi Tailored #1220,lucid-lite-sp-1220,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,59,t
+1226,Áo khoác Urban #1221,lucid-lite-sp-1221,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,25,t
+1227,Quần dài Classic #1222,lucid-lite-sp-1222,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,29,t
+1228,Quần short Soft #1223,lucid-lite-sp-1223,UNISEX,t,Quần short,LUCID Form,2,824000,834000,33,t
+1229,Váy và đầm Relaxed #1224,lucid-lite-sp-1224,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,37,t
+1230,Áo thun Minimal #1225,lucid-lite-sp-1225,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,41,t
+1231,Áo sơ mi Essential #1226,lucid-lite-sp-1226,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,45,t
+1232,Áo khoác Studio #1227,lucid-lite-sp-1227,MEN,t,Áo khoác,LUCID Form,2,329000,339000,49,t
+1233,Quần dài Tailored #1228,lucid-lite-sp-1228,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,53,t
+1234,Quần short Urban #1229,lucid-lite-sp-1229,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,57,t
+1235,Váy và đầm Classic #1230,lucid-lite-sp-1230,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,42,t
+1236,Áo thun Soft #1231,lucid-lite-sp-1231,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,27,t
+1237,Áo sơ mi Relaxed #1232,lucid-lite-sp-1232,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,31,t
+1238,Áo khoác Minimal #1233,lucid-lite-sp-1233,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,35,t
+1239,Quần dài Essential #1234,lucid-lite-sp-1234,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,39,t
+1240,Quần short Studio #1235,lucid-lite-sp-1235,UNISEX,t,Quần short,LUCID Form,2,689000,699000,43,t
+1241,Váy và đầm Tailored #1236,lucid-lite-sp-1236,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,47,t
+1242,Áo thun Urban #1237,lucid-lite-sp-1237,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,51,t
+1243,Áo sơ mi Classic #1238,lucid-lite-sp-1238,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,55,t
+1244,Áo khoác Soft #1239,lucid-lite-sp-1239,MEN,t,Áo khoác,LUCID Form,2,869000,879000,59,t
+1245,Quần dài Relaxed #1240,lucid-lite-sp-1240,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,25,t
+1246,Quần short Minimal #1241,lucid-lite-sp-1241,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,29,t
+1247,Váy và đầm Essential #1242,lucid-lite-sp-1242,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,33,t
+1248,Áo thun Studio #1243,lucid-lite-sp-1243,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,37,t
+1249,Áo sơ mi Tailored #1244,lucid-lite-sp-1244,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,41,t
+1250,Áo khoác Urban #1245,lucid-lite-sp-1245,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,45,t
+1251,Quần dài Classic #1246,lucid-lite-sp-1246,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,49,t
+1252,Quần short Soft #1247,lucid-lite-sp-1247,UNISEX,t,Quần short,LUCID Form,2,554000,564000,53,t
+1253,Váy và đầm Relaxed #1248,lucid-lite-sp-1248,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,57,t
+1254,Áo thun Minimal #1249,lucid-lite-sp-1249,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,42,t
+1255,Áo sơ mi Essential #1250,lucid-lite-sp-1250,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,27,t
+1256,Áo khoác Studio #1251,lucid-lite-sp-1251,MEN,t,Áo khoác,LUCID Form,2,734000,744000,31,t
+1257,Quần dài Tailored #1252,lucid-lite-sp-1252,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,35,t
+1258,Quần short Urban #1253,lucid-lite-sp-1253,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,39,t
+1259,Váy và đầm Classic #1254,lucid-lite-sp-1254,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,43,t
+1260,Áo thun Soft #1255,lucid-lite-sp-1255,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,47,t
+1261,Áo sơ mi Relaxed #1256,lucid-lite-sp-1256,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,51,t
+1262,Áo khoác Minimal #1257,lucid-lite-sp-1257,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,55,t
+1263,Quần dài Essential #1258,lucid-lite-sp-1258,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,59,t
+1264,Quần short Studio #1259,lucid-lite-sp-1259,UNISEX,t,Quần short,LUCID Form,2,419000,429000,25,t
+1265,Váy và đầm Tailored #1260,lucid-lite-sp-1260,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,29,t
+1266,Áo thun Urban #1261,lucid-lite-sp-1261,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,33,t
+1267,Áo sơ mi Classic #1262,lucid-lite-sp-1262,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,37,t
+1268,Áo khoác Soft #1263,lucid-lite-sp-1263,MEN,t,Áo khoác,LUCID Form,2,599000,609000,41,t
+1269,Quần dài Relaxed #1264,lucid-lite-sp-1264,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,45,t
+1270,Quần short Minimal #1265,lucid-lite-sp-1265,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,49,t
+1271,Váy và đầm Essential #1266,lucid-lite-sp-1266,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,53,t
+1272,Áo thun Studio #1267,lucid-lite-sp-1267,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,57,t
+1273,Áo sơ mi Tailored #1268,lucid-lite-sp-1268,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,42,t
+1274,Áo khoác Urban #1269,lucid-lite-sp-1269,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,27,t
+1275,Quần dài Classic #1270,lucid-lite-sp-1270,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,31,t
+1276,Quần short Soft #1271,lucid-lite-sp-1271,UNISEX,t,Quần short,LUCID Form,2,284000,294000,35,t
+1277,Váy và đầm Relaxed #1272,lucid-lite-sp-1272,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,39,t
+1278,Áo thun Minimal #1273,lucid-lite-sp-1273,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,43,t
+1279,Áo sơ mi Essential #1274,lucid-lite-sp-1274,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,47,t
+1280,Áo khoác Studio #1275,lucid-lite-sp-1275,MEN,t,Áo khoác,LUCID Form,2,464000,474000,51,t
+1281,Quần dài Tailored #1276,lucid-lite-sp-1276,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,55,t
+1282,Quần short Urban #1277,lucid-lite-sp-1277,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,59,t
+1283,Váy và đầm Classic #1278,lucid-lite-sp-1278,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,25,t
+1284,Áo thun Soft #1279,lucid-lite-sp-1279,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,29,t
+1285,Áo sơ mi Relaxed #1280,lucid-lite-sp-1280,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,33,t
+1286,Áo khoác Minimal #1281,lucid-lite-sp-1281,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,37,t
+1287,Quần dài Essential #1282,lucid-lite-sp-1282,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,41,t
+1288,Quần short Studio #1283,lucid-lite-sp-1283,UNISEX,t,Quần short,LUCID Form,2,824000,834000,45,t
+1289,Váy và đầm Tailored #1284,lucid-lite-sp-1284,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,49,t
+1290,Áo thun Urban #1285,lucid-lite-sp-1285,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,53,t
+1291,Áo sơ mi Classic #1286,lucid-lite-sp-1286,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,57,t
+1292,Áo khoác Soft #1287,lucid-lite-sp-1287,MEN,t,Áo khoác,LUCID Form,2,329000,339000,42,t
+1293,Quần dài Relaxed #1288,lucid-lite-sp-1288,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,27,t
+1294,Quần short Minimal #1289,lucid-lite-sp-1289,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,31,t
+1295,Váy và đầm Essential #1290,lucid-lite-sp-1290,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,35,t
+1296,Áo thun Studio #1291,lucid-lite-sp-1291,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,39,t
+1297,Áo sơ mi Tailored #1292,lucid-lite-sp-1292,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,43,t
+1298,Áo khoác Urban #1293,lucid-lite-sp-1293,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,47,t
+1299,Quần dài Classic #1294,lucid-lite-sp-1294,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,51,t
+1300,Quần short Soft #1295,lucid-lite-sp-1295,UNISEX,t,Quần short,LUCID Form,2,689000,699000,55,t
+1301,Váy và đầm Relaxed #1296,lucid-lite-sp-1296,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,59,t
+1302,Áo thun Minimal #1297,lucid-lite-sp-1297,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,25,t
+1303,Áo sơ mi Essential #1298,lucid-lite-sp-1298,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,29,t
+1304,Áo khoác Studio #1299,lucid-lite-sp-1299,MEN,t,Áo khoác,LUCID Form,2,869000,879000,33,t
+1305,Quần dài Tailored #1300,lucid-lite-sp-1300,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,37,t
+1306,Quần short Urban #1301,lucid-lite-sp-1301,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,41,t
+1307,Váy và đầm Classic #1302,lucid-lite-sp-1302,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,45,t
+1308,Áo thun Soft #1303,lucid-lite-sp-1303,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,49,t
+1309,Áo sơ mi Relaxed #1304,lucid-lite-sp-1304,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,53,t
+1310,Áo khoác Minimal #1305,lucid-lite-sp-1305,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,57,t
+1311,Quần dài Essential #1306,lucid-lite-sp-1306,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,42,t
+1312,Quần short Studio #1307,lucid-lite-sp-1307,UNISEX,t,Quần short,LUCID Form,2,554000,564000,27,t
+1313,Váy và đầm Tailored #1308,lucid-lite-sp-1308,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,31,t
+1314,Áo thun Urban #1309,lucid-lite-sp-1309,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,35,t
+1315,Áo sơ mi Classic #1310,lucid-lite-sp-1310,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,39,t
+1316,Áo khoác Soft #1311,lucid-lite-sp-1311,MEN,t,Áo khoác,LUCID Form,2,734000,744000,43,t
+1317,Quần dài Relaxed #1312,lucid-lite-sp-1312,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,47,t
+1318,Quần short Minimal #1313,lucid-lite-sp-1313,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,51,t
+1319,Váy và đầm Essential #1314,lucid-lite-sp-1314,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,55,t
+1320,Áo thun Studio #1315,lucid-lite-sp-1315,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,59,t
+1321,Áo sơ mi Tailored #1316,lucid-lite-sp-1316,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,25,t
+1322,Áo khoác Urban #1317,lucid-lite-sp-1317,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,29,t
+1323,Quần dài Classic #1318,lucid-lite-sp-1318,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,33,t
+1324,Quần short Soft #1319,lucid-lite-sp-1319,UNISEX,t,Quần short,LUCID Form,2,419000,429000,37,t
+1325,Váy và đầm Relaxed #1320,lucid-lite-sp-1320,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,41,t
+1326,Áo thun Minimal #1321,lucid-lite-sp-1321,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,45,t
+1327,Áo sơ mi Essential #1322,lucid-lite-sp-1322,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,49,t
+1328,Áo khoác Studio #1323,lucid-lite-sp-1323,MEN,t,Áo khoác,LUCID Form,2,599000,609000,53,t
+1329,Quần dài Tailored #1324,lucid-lite-sp-1324,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,57,t
+1330,Quần short Urban #1325,lucid-lite-sp-1325,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,42,t
+1331,Váy và đầm Classic #1326,lucid-lite-sp-1326,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,27,t
+1332,Áo thun Soft #1327,lucid-lite-sp-1327,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,31,t
+1333,Áo sơ mi Relaxed #1328,lucid-lite-sp-1328,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,35,t
+1334,Áo khoác Minimal #1329,lucid-lite-sp-1329,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,39,t
+1335,Quần dài Essential #1330,lucid-lite-sp-1330,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,43,t
+1336,Quần short Studio #1331,lucid-lite-sp-1331,UNISEX,t,Quần short,LUCID Form,2,284000,294000,47,t
+1337,Váy và đầm Tailored #1332,lucid-lite-sp-1332,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,51,t
+1338,Áo thun Urban #1333,lucid-lite-sp-1333,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,55,t
+1339,Áo sơ mi Classic #1334,lucid-lite-sp-1334,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,59,t
+1340,Áo khoác Soft #1335,lucid-lite-sp-1335,MEN,t,Áo khoác,LUCID Form,2,464000,474000,25,t
+1341,Quần dài Relaxed #1336,lucid-lite-sp-1336,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,29,t
+1342,Quần short Minimal #1337,lucid-lite-sp-1337,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,33,t
+1343,Váy và đầm Essential #1338,lucid-lite-sp-1338,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,37,t
+1344,Áo thun Studio #1339,lucid-lite-sp-1339,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,41,t
+1345,Áo sơ mi Tailored #1340,lucid-lite-sp-1340,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,45,t
+1346,Áo khoác Urban #1341,lucid-lite-sp-1341,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,49,t
+1347,Quần dài Classic #1342,lucid-lite-sp-1342,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,53,t
+1348,Quần short Soft #1343,lucid-lite-sp-1343,UNISEX,t,Quần short,LUCID Form,2,824000,834000,57,t
+1349,Váy và đầm Relaxed #1344,lucid-lite-sp-1344,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,42,t
+1350,Áo thun Minimal #1345,lucid-lite-sp-1345,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,27,t
+1351,Áo sơ mi Essential #1346,lucid-lite-sp-1346,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,31,t
+1352,Áo khoác Studio #1347,lucid-lite-sp-1347,MEN,t,Áo khoác,LUCID Form,2,329000,339000,35,t
+1353,Quần dài Tailored #1348,lucid-lite-sp-1348,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,39,t
+1354,Quần short Urban #1349,lucid-lite-sp-1349,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,43,t
+1355,Váy và đầm Classic #1350,lucid-lite-sp-1350,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,47,t
+1356,Áo thun Soft #1351,lucid-lite-sp-1351,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,51,t
+1357,Áo sơ mi Relaxed #1352,lucid-lite-sp-1352,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,55,t
+1358,Áo khoác Minimal #1353,lucid-lite-sp-1353,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,59,t
+1359,Quần dài Essential #1354,lucid-lite-sp-1354,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,25,t
+1360,Quần short Studio #1355,lucid-lite-sp-1355,UNISEX,t,Quần short,LUCID Form,2,689000,699000,29,t
+1361,Váy và đầm Tailored #1356,lucid-lite-sp-1356,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,33,t
+1362,Áo thun Urban #1357,lucid-lite-sp-1357,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,37,t
+1363,Áo sơ mi Classic #1358,lucid-lite-sp-1358,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,41,t
+1364,Áo khoác Soft #1359,lucid-lite-sp-1359,MEN,t,Áo khoác,LUCID Form,2,869000,879000,45,t
+1365,Quần dài Relaxed #1360,lucid-lite-sp-1360,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,49,t
+1366,Quần short Minimal #1361,lucid-lite-sp-1361,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,53,t
+1367,Váy và đầm Essential #1362,lucid-lite-sp-1362,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,57,t
+1368,Áo thun Studio #1363,lucid-lite-sp-1363,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,42,t
+1369,Áo sơ mi Tailored #1364,lucid-lite-sp-1364,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,27,t
+1370,Áo khoác Urban #1365,lucid-lite-sp-1365,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,31,t
+1371,Quần dài Classic #1366,lucid-lite-sp-1366,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,35,t
+1372,Quần short Soft #1367,lucid-lite-sp-1367,UNISEX,t,Quần short,LUCID Form,2,554000,564000,39,t
+1373,Váy và đầm Relaxed #1368,lucid-lite-sp-1368,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,43,t
+1374,Áo thun Minimal #1369,lucid-lite-sp-1369,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,47,t
+1375,Áo sơ mi Essential #1370,lucid-lite-sp-1370,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,51,t
+1376,Áo khoác Studio #1371,lucid-lite-sp-1371,MEN,t,Áo khoác,LUCID Form,2,734000,744000,55,t
+1377,Quần dài Tailored #1372,lucid-lite-sp-1372,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,59,t
+1378,Quần short Urban #1373,lucid-lite-sp-1373,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,25,t
+1379,Váy và đầm Classic #1374,lucid-lite-sp-1374,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,29,t
+1380,Áo thun Soft #1375,lucid-lite-sp-1375,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,33,t
+1381,Áo sơ mi Relaxed #1376,lucid-lite-sp-1376,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,37,t
+1382,Áo khoác Minimal #1377,lucid-lite-sp-1377,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,41,t
+1383,Quần dài Essential #1378,lucid-lite-sp-1378,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,45,t
+1384,Quần short Studio #1379,lucid-lite-sp-1379,UNISEX,t,Quần short,LUCID Form,2,419000,429000,49,t
+1385,Váy và đầm Tailored #1380,lucid-lite-sp-1380,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,53,t
+1386,Áo thun Urban #1381,lucid-lite-sp-1381,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,57,t
+1387,Áo sơ mi Classic #1382,lucid-lite-sp-1382,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,42,t
+1388,Áo khoác Soft #1383,lucid-lite-sp-1383,MEN,t,Áo khoác,LUCID Form,2,599000,609000,27,t
+1389,Quần dài Relaxed #1384,lucid-lite-sp-1384,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,31,t
+1390,Quần short Minimal #1385,lucid-lite-sp-1385,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,35,t
+1391,Váy và đầm Essential #1386,lucid-lite-sp-1386,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,39,t
+1392,Áo thun Studio #1387,lucid-lite-sp-1387,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,43,t
+1393,Áo sơ mi Tailored #1388,lucid-lite-sp-1388,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,47,t
+1394,Áo khoác Urban #1389,lucid-lite-sp-1389,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,51,t
+1395,Quần dài Classic #1390,lucid-lite-sp-1390,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,55,t
+1396,Quần short Soft #1391,lucid-lite-sp-1391,UNISEX,t,Quần short,LUCID Form,2,284000,294000,59,t
+1397,Váy và đầm Relaxed #1392,lucid-lite-sp-1392,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,25,t
+1398,Áo thun Minimal #1393,lucid-lite-sp-1393,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,29,t
+1399,Áo sơ mi Essential #1394,lucid-lite-sp-1394,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,33,t
+1400,Áo khoác Studio #1395,lucid-lite-sp-1395,MEN,t,Áo khoác,LUCID Form,2,464000,474000,37,t
+1401,Quần dài Tailored #1396,lucid-lite-sp-1396,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,41,t
+1402,Quần short Urban #1397,lucid-lite-sp-1397,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,45,t
+1403,Váy và đầm Classic #1398,lucid-lite-sp-1398,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,49,t
+1404,Áo thun Soft #1399,lucid-lite-sp-1399,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,53,t
+1405,Áo sơ mi Relaxed #1400,lucid-lite-sp-1400,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,57,t
+1406,Áo khoác Minimal #1401,lucid-lite-sp-1401,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,42,t
+1407,Quần dài Essential #1402,lucid-lite-sp-1402,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,27,t
+1408,Quần short Studio #1403,lucid-lite-sp-1403,UNISEX,t,Quần short,LUCID Form,2,824000,834000,31,t
+1409,Váy và đầm Tailored #1404,lucid-lite-sp-1404,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,35,t
+1410,Áo thun Urban #1405,lucid-lite-sp-1405,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,39,t
+1411,Áo sơ mi Classic #1406,lucid-lite-sp-1406,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,43,t
+1412,Áo khoác Soft #1407,lucid-lite-sp-1407,MEN,t,Áo khoác,LUCID Form,2,329000,339000,47,t
+1413,Quần dài Relaxed #1408,lucid-lite-sp-1408,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,51,t
+1414,Quần short Minimal #1409,lucid-lite-sp-1409,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,55,t
+1415,Váy và đầm Essential #1410,lucid-lite-sp-1410,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,59,t
+1416,Áo thun Studio #1411,lucid-lite-sp-1411,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,25,t
+1417,Áo sơ mi Tailored #1412,lucid-lite-sp-1412,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,29,t
+1418,Áo khoác Urban #1413,lucid-lite-sp-1413,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,33,t
+1419,Quần dài Classic #1414,lucid-lite-sp-1414,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,37,t
+1420,Quần short Soft #1415,lucid-lite-sp-1415,UNISEX,t,Quần short,LUCID Form,2,689000,699000,41,t
+1421,Váy và đầm Relaxed #1416,lucid-lite-sp-1416,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,45,t
+1422,Áo thun Minimal #1417,lucid-lite-sp-1417,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,49,t
+1423,Áo sơ mi Essential #1418,lucid-lite-sp-1418,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,53,t
+1424,Áo khoác Studio #1419,lucid-lite-sp-1419,MEN,t,Áo khoác,LUCID Form,2,869000,879000,57,t
+1425,Quần dài Tailored #1420,lucid-lite-sp-1420,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,42,t
+1426,Quần short Urban #1421,lucid-lite-sp-1421,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,27,t
+1427,Váy và đầm Classic #1422,lucid-lite-sp-1422,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,31,t
+1428,Áo thun Soft #1423,lucid-lite-sp-1423,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,35,t
+1429,Áo sơ mi Relaxed #1424,lucid-lite-sp-1424,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,39,t
+1430,Áo khoác Minimal #1425,lucid-lite-sp-1425,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,43,t
+1431,Quần dài Essential #1426,lucid-lite-sp-1426,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,47,t
+1432,Quần short Studio #1427,lucid-lite-sp-1427,UNISEX,t,Quần short,LUCID Form,2,554000,564000,51,t
+1433,Váy và đầm Tailored #1428,lucid-lite-sp-1428,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,55,t
+1434,Áo thun Urban #1429,lucid-lite-sp-1429,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,59,t
+1435,Áo sơ mi Classic #1430,lucid-lite-sp-1430,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,25,t
+1436,Áo khoác Soft #1431,lucid-lite-sp-1431,MEN,t,Áo khoác,LUCID Form,2,734000,744000,29,t
+1437,Quần dài Relaxed #1432,lucid-lite-sp-1432,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,33,t
+1438,Quần short Minimal #1433,lucid-lite-sp-1433,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,37,t
+1439,Váy và đầm Essential #1434,lucid-lite-sp-1434,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,41,t
+1440,Áo thun Studio #1435,lucid-lite-sp-1435,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,45,t
+1441,Áo sơ mi Tailored #1436,lucid-lite-sp-1436,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,49,t
+1442,Áo khoác Urban #1437,lucid-lite-sp-1437,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,53,t
+1443,Quần dài Classic #1438,lucid-lite-sp-1438,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,57,t
+1444,Quần short Soft #1439,lucid-lite-sp-1439,UNISEX,t,Quần short,LUCID Form,2,419000,429000,42,t
+1445,Váy và đầm Relaxed #1440,lucid-lite-sp-1440,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,27,t
+1446,Áo thun Minimal #1441,lucid-lite-sp-1441,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,31,t
+1447,Áo sơ mi Essential #1442,lucid-lite-sp-1442,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,35,t
+1448,Áo khoác Studio #1443,lucid-lite-sp-1443,MEN,t,Áo khoác,LUCID Form,2,599000,609000,39,t
+1449,Quần dài Tailored #1444,lucid-lite-sp-1444,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,43,t
+1450,Quần short Urban #1445,lucid-lite-sp-1445,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,47,t
+1451,Váy và đầm Classic #1446,lucid-lite-sp-1446,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,51,t
+1452,Áo thun Soft #1447,lucid-lite-sp-1447,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,55,t
+1453,Áo sơ mi Relaxed #1448,lucid-lite-sp-1448,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,59,t
+1454,Áo khoác Minimal #1449,lucid-lite-sp-1449,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,25,t
+1455,Quần dài Essential #1450,lucid-lite-sp-1450,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,29,t
+1456,Quần short Studio #1451,lucid-lite-sp-1451,UNISEX,t,Quần short,LUCID Form,2,284000,294000,33,t
+1457,Váy và đầm Tailored #1452,lucid-lite-sp-1452,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,37,t
+1458,Áo thun Urban #1453,lucid-lite-sp-1453,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,41,t
+1459,Áo sơ mi Classic #1454,lucid-lite-sp-1454,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,45,t
+1460,Áo khoác Soft #1455,lucid-lite-sp-1455,MEN,t,Áo khoác,LUCID Form,2,464000,474000,49,t
+1461,Quần dài Relaxed #1456,lucid-lite-sp-1456,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,53,t
+1462,Quần short Minimal #1457,lucid-lite-sp-1457,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,57,t
+1463,Váy và đầm Essential #1458,lucid-lite-sp-1458,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,42,t
+1464,Áo thun Studio #1459,lucid-lite-sp-1459,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,27,t
+1465,Áo sơ mi Tailored #1460,lucid-lite-sp-1460,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,31,t
+1466,Áo khoác Urban #1461,lucid-lite-sp-1461,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,35,t
+1467,Quần dài Classic #1462,lucid-lite-sp-1462,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,39,t
+1468,Quần short Soft #1463,lucid-lite-sp-1463,UNISEX,t,Quần short,LUCID Form,2,824000,834000,43,t
+1469,Váy và đầm Relaxed #1464,lucid-lite-sp-1464,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,47,t
+1470,Áo thun Minimal #1465,lucid-lite-sp-1465,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,51,t
+1471,Áo sơ mi Essential #1466,lucid-lite-sp-1466,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,55,t
+1472,Áo khoác Studio #1467,lucid-lite-sp-1467,MEN,t,Áo khoác,LUCID Form,2,329000,339000,59,t
+1473,Quần dài Tailored #1468,lucid-lite-sp-1468,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,25,t
+1474,Quần short Urban #1469,lucid-lite-sp-1469,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,29,t
+1475,Váy và đầm Classic #1470,lucid-lite-sp-1470,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,33,t
+1476,Áo thun Soft #1471,lucid-lite-sp-1471,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,37,t
+1477,Áo sơ mi Relaxed #1472,lucid-lite-sp-1472,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,41,t
+1478,Áo khoác Minimal #1473,lucid-lite-sp-1473,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,45,t
+1479,Quần dài Essential #1474,lucid-lite-sp-1474,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,49,t
+1480,Quần short Studio #1475,lucid-lite-sp-1475,UNISEX,t,Quần short,LUCID Form,2,689000,699000,53,t
+1481,Váy và đầm Tailored #1476,lucid-lite-sp-1476,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,57,t
+1482,Áo thun Urban #1477,lucid-lite-sp-1477,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,42,t
+1483,Áo sơ mi Classic #1478,lucid-lite-sp-1478,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,27,t
+1484,Áo khoác Soft #1479,lucid-lite-sp-1479,MEN,t,Áo khoác,LUCID Form,2,869000,879000,31,t
+1485,Quần dài Relaxed #1480,lucid-lite-sp-1480,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,35,t
+1486,Quần short Minimal #1481,lucid-lite-sp-1481,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,39,t
+1487,Váy và đầm Essential #1482,lucid-lite-sp-1482,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,43,t
+1488,Áo thun Studio #1483,lucid-lite-sp-1483,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,47,t
+1489,Áo sơ mi Tailored #1484,lucid-lite-sp-1484,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,51,t
+1490,Áo khoác Urban #1485,lucid-lite-sp-1485,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,55,t
+1491,Quần dài Classic #1486,lucid-lite-sp-1486,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,59,t
+1492,Quần short Soft #1487,lucid-lite-sp-1487,UNISEX,t,Quần short,LUCID Form,2,554000,564000,25,t
+1493,Váy và đầm Relaxed #1488,lucid-lite-sp-1488,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,29,t
+1494,Áo thun Minimal #1489,lucid-lite-sp-1489,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,33,t
+1495,Áo sơ mi Essential #1490,lucid-lite-sp-1490,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,37,t
+1496,Áo khoác Studio #1491,lucid-lite-sp-1491,MEN,t,Áo khoác,LUCID Form,2,734000,744000,41,t
+1497,Quần dài Tailored #1492,lucid-lite-sp-1492,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,45,t
+1498,Quần short Urban #1493,lucid-lite-sp-1493,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,49,t
+1499,Váy và đầm Classic #1494,lucid-lite-sp-1494,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,53,t
+1500,Áo thun Soft #1495,lucid-lite-sp-1495,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,57,t
+1501,Áo sơ mi Relaxed #1496,lucid-lite-sp-1496,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,42,t
+1502,Áo khoác Minimal #1497,lucid-lite-sp-1497,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,27,t
+1503,Quần dài Essential #1498,lucid-lite-sp-1498,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,31,t
+1504,Quần short Studio #1499,lucid-lite-sp-1499,UNISEX,t,Quần short,LUCID Form,2,419000,429000,35,t
+1505,Váy và đầm Tailored #1500,lucid-lite-sp-1500,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,39,t
+1506,Áo thun Urban #1501,lucid-lite-sp-1501,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,43,t
+1507,Áo sơ mi Classic #1502,lucid-lite-sp-1502,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,47,t
+1508,Áo khoác Soft #1503,lucid-lite-sp-1503,MEN,t,Áo khoác,LUCID Form,2,599000,609000,51,t
+1509,Quần dài Relaxed #1504,lucid-lite-sp-1504,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,55,t
+1510,Quần short Minimal #1505,lucid-lite-sp-1505,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,59,t
+1511,Váy và đầm Essential #1506,lucid-lite-sp-1506,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,25,t
+1512,Áo thun Studio #1507,lucid-lite-sp-1507,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,29,t
+1513,Áo sơ mi Tailored #1508,lucid-lite-sp-1508,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,33,t
+1514,Áo khoác Urban #1509,lucid-lite-sp-1509,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,37,t
+1515,Quần dài Classic #1510,lucid-lite-sp-1510,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,41,t
+1516,Quần short Soft #1511,lucid-lite-sp-1511,UNISEX,t,Quần short,LUCID Form,2,284000,294000,45,t
+1517,Váy và đầm Relaxed #1512,lucid-lite-sp-1512,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,49,t
+1518,Áo thun Minimal #1513,lucid-lite-sp-1513,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,53,t
+1519,Áo sơ mi Essential #1514,lucid-lite-sp-1514,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,57,t
+1520,Áo khoác Studio #1515,lucid-lite-sp-1515,MEN,t,Áo khoác,LUCID Form,2,464000,474000,42,t
+1521,Quần dài Tailored #1516,lucid-lite-sp-1516,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,27,t
+1522,Quần short Urban #1517,lucid-lite-sp-1517,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,31,t
+1523,Váy và đầm Classic #1518,lucid-lite-sp-1518,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,35,t
+1524,Áo thun Soft #1519,lucid-lite-sp-1519,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,39,t
+1525,Áo sơ mi Relaxed #1520,lucid-lite-sp-1520,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,43,t
+1526,Áo khoác Minimal #1521,lucid-lite-sp-1521,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,47,t
+1527,Quần dài Essential #1522,lucid-lite-sp-1522,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,51,t
+1528,Quần short Studio #1523,lucid-lite-sp-1523,UNISEX,t,Quần short,LUCID Form,2,824000,834000,55,t
+1529,Váy và đầm Tailored #1524,lucid-lite-sp-1524,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,59,t
+1530,Áo thun Urban #1525,lucid-lite-sp-1525,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,25,t
+1531,Áo sơ mi Classic #1526,lucid-lite-sp-1526,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,29,t
+1532,Áo khoác Soft #1527,lucid-lite-sp-1527,MEN,t,Áo khoác,LUCID Form,2,329000,339000,33,t
+1533,Quần dài Relaxed #1528,lucid-lite-sp-1528,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,37,t
+1534,Quần short Minimal #1529,lucid-lite-sp-1529,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,41,t
+1535,Váy và đầm Essential #1530,lucid-lite-sp-1530,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,45,t
+1536,Áo thun Studio #1531,lucid-lite-sp-1531,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,49,t
+1537,Áo sơ mi Tailored #1532,lucid-lite-sp-1532,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,53,t
+1538,Áo khoác Urban #1533,lucid-lite-sp-1533,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,57,t
+1539,Quần dài Classic #1534,lucid-lite-sp-1534,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,42,t
+1540,Quần short Soft #1535,lucid-lite-sp-1535,UNISEX,t,Quần short,LUCID Form,2,689000,699000,27,t
+1541,Váy và đầm Relaxed #1536,lucid-lite-sp-1536,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,31,t
+1542,Áo thun Minimal #1537,lucid-lite-sp-1537,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,35,t
+1543,Áo sơ mi Essential #1538,lucid-lite-sp-1538,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,39,t
+1544,Áo khoác Studio #1539,lucid-lite-sp-1539,MEN,t,Áo khoác,LUCID Form,2,869000,879000,43,t
+1545,Quần dài Tailored #1540,lucid-lite-sp-1540,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,47,t
+1546,Quần short Urban #1541,lucid-lite-sp-1541,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,51,t
+1547,Váy và đầm Classic #1542,lucid-lite-sp-1542,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,55,t
+1548,Áo thun Soft #1543,lucid-lite-sp-1543,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,59,t
+1549,Áo sơ mi Relaxed #1544,lucid-lite-sp-1544,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,25,t
+1550,Áo khoác Minimal #1545,lucid-lite-sp-1545,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,29,t
+1551,Quần dài Essential #1546,lucid-lite-sp-1546,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,33,t
+1552,Quần short Studio #1547,lucid-lite-sp-1547,UNISEX,t,Quần short,LUCID Form,2,554000,564000,37,t
+1553,Váy và đầm Tailored #1548,lucid-lite-sp-1548,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,41,t
+1554,Áo thun Urban #1549,lucid-lite-sp-1549,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,45,t
+1555,Áo sơ mi Classic #1550,lucid-lite-sp-1550,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,49,t
+1556,Áo khoác Soft #1551,lucid-lite-sp-1551,MEN,t,Áo khoác,LUCID Form,2,734000,744000,53,t
+1557,Quần dài Relaxed #1552,lucid-lite-sp-1552,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,57,t
+1558,Quần short Minimal #1553,lucid-lite-sp-1553,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,42,t
+1559,Váy và đầm Essential #1554,lucid-lite-sp-1554,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,27,t
+1560,Áo thun Studio #1555,lucid-lite-sp-1555,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,31,t
+1561,Áo sơ mi Tailored #1556,lucid-lite-sp-1556,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,35,t
+1562,Áo khoác Urban #1557,lucid-lite-sp-1557,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,39,t
+1563,Quần dài Classic #1558,lucid-lite-sp-1558,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,43,t
+1564,Quần short Soft #1559,lucid-lite-sp-1559,UNISEX,t,Quần short,LUCID Form,2,419000,429000,47,t
+1565,Váy và đầm Relaxed #1560,lucid-lite-sp-1560,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,51,t
+1566,Áo thun Minimal #1561,lucid-lite-sp-1561,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,55,t
+1567,Áo sơ mi Essential #1562,lucid-lite-sp-1562,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,59,t
+1568,Áo khoác Studio #1563,lucid-lite-sp-1563,MEN,t,Áo khoác,LUCID Form,2,599000,609000,25,t
+1569,Quần dài Tailored #1564,lucid-lite-sp-1564,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,29,t
+1570,Quần short Urban #1565,lucid-lite-sp-1565,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,33,t
+1571,Váy và đầm Classic #1566,lucid-lite-sp-1566,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,37,t
+1572,Áo thun Soft #1567,lucid-lite-sp-1567,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,41,t
+1573,Áo sơ mi Relaxed #1568,lucid-lite-sp-1568,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,45,t
+1574,Áo khoác Minimal #1569,lucid-lite-sp-1569,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,49,t
+1575,Quần dài Essential #1570,lucid-lite-sp-1570,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,53,t
+1576,Quần short Studio #1571,lucid-lite-sp-1571,UNISEX,t,Quần short,LUCID Form,2,284000,294000,57,t
+1577,Váy và đầm Tailored #1572,lucid-lite-sp-1572,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,42,t
+1578,Áo thun Urban #1573,lucid-lite-sp-1573,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,27,t
+1579,Áo sơ mi Classic #1574,lucid-lite-sp-1574,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,31,t
+1580,Áo khoác Soft #1575,lucid-lite-sp-1575,MEN,t,Áo khoác,LUCID Form,2,464000,474000,35,t
+1581,Quần dài Relaxed #1576,lucid-lite-sp-1576,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,39,t
+1582,Quần short Minimal #1577,lucid-lite-sp-1577,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,43,t
+1583,Váy và đầm Essential #1578,lucid-lite-sp-1578,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,47,t
+1584,Áo thun Studio #1579,lucid-lite-sp-1579,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,51,t
+1585,Áo sơ mi Tailored #1580,lucid-lite-sp-1580,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,55,t
+1586,Áo khoác Urban #1581,lucid-lite-sp-1581,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,59,t
+1587,Quần dài Classic #1582,lucid-lite-sp-1582,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,25,t
+1588,Quần short Soft #1583,lucid-lite-sp-1583,UNISEX,t,Quần short,LUCID Form,2,824000,834000,29,t
+1589,Váy và đầm Relaxed #1584,lucid-lite-sp-1584,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,33,t
+1590,Áo thun Minimal #1585,lucid-lite-sp-1585,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,37,t
+1591,Áo sơ mi Essential #1586,lucid-lite-sp-1586,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,41,t
+1592,Áo khoác Studio #1587,lucid-lite-sp-1587,MEN,t,Áo khoác,LUCID Form,2,329000,339000,45,t
+1593,Quần dài Tailored #1588,lucid-lite-sp-1588,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,49,t
+1594,Quần short Urban #1589,lucid-lite-sp-1589,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,53,t
+1595,Váy và đầm Classic #1590,lucid-lite-sp-1590,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,57,t
+1596,Áo thun Soft #1591,lucid-lite-sp-1591,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,42,t
+1597,Áo sơ mi Relaxed #1592,lucid-lite-sp-1592,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,27,t
+1598,Áo khoác Minimal #1593,lucid-lite-sp-1593,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,31,t
+1599,Quần dài Essential #1594,lucid-lite-sp-1594,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,35,t
+1600,Quần short Studio #1595,lucid-lite-sp-1595,UNISEX,t,Quần short,LUCID Form,2,689000,699000,39,t
+1601,Váy và đầm Tailored #1596,lucid-lite-sp-1596,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,43,t
+1602,Áo thun Urban #1597,lucid-lite-sp-1597,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,47,t
+1603,Áo sơ mi Classic #1598,lucid-lite-sp-1598,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,51,t
+1604,Áo khoác Soft #1599,lucid-lite-sp-1599,MEN,t,Áo khoác,LUCID Form,2,869000,879000,55,t
+1605,Quần dài Relaxed #1600,lucid-lite-sp-1600,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,59,t
+1606,Quần short Minimal #1601,lucid-lite-sp-1601,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,25,t
+1607,Váy và đầm Essential #1602,lucid-lite-sp-1602,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,29,t
+1608,Áo thun Studio #1603,lucid-lite-sp-1603,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,33,t
+1609,Áo sơ mi Tailored #1604,lucid-lite-sp-1604,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,37,t
+1610,Áo khoác Urban #1605,lucid-lite-sp-1605,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,41,t
+1611,Quần dài Classic #1606,lucid-lite-sp-1606,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,45,t
+1612,Quần short Soft #1607,lucid-lite-sp-1607,UNISEX,t,Quần short,LUCID Form,2,554000,564000,49,t
+1613,Váy và đầm Relaxed #1608,lucid-lite-sp-1608,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,53,t
+1614,Áo thun Minimal #1609,lucid-lite-sp-1609,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,57,t
+1615,Áo sơ mi Essential #1610,lucid-lite-sp-1610,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,42,t
+1616,Áo khoác Studio #1611,lucid-lite-sp-1611,MEN,t,Áo khoác,LUCID Form,2,734000,744000,27,t
+1617,Quần dài Tailored #1612,lucid-lite-sp-1612,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,31,t
+1618,Quần short Urban #1613,lucid-lite-sp-1613,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,35,t
+1619,Váy và đầm Classic #1614,lucid-lite-sp-1614,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,39,t
+1620,Áo thun Soft #1615,lucid-lite-sp-1615,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,43,t
+1621,Áo sơ mi Relaxed #1616,lucid-lite-sp-1616,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,47,t
+1622,Áo khoác Minimal #1617,lucid-lite-sp-1617,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,51,t
+1623,Quần dài Essential #1618,lucid-lite-sp-1618,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,55,t
+1624,Quần short Studio #1619,lucid-lite-sp-1619,UNISEX,t,Quần short,LUCID Form,2,419000,429000,59,t
+1625,Váy và đầm Tailored #1620,lucid-lite-sp-1620,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,25,t
+1626,Áo thun Urban #1621,lucid-lite-sp-1621,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,29,t
+1627,Áo sơ mi Classic #1622,lucid-lite-sp-1622,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,33,t
+1628,Áo khoác Soft #1623,lucid-lite-sp-1623,MEN,t,Áo khoác,LUCID Form,2,599000,609000,37,t
+1629,Quần dài Relaxed #1624,lucid-lite-sp-1624,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,41,t
+1630,Quần short Minimal #1625,lucid-lite-sp-1625,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,45,t
+1631,Váy và đầm Essential #1626,lucid-lite-sp-1626,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,49,t
+1632,Áo thun Studio #1627,lucid-lite-sp-1627,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,53,t
+1633,Áo sơ mi Tailored #1628,lucid-lite-sp-1628,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,57,t
+1634,Áo khoác Urban #1629,lucid-lite-sp-1629,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,42,t
+1635,Quần dài Classic #1630,lucid-lite-sp-1630,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,27,t
+1636,Quần short Soft #1631,lucid-lite-sp-1631,UNISEX,t,Quần short,LUCID Form,2,284000,294000,31,t
+1637,Váy và đầm Relaxed #1632,lucid-lite-sp-1632,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,35,t
+1638,Áo thun Minimal #1633,lucid-lite-sp-1633,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,39,t
+1639,Áo sơ mi Essential #1634,lucid-lite-sp-1634,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,43,t
+1640,Áo khoác Studio #1635,lucid-lite-sp-1635,MEN,t,Áo khoác,LUCID Form,2,464000,474000,47,t
+1641,Quần dài Tailored #1636,lucid-lite-sp-1636,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,51,t
+1642,Quần short Urban #1637,lucid-lite-sp-1637,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,55,t
+1643,Váy và đầm Classic #1638,lucid-lite-sp-1638,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,59,t
+1644,Áo thun Soft #1639,lucid-lite-sp-1639,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,25,t
+1645,Áo sơ mi Relaxed #1640,lucid-lite-sp-1640,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,29,t
+1646,Áo khoác Minimal #1641,lucid-lite-sp-1641,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,33,t
+1647,Quần dài Essential #1642,lucid-lite-sp-1642,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,37,t
+1648,Quần short Studio #1643,lucid-lite-sp-1643,UNISEX,t,Quần short,LUCID Form,2,824000,834000,41,t
+1649,Váy và đầm Tailored #1644,lucid-lite-sp-1644,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,45,t
+1650,Áo thun Urban #1645,lucid-lite-sp-1645,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,49,t
+1651,Áo sơ mi Classic #1646,lucid-lite-sp-1646,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,53,t
+1652,Áo khoác Soft #1647,lucid-lite-sp-1647,MEN,t,Áo khoác,LUCID Form,2,329000,339000,57,t
+1653,Quần dài Relaxed #1648,lucid-lite-sp-1648,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,42,t
+1654,Quần short Minimal #1649,lucid-lite-sp-1649,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,27,t
+1655,Váy và đầm Essential #1650,lucid-lite-sp-1650,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,31,t
+1656,Áo thun Studio #1651,lucid-lite-sp-1651,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,35,t
+1657,Áo sơ mi Tailored #1652,lucid-lite-sp-1652,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,39,t
+1658,Áo khoác Urban #1653,lucid-lite-sp-1653,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,43,t
+1659,Quần dài Classic #1654,lucid-lite-sp-1654,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,47,t
+1660,Quần short Soft #1655,lucid-lite-sp-1655,UNISEX,t,Quần short,LUCID Form,2,689000,699000,51,t
+1661,Váy và đầm Relaxed #1656,lucid-lite-sp-1656,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,55,t
+1662,Áo thun Minimal #1657,lucid-lite-sp-1657,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,59,t
+1663,Áo sơ mi Essential #1658,lucid-lite-sp-1658,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,25,t
+1664,Áo khoác Studio #1659,lucid-lite-sp-1659,MEN,t,Áo khoác,LUCID Form,2,869000,879000,29,t
+1665,Quần dài Tailored #1660,lucid-lite-sp-1660,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,33,t
+1666,Quần short Urban #1661,lucid-lite-sp-1661,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,37,t
+1667,Váy và đầm Classic #1662,lucid-lite-sp-1662,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,41,t
+1668,Áo thun Soft #1663,lucid-lite-sp-1663,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,45,t
+1669,Áo sơ mi Relaxed #1664,lucid-lite-sp-1664,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,49,t
+1670,Áo khoác Minimal #1665,lucid-lite-sp-1665,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,53,t
+1671,Quần dài Essential #1666,lucid-lite-sp-1666,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,57,t
+1672,Quần short Studio #1667,lucid-lite-sp-1667,UNISEX,t,Quần short,LUCID Form,2,554000,564000,42,t
+1673,Váy và đầm Tailored #1668,lucid-lite-sp-1668,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,27,t
+1674,Áo thun Urban #1669,lucid-lite-sp-1669,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,31,t
+1675,Áo sơ mi Classic #1670,lucid-lite-sp-1670,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,35,t
+1676,Áo khoác Soft #1671,lucid-lite-sp-1671,MEN,t,Áo khoác,LUCID Form,2,734000,744000,39,t
+1677,Quần dài Relaxed #1672,lucid-lite-sp-1672,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,43,t
+1678,Quần short Minimal #1673,lucid-lite-sp-1673,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,47,t
+1679,Váy và đầm Essential #1674,lucid-lite-sp-1674,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,51,t
+1680,Áo thun Studio #1675,lucid-lite-sp-1675,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,55,t
+1681,Áo sơ mi Tailored #1676,lucid-lite-sp-1676,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,59,t
+1682,Áo khoác Urban #1677,lucid-lite-sp-1677,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,25,t
+1683,Quần dài Classic #1678,lucid-lite-sp-1678,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,29,t
+1684,Quần short Soft #1679,lucid-lite-sp-1679,UNISEX,t,Quần short,LUCID Form,2,419000,429000,33,t
+1685,Váy và đầm Relaxed #1680,lucid-lite-sp-1680,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,37,t
+1686,Áo thun Minimal #1681,lucid-lite-sp-1681,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,41,t
+1687,Áo sơ mi Essential #1682,lucid-lite-sp-1682,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,45,t
+1688,Áo khoác Studio #1683,lucid-lite-sp-1683,MEN,t,Áo khoác,LUCID Form,2,599000,609000,49,t
+1689,Quần dài Tailored #1684,lucid-lite-sp-1684,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,53,t
+1690,Quần short Urban #1685,lucid-lite-sp-1685,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,57,t
+1691,Váy và đầm Classic #1686,lucid-lite-sp-1686,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,42,t
+1692,Áo thun Soft #1687,lucid-lite-sp-1687,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,27,t
+1693,Áo sơ mi Relaxed #1688,lucid-lite-sp-1688,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,31,t
+1694,Áo khoác Minimal #1689,lucid-lite-sp-1689,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,35,t
+1695,Quần dài Essential #1690,lucid-lite-sp-1690,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,39,t
+1696,Quần short Studio #1691,lucid-lite-sp-1691,UNISEX,t,Quần short,LUCID Form,2,284000,294000,43,t
+1697,Váy và đầm Tailored #1692,lucid-lite-sp-1692,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,47,t
+1698,Áo thun Urban #1693,lucid-lite-sp-1693,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,51,t
+1699,Áo sơ mi Classic #1694,lucid-lite-sp-1694,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,55,t
+1700,Áo khoác Soft #1695,lucid-lite-sp-1695,MEN,t,Áo khoác,LUCID Form,2,464000,474000,59,t
+1701,Quần dài Relaxed #1696,lucid-lite-sp-1696,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,25,t
+1702,Quần short Minimal #1697,lucid-lite-sp-1697,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,29,t
+1703,Váy và đầm Essential #1698,lucid-lite-sp-1698,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,33,t
+1704,Áo thun Studio #1699,lucid-lite-sp-1699,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,37,t
+1705,Áo sơ mi Tailored #1700,lucid-lite-sp-1700,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,41,t
+1706,Áo khoác Urban #1701,lucid-lite-sp-1701,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,45,t
+1707,Quần dài Classic #1702,lucid-lite-sp-1702,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,49,t
+1708,Quần short Soft #1703,lucid-lite-sp-1703,UNISEX,t,Quần short,LUCID Form,2,824000,834000,53,t
+1709,Váy và đầm Relaxed #1704,lucid-lite-sp-1704,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,57,t
+1710,Áo thun Minimal #1705,lucid-lite-sp-1705,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,42,t
+1711,Áo sơ mi Essential #1706,lucid-lite-sp-1706,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,27,t
+1712,Áo khoác Studio #1707,lucid-lite-sp-1707,MEN,t,Áo khoác,LUCID Form,2,329000,339000,31,t
+1713,Quần dài Tailored #1708,lucid-lite-sp-1708,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,35,t
+1714,Quần short Urban #1709,lucid-lite-sp-1709,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,39,t
+1715,Váy và đầm Classic #1710,lucid-lite-sp-1710,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,43,t
+1716,Áo thun Soft #1711,lucid-lite-sp-1711,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,47,t
+1717,Áo sơ mi Relaxed #1712,lucid-lite-sp-1712,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,51,t
+1718,Áo khoác Minimal #1713,lucid-lite-sp-1713,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,55,t
+1719,Quần dài Essential #1714,lucid-lite-sp-1714,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,59,t
+1720,Quần short Studio #1715,lucid-lite-sp-1715,UNISEX,t,Quần short,LUCID Form,2,689000,699000,25,t
+1721,Váy và đầm Tailored #1716,lucid-lite-sp-1716,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,29,t
+1722,Áo thun Urban #1717,lucid-lite-sp-1717,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,33,t
+1723,Áo sơ mi Classic #1718,lucid-lite-sp-1718,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,37,t
+1724,Áo khoác Soft #1719,lucid-lite-sp-1719,MEN,t,Áo khoác,LUCID Form,2,869000,879000,41,t
+1725,Quần dài Relaxed #1720,lucid-lite-sp-1720,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,45,t
+1726,Quần short Minimal #1721,lucid-lite-sp-1721,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,49,t
+1727,Váy và đầm Essential #1722,lucid-lite-sp-1722,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,53,t
+1728,Áo thun Studio #1723,lucid-lite-sp-1723,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,57,t
+1729,Áo sơ mi Tailored #1724,lucid-lite-sp-1724,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,42,t
+1730,Áo khoác Urban #1725,lucid-lite-sp-1725,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,27,t
+1731,Quần dài Classic #1726,lucid-lite-sp-1726,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,31,t
+1732,Quần short Soft #1727,lucid-lite-sp-1727,UNISEX,t,Quần short,LUCID Form,2,554000,564000,35,t
+1733,Váy và đầm Relaxed #1728,lucid-lite-sp-1728,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,39,t
+1734,Áo thun Minimal #1729,lucid-lite-sp-1729,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,43,t
+1735,Áo sơ mi Essential #1730,lucid-lite-sp-1730,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,47,t
+1736,Áo khoác Studio #1731,lucid-lite-sp-1731,MEN,t,Áo khoác,LUCID Form,2,734000,744000,51,t
+1737,Quần dài Tailored #1732,lucid-lite-sp-1732,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,55,t
+1738,Quần short Urban #1733,lucid-lite-sp-1733,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,59,t
+1739,Váy và đầm Classic #1734,lucid-lite-sp-1734,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,25,t
+1740,Áo thun Soft #1735,lucid-lite-sp-1735,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,29,t
+1741,Áo sơ mi Relaxed #1736,lucid-lite-sp-1736,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,33,t
+1742,Áo khoác Minimal #1737,lucid-lite-sp-1737,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,37,t
+1743,Quần dài Essential #1738,lucid-lite-sp-1738,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,41,t
+1744,Quần short Studio #1739,lucid-lite-sp-1739,UNISEX,t,Quần short,LUCID Form,2,419000,429000,45,t
+1745,Váy và đầm Tailored #1740,lucid-lite-sp-1740,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,49,t
+1746,Áo thun Urban #1741,lucid-lite-sp-1741,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,53,t
+1747,Áo sơ mi Classic #1742,lucid-lite-sp-1742,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,57,t
+1748,Áo khoác Soft #1743,lucid-lite-sp-1743,MEN,t,Áo khoác,LUCID Form,2,599000,609000,42,t
+1749,Quần dài Relaxed #1744,lucid-lite-sp-1744,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,27,t
+1750,Quần short Minimal #1745,lucid-lite-sp-1745,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,31,t
+1751,Váy và đầm Essential #1746,lucid-lite-sp-1746,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,35,t
+1752,Áo thun Studio #1747,lucid-lite-sp-1747,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,39,t
+1753,Áo sơ mi Tailored #1748,lucid-lite-sp-1748,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,43,t
+1754,Áo khoác Urban #1749,lucid-lite-sp-1749,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,47,t
+1755,Quần dài Classic #1750,lucid-lite-sp-1750,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,51,t
+1756,Quần short Soft #1751,lucid-lite-sp-1751,UNISEX,t,Quần short,LUCID Form,2,284000,294000,55,t
+1757,Váy và đầm Relaxed #1752,lucid-lite-sp-1752,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,59,t
+1758,Áo thun Minimal #1753,lucid-lite-sp-1753,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,25,t
+1759,Áo sơ mi Essential #1754,lucid-lite-sp-1754,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,29,t
+1760,Áo khoác Studio #1755,lucid-lite-sp-1755,MEN,t,Áo khoác,LUCID Form,2,464000,474000,33,t
+1761,Quần dài Tailored #1756,lucid-lite-sp-1756,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,37,t
+1762,Quần short Urban #1757,lucid-lite-sp-1757,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,41,t
+1763,Váy và đầm Classic #1758,lucid-lite-sp-1758,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,45,t
+1764,Áo thun Soft #1759,lucid-lite-sp-1759,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,49,t
+1765,Áo sơ mi Relaxed #1760,lucid-lite-sp-1760,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,53,t
+1766,Áo khoác Minimal #1761,lucid-lite-sp-1761,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,57,t
+1767,Quần dài Essential #1762,lucid-lite-sp-1762,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,42,t
+1768,Quần short Studio #1763,lucid-lite-sp-1763,UNISEX,t,Quần short,LUCID Form,2,824000,834000,27,t
+1769,Váy và đầm Tailored #1764,lucid-lite-sp-1764,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,31,t
+1770,Áo thun Urban #1765,lucid-lite-sp-1765,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,35,t
+1771,Áo sơ mi Classic #1766,lucid-lite-sp-1766,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,39,t
+1772,Áo khoác Soft #1767,lucid-lite-sp-1767,MEN,t,Áo khoác,LUCID Form,2,329000,339000,43,t
+1773,Quần dài Relaxed #1768,lucid-lite-sp-1768,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,47,t
+1774,Quần short Minimal #1769,lucid-lite-sp-1769,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,51,t
+1775,Váy và đầm Essential #1770,lucid-lite-sp-1770,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,55,t
+1776,Áo thun Studio #1771,lucid-lite-sp-1771,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,59,t
+1777,Áo sơ mi Tailored #1772,lucid-lite-sp-1772,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,25,t
+1778,Áo khoác Urban #1773,lucid-lite-sp-1773,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,29,t
+1779,Quần dài Classic #1774,lucid-lite-sp-1774,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,33,t
+1780,Quần short Soft #1775,lucid-lite-sp-1775,UNISEX,t,Quần short,LUCID Form,2,689000,699000,37,t
+1781,Váy và đầm Relaxed #1776,lucid-lite-sp-1776,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,41,t
+1782,Áo thun Minimal #1777,lucid-lite-sp-1777,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,45,t
+1783,Áo sơ mi Essential #1778,lucid-lite-sp-1778,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,49,t
+1784,Áo khoác Studio #1779,lucid-lite-sp-1779,MEN,t,Áo khoác,LUCID Form,2,869000,879000,53,t
+1785,Quần dài Tailored #1780,lucid-lite-sp-1780,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,57,t
+1786,Quần short Urban #1781,lucid-lite-sp-1781,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,42,t
+1787,Váy và đầm Classic #1782,lucid-lite-sp-1782,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,27,t
+1788,Áo thun Soft #1783,lucid-lite-sp-1783,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,31,t
+1789,Áo sơ mi Relaxed #1784,lucid-lite-sp-1784,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,35,t
+1790,Áo khoác Minimal #1785,lucid-lite-sp-1785,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,39,t
+1791,Quần dài Essential #1786,lucid-lite-sp-1786,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,43,t
+1792,Quần short Studio #1787,lucid-lite-sp-1787,UNISEX,t,Quần short,LUCID Form,2,554000,564000,47,t
+1793,Váy và đầm Tailored #1788,lucid-lite-sp-1788,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,51,t
+1794,Áo thun Urban #1789,lucid-lite-sp-1789,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,55,t
+1795,Áo sơ mi Classic #1790,lucid-lite-sp-1790,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,59,t
+1796,Áo khoác Soft #1791,lucid-lite-sp-1791,MEN,t,Áo khoác,LUCID Form,2,734000,744000,25,t
+1797,Quần dài Relaxed #1792,lucid-lite-sp-1792,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,29,t
+1798,Quần short Minimal #1793,lucid-lite-sp-1793,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,33,t
+1799,Váy và đầm Essential #1794,lucid-lite-sp-1794,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,37,t
+1800,Áo thun Studio #1795,lucid-lite-sp-1795,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,41,t
+1801,Áo sơ mi Tailored #1796,lucid-lite-sp-1796,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,45,t
+1802,Áo khoác Urban #1797,lucid-lite-sp-1797,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,49,t
+1803,Quần dài Classic #1798,lucid-lite-sp-1798,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,53,t
+1804,Quần short Soft #1799,lucid-lite-sp-1799,UNISEX,t,Quần short,LUCID Form,2,419000,429000,57,t
+1805,Váy và đầm Relaxed #1800,lucid-lite-sp-1800,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,42,t
+1806,Áo thun Minimal #1801,lucid-lite-sp-1801,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,27,t
+1807,Áo sơ mi Essential #1802,lucid-lite-sp-1802,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,31,t
+1808,Áo khoác Studio #1803,lucid-lite-sp-1803,MEN,t,Áo khoác,LUCID Form,2,599000,609000,35,t
+1809,Quần dài Tailored #1804,lucid-lite-sp-1804,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,39,t
+1810,Quần short Urban #1805,lucid-lite-sp-1805,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,43,t
+1811,Váy và đầm Classic #1806,lucid-lite-sp-1806,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,47,t
+1812,Áo thun Soft #1807,lucid-lite-sp-1807,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,51,t
+1813,Áo sơ mi Relaxed #1808,lucid-lite-sp-1808,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,55,t
+1814,Áo khoác Minimal #1809,lucid-lite-sp-1809,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,59,t
+1815,Quần dài Essential #1810,lucid-lite-sp-1810,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,25,t
+1816,Quần short Studio #1811,lucid-lite-sp-1811,UNISEX,t,Quần short,LUCID Form,2,284000,294000,29,t
+1817,Váy và đầm Tailored #1812,lucid-lite-sp-1812,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,33,t
+1818,Áo thun Urban #1813,lucid-lite-sp-1813,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,37,t
+1819,Áo sơ mi Classic #1814,lucid-lite-sp-1814,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,41,t
+1820,Áo khoác Soft #1815,lucid-lite-sp-1815,MEN,t,Áo khoác,LUCID Form,2,464000,474000,45,t
+1821,Quần dài Relaxed #1816,lucid-lite-sp-1816,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,49,t
+1822,Quần short Minimal #1817,lucid-lite-sp-1817,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,53,t
+1823,Váy và đầm Essential #1818,lucid-lite-sp-1818,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,57,t
+1824,Áo thun Studio #1819,lucid-lite-sp-1819,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,42,t
+1825,Áo sơ mi Tailored #1820,lucid-lite-sp-1820,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,27,t
+1826,Áo khoác Urban #1821,lucid-lite-sp-1821,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,31,t
+1827,Quần dài Classic #1822,lucid-lite-sp-1822,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,35,t
+1828,Quần short Soft #1823,lucid-lite-sp-1823,UNISEX,t,Quần short,LUCID Form,2,824000,834000,39,t
+1829,Váy và đầm Relaxed #1824,lucid-lite-sp-1824,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,43,t
+1830,Áo thun Minimal #1825,lucid-lite-sp-1825,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,47,t
+1831,Áo sơ mi Essential #1826,lucid-lite-sp-1826,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,51,t
+1832,Áo khoác Studio #1827,lucid-lite-sp-1827,MEN,t,Áo khoác,LUCID Form,2,329000,339000,55,t
+1833,Quần dài Tailored #1828,lucid-lite-sp-1828,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,59,t
+1834,Quần short Urban #1829,lucid-lite-sp-1829,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,25,t
+1835,Váy và đầm Classic #1830,lucid-lite-sp-1830,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,29,t
+1836,Áo thun Soft #1831,lucid-lite-sp-1831,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,33,t
+1837,Áo sơ mi Relaxed #1832,lucid-lite-sp-1832,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,37,t
+1838,Áo khoác Minimal #1833,lucid-lite-sp-1833,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,41,t
+1839,Quần dài Essential #1834,lucid-lite-sp-1834,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,45,t
+1840,Quần short Studio #1835,lucid-lite-sp-1835,UNISEX,t,Quần short,LUCID Form,2,689000,699000,49,t
+1841,Váy và đầm Tailored #1836,lucid-lite-sp-1836,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,53,t
+1842,Áo thun Urban #1837,lucid-lite-sp-1837,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,57,t
+1843,Áo sơ mi Classic #1838,lucid-lite-sp-1838,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,42,t
+1844,Áo khoác Soft #1839,lucid-lite-sp-1839,MEN,t,Áo khoác,LUCID Form,2,869000,879000,27,t
+1845,Quần dài Relaxed #1840,lucid-lite-sp-1840,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,31,t
+1846,Quần short Minimal #1841,lucid-lite-sp-1841,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,35,t
+1847,Váy và đầm Essential #1842,lucid-lite-sp-1842,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,39,t
+1848,Áo thun Studio #1843,lucid-lite-sp-1843,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,43,t
+1849,Áo sơ mi Tailored #1844,lucid-lite-sp-1844,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,47,t
+1850,Áo khoác Urban #1845,lucid-lite-sp-1845,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,51,t
+1851,Quần dài Classic #1846,lucid-lite-sp-1846,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,55,t
+1852,Quần short Soft #1847,lucid-lite-sp-1847,UNISEX,t,Quần short,LUCID Form,2,554000,564000,59,t
+1853,Váy và đầm Relaxed #1848,lucid-lite-sp-1848,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,25,t
+1854,Áo thun Minimal #1849,lucid-lite-sp-1849,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,29,t
+1855,Áo sơ mi Essential #1850,lucid-lite-sp-1850,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,33,t
+1856,Áo khoác Studio #1851,lucid-lite-sp-1851,MEN,t,Áo khoác,LUCID Form,2,734000,744000,37,t
+1857,Quần dài Tailored #1852,lucid-lite-sp-1852,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,41,t
+1858,Quần short Urban #1853,lucid-lite-sp-1853,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,45,t
+1859,Váy và đầm Classic #1854,lucid-lite-sp-1854,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,49,t
+1860,Áo thun Soft #1855,lucid-lite-sp-1855,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,53,t
+1861,Áo sơ mi Relaxed #1856,lucid-lite-sp-1856,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,57,t
+1862,Áo khoác Minimal #1857,lucid-lite-sp-1857,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,42,t
+1863,Quần dài Essential #1858,lucid-lite-sp-1858,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,27,t
+1864,Quần short Studio #1859,lucid-lite-sp-1859,UNISEX,t,Quần short,LUCID Form,2,419000,429000,31,t
+1865,Váy và đầm Tailored #1860,lucid-lite-sp-1860,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,35,t
+1866,Áo thun Urban #1861,lucid-lite-sp-1861,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,39,t
+1867,Áo sơ mi Classic #1862,lucid-lite-sp-1862,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,43,t
+1868,Áo khoác Soft #1863,lucid-lite-sp-1863,MEN,t,Áo khoác,LUCID Form,2,599000,609000,47,t
+1869,Quần dài Relaxed #1864,lucid-lite-sp-1864,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,51,t
+1870,Quần short Minimal #1865,lucid-lite-sp-1865,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,55,t
+1871,Váy và đầm Essential #1866,lucid-lite-sp-1866,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,59,t
+1872,Áo thun Studio #1867,lucid-lite-sp-1867,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,25,t
+1873,Áo sơ mi Tailored #1868,lucid-lite-sp-1868,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,29,t
+1874,Áo khoác Urban #1869,lucid-lite-sp-1869,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,33,t
+1875,Quần dài Classic #1870,lucid-lite-sp-1870,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,37,t
+1876,Quần short Soft #1871,lucid-lite-sp-1871,UNISEX,t,Quần short,LUCID Form,2,284000,294000,41,t
+1877,Váy và đầm Relaxed #1872,lucid-lite-sp-1872,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,45,t
+1878,Áo thun Minimal #1873,lucid-lite-sp-1873,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,49,t
+1879,Áo sơ mi Essential #1874,lucid-lite-sp-1874,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,53,t
+1880,Áo khoác Studio #1875,lucid-lite-sp-1875,MEN,t,Áo khoác,LUCID Form,2,464000,474000,57,t
+1881,Quần dài Tailored #1876,lucid-lite-sp-1876,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,42,t
+1882,Quần short Urban #1877,lucid-lite-sp-1877,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,27,t
+1883,Váy và đầm Classic #1878,lucid-lite-sp-1878,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,31,t
+1884,Áo thun Soft #1879,lucid-lite-sp-1879,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,35,t
+1885,Áo sơ mi Relaxed #1880,lucid-lite-sp-1880,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,39,t
+1886,Áo khoác Minimal #1881,lucid-lite-sp-1881,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,43,t
+1887,Quần dài Essential #1882,lucid-lite-sp-1882,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,47,t
+1888,Quần short Studio #1883,lucid-lite-sp-1883,UNISEX,t,Quần short,LUCID Form,2,824000,834000,51,t
+1889,Váy và đầm Tailored #1884,lucid-lite-sp-1884,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,55,t
+1890,Áo thun Urban #1885,lucid-lite-sp-1885,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,59,t
+1891,Áo sơ mi Classic #1886,lucid-lite-sp-1886,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,25,t
+1892,Áo khoác Soft #1887,lucid-lite-sp-1887,MEN,t,Áo khoác,LUCID Form,2,329000,339000,29,t
+1893,Quần dài Relaxed #1888,lucid-lite-sp-1888,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,33,t
+1894,Quần short Minimal #1889,lucid-lite-sp-1889,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,37,t
+1895,Váy và đầm Essential #1890,lucid-lite-sp-1890,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,41,t
+1896,Áo thun Studio #1891,lucid-lite-sp-1891,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,45,t
+1897,Áo sơ mi Tailored #1892,lucid-lite-sp-1892,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,49,t
+1898,Áo khoác Urban #1893,lucid-lite-sp-1893,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,53,t
+1899,Quần dài Classic #1894,lucid-lite-sp-1894,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,57,t
+1900,Quần short Soft #1895,lucid-lite-sp-1895,UNISEX,t,Quần short,LUCID Form,2,689000,699000,42,t
+1901,Váy và đầm Relaxed #1896,lucid-lite-sp-1896,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,27,t
+1902,Áo thun Minimal #1897,lucid-lite-sp-1897,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,31,t
+1903,Áo sơ mi Essential #1898,lucid-lite-sp-1898,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,35,t
+1904,Áo khoác Studio #1899,lucid-lite-sp-1899,MEN,t,Áo khoác,LUCID Form,2,869000,879000,39,t
+1905,Quần dài Tailored #1900,lucid-lite-sp-1900,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,43,t
+1906,Quần short Urban #1901,lucid-lite-sp-1901,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,47,t
+1907,Váy và đầm Classic #1902,lucid-lite-sp-1902,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,51,t
+1908,Áo thun Soft #1903,lucid-lite-sp-1903,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,55,t
+1909,Áo sơ mi Relaxed #1904,lucid-lite-sp-1904,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,59,t
+1910,Áo khoác Minimal #1905,lucid-lite-sp-1905,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,25,t
+1911,Quần dài Essential #1906,lucid-lite-sp-1906,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,29,t
+1912,Quần short Studio #1907,lucid-lite-sp-1907,UNISEX,t,Quần short,LUCID Form,2,554000,564000,33,t
+1913,Váy và đầm Tailored #1908,lucid-lite-sp-1908,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,37,t
+1914,Áo thun Urban #1909,lucid-lite-sp-1909,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,41,t
+1915,Áo sơ mi Classic #1910,lucid-lite-sp-1910,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,45,t
+1916,Áo khoác Soft #1911,lucid-lite-sp-1911,MEN,t,Áo khoác,LUCID Form,2,734000,744000,49,t
+1917,Quần dài Relaxed #1912,lucid-lite-sp-1912,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,53,t
+1918,Quần short Minimal #1913,lucid-lite-sp-1913,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,57,t
+1919,Váy và đầm Essential #1914,lucid-lite-sp-1914,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,42,t
+1920,Áo thun Studio #1915,lucid-lite-sp-1915,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,27,t
+1921,Áo sơ mi Tailored #1916,lucid-lite-sp-1916,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,31,t
+1922,Áo khoác Urban #1917,lucid-lite-sp-1917,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,35,t
+1923,Quần dài Classic #1918,lucid-lite-sp-1918,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,39,t
+1924,Quần short Soft #1919,lucid-lite-sp-1919,UNISEX,t,Quần short,LUCID Form,2,419000,429000,43,t
+1925,Váy và đầm Relaxed #1920,lucid-lite-sp-1920,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,47,t
+1926,Áo thun Minimal #1921,lucid-lite-sp-1921,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,51,t
+1927,Áo sơ mi Essential #1922,lucid-lite-sp-1922,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,55,t
+1928,Áo khoác Studio #1923,lucid-lite-sp-1923,MEN,t,Áo khoác,LUCID Form,2,599000,609000,59,t
+1929,Quần dài Tailored #1924,lucid-lite-sp-1924,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,25,t
+1930,Quần short Urban #1925,lucid-lite-sp-1925,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,29,t
+1931,Váy và đầm Classic #1926,lucid-lite-sp-1926,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,33,t
+1932,Áo thun Soft #1927,lucid-lite-sp-1927,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,37,t
+1933,Áo sơ mi Relaxed #1928,lucid-lite-sp-1928,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,41,t
+1934,Áo khoác Minimal #1929,lucid-lite-sp-1929,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,45,t
+1935,Quần dài Essential #1930,lucid-lite-sp-1930,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,49,t
+1936,Quần short Studio #1931,lucid-lite-sp-1931,UNISEX,t,Quần short,LUCID Form,2,284000,294000,53,t
+1937,Váy và đầm Tailored #1932,lucid-lite-sp-1932,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,57,t
+1938,Áo thun Urban #1933,lucid-lite-sp-1933,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,42,t
+1939,Áo sơ mi Classic #1934,lucid-lite-sp-1934,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,27,t
+1940,Áo khoác Soft #1935,lucid-lite-sp-1935,MEN,t,Áo khoác,LUCID Form,2,464000,474000,31,t
+1941,Quần dài Relaxed #1936,lucid-lite-sp-1936,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,35,t
+1942,Quần short Minimal #1937,lucid-lite-sp-1937,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,39,t
+1943,Váy và đầm Essential #1938,lucid-lite-sp-1938,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,43,t
+1944,Áo thun Studio #1939,lucid-lite-sp-1939,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,47,t
+1945,Áo sơ mi Tailored #1940,lucid-lite-sp-1940,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,51,t
+1946,Áo khoác Urban #1941,lucid-lite-sp-1941,MEN,t,Áo khoác,LUCID Essentials,2,734000,744000,55,t
+1947,Quần dài Classic #1942,lucid-lite-sp-1942,WOMEN,t,Quần dài,LUCID Studio,2,779000,789000,59,t
+1948,Quần short Soft #1943,lucid-lite-sp-1943,UNISEX,t,Quần short,LUCID Form,2,824000,834000,25,t
+1949,Váy và đầm Relaxed #1944,lucid-lite-sp-1944,WOMEN,t,Váy và đầm,LUCID Weekend,2,869000,879000,29,t
+1950,Áo thun Minimal #1945,lucid-lite-sp-1945,WOMEN,t,Áo thun,LUCID Essentials,2,239000,249000,33,t
+1951,Áo sơ mi Essential #1946,lucid-lite-sp-1946,UNISEX,t,Áo sơ mi,LUCID Studio,2,284000,294000,37,t
+1952,Áo khoác Studio #1947,lucid-lite-sp-1947,MEN,t,Áo khoác,LUCID Form,2,329000,339000,41,t
+1953,Quần dài Tailored #1948,lucid-lite-sp-1948,WOMEN,t,Quần dài,LUCID Weekend,2,374000,384000,45,t
+1954,Quần short Urban #1949,lucid-lite-sp-1949,UNISEX,t,Quần short,LUCID Essentials,2,419000,429000,49,t
+1955,Váy và đầm Classic #1950,lucid-lite-sp-1950,WOMEN,t,Váy và đầm,LUCID Studio,2,464000,474000,53,t
+1956,Áo thun Soft #1951,lucid-lite-sp-1951,WOMEN,t,Áo thun,LUCID Form,2,509000,519000,57,t
+1957,Áo sơ mi Relaxed #1952,lucid-lite-sp-1952,UNISEX,t,Áo sơ mi,LUCID Weekend,2,554000,564000,42,t
+1958,Áo khoác Minimal #1953,lucid-lite-sp-1953,MEN,t,Áo khoác,LUCID Essentials,2,599000,609000,27,t
+1959,Quần dài Essential #1954,lucid-lite-sp-1954,WOMEN,t,Quần dài,LUCID Studio,2,644000,654000,31,t
+1960,Quần short Studio #1955,lucid-lite-sp-1955,UNISEX,t,Quần short,LUCID Form,2,689000,699000,35,t
+1961,Váy và đầm Tailored #1956,lucid-lite-sp-1956,WOMEN,t,Váy và đầm,LUCID Weekend,2,734000,744000,39,t
+1962,Áo thun Urban #1957,lucid-lite-sp-1957,WOMEN,t,Áo thun,LUCID Essentials,2,779000,789000,43,t
+1963,Áo sơ mi Classic #1958,lucid-lite-sp-1958,UNISEX,t,Áo sơ mi,LUCID Studio,2,824000,834000,47,t
+1964,Áo khoác Soft #1959,lucid-lite-sp-1959,MEN,t,Áo khoác,LUCID Form,2,869000,879000,51,t
+1965,Quần dài Relaxed #1960,lucid-lite-sp-1960,WOMEN,t,Quần dài,LUCID Weekend,2,239000,249000,55,t
+1966,Quần short Minimal #1961,lucid-lite-sp-1961,UNISEX,t,Quần short,LUCID Essentials,2,284000,294000,59,t
+1967,Váy và đầm Essential #1962,lucid-lite-sp-1962,WOMEN,t,Váy và đầm,LUCID Studio,2,329000,339000,25,t
+1968,Áo thun Studio #1963,lucid-lite-sp-1963,WOMEN,t,Áo thun,LUCID Form,2,374000,384000,29,t
+1969,Áo sơ mi Tailored #1964,lucid-lite-sp-1964,UNISEX,t,Áo sơ mi,LUCID Weekend,2,419000,429000,33,t
+1970,Áo khoác Urban #1965,lucid-lite-sp-1965,MEN,t,Áo khoác,LUCID Essentials,2,464000,474000,37,t
+1971,Quần dài Classic #1966,lucid-lite-sp-1966,WOMEN,t,Quần dài,LUCID Studio,2,509000,519000,41,t
+1972,Quần short Soft #1967,lucid-lite-sp-1967,UNISEX,t,Quần short,LUCID Form,2,554000,564000,45,t
+1973,Váy và đầm Relaxed #1968,lucid-lite-sp-1968,WOMEN,t,Váy và đầm,LUCID Weekend,2,599000,609000,49,t
+1974,Áo thun Minimal #1969,lucid-lite-sp-1969,WOMEN,t,Áo thun,LUCID Essentials,2,644000,654000,53,t
+1975,Áo sơ mi Essential #1970,lucid-lite-sp-1970,UNISEX,t,Áo sơ mi,LUCID Studio,2,689000,699000,57,t
+1976,Áo khoác Studio #1971,lucid-lite-sp-1971,MEN,t,Áo khoác,LUCID Form,2,734000,744000,42,t
+1977,Quần dài Tailored #1972,lucid-lite-sp-1972,WOMEN,t,Quần dài,LUCID Weekend,2,779000,789000,27,t
+1978,Quần short Urban #1973,lucid-lite-sp-1973,UNISEX,t,Quần short,LUCID Essentials,2,824000,834000,31,t
+1979,Váy và đầm Classic #1974,lucid-lite-sp-1974,WOMEN,t,Váy và đầm,LUCID Studio,2,869000,879000,35,t
+1980,Áo thun Soft #1975,lucid-lite-sp-1975,WOMEN,t,Áo thun,LUCID Form,2,239000,249000,39,t
+1981,Áo sơ mi Relaxed #1976,lucid-lite-sp-1976,UNISEX,t,Áo sơ mi,LUCID Weekend,2,284000,294000,43,t
+1982,Áo khoác Minimal #1977,lucid-lite-sp-1977,MEN,t,Áo khoác,LUCID Essentials,2,329000,339000,47,t
+1983,Quần dài Essential #1978,lucid-lite-sp-1978,WOMEN,t,Quần dài,LUCID Studio,2,374000,384000,51,t
+1984,Quần short Studio #1979,lucid-lite-sp-1979,UNISEX,t,Quần short,LUCID Form,2,419000,429000,55,t
+1985,Váy và đầm Tailored #1980,lucid-lite-sp-1980,WOMEN,t,Váy và đầm,LUCID Weekend,2,464000,474000,59,t
+1986,Áo thun Urban #1981,lucid-lite-sp-1981,WOMEN,t,Áo thun,LUCID Essentials,2,509000,519000,25,t
+1987,Áo sơ mi Classic #1982,lucid-lite-sp-1982,UNISEX,t,Áo sơ mi,LUCID Studio,2,554000,564000,29,t
+1988,Áo khoác Soft #1983,lucid-lite-sp-1983,MEN,t,Áo khoác,LUCID Form,2,599000,609000,33,t
+1989,Quần dài Relaxed #1984,lucid-lite-sp-1984,WOMEN,t,Quần dài,LUCID Weekend,2,644000,654000,37,t
+1990,Quần short Minimal #1985,lucid-lite-sp-1985,UNISEX,t,Quần short,LUCID Essentials,2,689000,699000,41,t
+1991,Váy và đầm Essential #1986,lucid-lite-sp-1986,WOMEN,t,Váy và đầm,LUCID Studio,2,734000,744000,45,t
+1992,Áo thun Studio #1987,lucid-lite-sp-1987,WOMEN,t,Áo thun,LUCID Form,2,779000,789000,49,t
+1993,Áo sơ mi Tailored #1988,lucid-lite-sp-1988,UNISEX,t,Áo sơ mi,LUCID Weekend,2,824000,834000,53,t
+1994,Áo khoác Urban #1989,lucid-lite-sp-1989,MEN,t,Áo khoác,LUCID Essentials,2,869000,879000,57,t
+1995,Quần dài Classic #1990,lucid-lite-sp-1990,WOMEN,t,Quần dài,LUCID Studio,2,239000,249000,42,t
+1996,Quần short Soft #1991,lucid-lite-sp-1991,UNISEX,t,Quần short,LUCID Form,2,284000,294000,27,t
+1997,Váy và đầm Relaxed #1992,lucid-lite-sp-1992,WOMEN,t,Váy và đầm,LUCID Weekend,2,329000,339000,31,t
+1998,Áo thun Minimal #1993,lucid-lite-sp-1993,WOMEN,t,Áo thun,LUCID Essentials,2,374000,384000,35,t
+1999,Áo sơ mi Essential #1994,lucid-lite-sp-1994,UNISEX,t,Áo sơ mi,LUCID Studio,2,419000,429000,39,t
+2000,Áo khoác Studio #1995,lucid-lite-sp-1995,MEN,t,Áo khoác,LUCID Form,2,464000,474000,43,t
+2001,Quần dài Tailored #1996,lucid-lite-sp-1996,WOMEN,t,Quần dài,LUCID Weekend,2,509000,519000,47,t
+2002,Quần short Urban #1997,lucid-lite-sp-1997,UNISEX,t,Quần short,LUCID Essentials,2,554000,564000,51,t
+2003,Váy và đầm Classic #1998,lucid-lite-sp-1998,WOMEN,t,Váy và đầm,LUCID Studio,2,599000,609000,55,t
+2004,Áo thun Soft #1999,lucid-lite-sp-1999,WOMEN,t,Áo thun,LUCID Form,2,644000,654000,59,t
+2005,Áo sơ mi Relaxed #2000,lucid-lite-sp-2000,UNISEX,t,Áo sơ mi,LUCID Weekend,2,689000,699000,25,t

@@ -1,18 +1,18 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:03:29.970Z
+# Timestamp (UTC) : 2026-12-31T11:56:55.274Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/06_indexes_explain.sql (sha256:b43a85017786d266)
 # Execution Mode  : READ-ONLY (EXPLAIN ANALYZE)
 # Exit Code       : 0
-# Duration        : 4855 ms
+# Duration        : 4157 ms
 ========================================================================
  schema_name |      table_name      |               index_name               | approx_rows | table_8kb_pages | index_size | is_valid |                                                              index_definition                                                              
 -------------+----------------------+----------------------------------------+-------------+-----------------+------------+----------+--------------------------------------------------------------------------------------------------------------------------------------------
  accounts    | addresses            | idx_addresses_user                     |          30 |               1 | 16 kB      | t        | CREATE INDEX idx_addresses_user ON accounts.addresses USING btree (user_id)
- catalog     | products             | idx_products_brand_product             |          24 |               1 | 16 kB      | t        | CREATE INDEX idx_products_brand_product ON catalog.products USING btree (brand_id, product_id DESC)
- catalog     | products             | idx_products_category_product          |          24 |               1 | 16 kB      | t        | CREATE INDEX idx_products_category_product ON catalog.products USING btree (category_id, product_id DESC)
+ catalog     | products             | idx_products_brand_product             |        2000 |              52 | 120 kB     | t        | CREATE INDEX idx_products_brand_product ON catalog.products USING btree (brand_id, product_id DESC)
+ catalog     | products             | idx_products_category_product          |        2000 |              52 | 120 kB     | t        | CREATE INDEX idx_products_category_product ON catalog.products USING btree (category_id, product_id DESC)
  sales       | order_status_history | idx_order_status_history_order_created |         285 |               5 | 32 kB      | t        | CREATE INDEX idx_order_status_history_order_created ON sales.order_status_history USING btree (order_id, created_at DESC, history_id DESC)
  sales       | orders               | idx_orders_status_created              |          90 |               8 | 16 kB      | t        | CREATE INDEX idx_orders_status_created ON sales.orders USING btree (status, created_at DESC, order_id DESC)
  sales       | orders               | idx_orders_user_created                |          90 |               8 | 16 kB      | t        | CREATE INDEX idx_orders_user_created ON sales.orders USING btree (user_id, created_at DESC, order_id DESC)
@@ -21,109 +21,103 @@
 
                                                 QUERY PLAN                                                
 ----------------------------------------------------------------------------------------------------------
- Sort  (cost=1.39..1.39 rows=1 width=20) (actual time=0.030..0.031 rows=1 loops=1)
+ Sort  (cost=1.39..1.39 rows=1 width=20) (actual time=0.037..0.037 rows=1 loops=1)
    Sort Key: address_id
    Sort Method: quicksort  Memory: 25kB
    Buffers: shared hit=1
-   ->  Seq Scan on addresses  (cost=0.00..1.38 rows=1 width=20) (actual time=0.021..0.024 rows=1 loops=1)
+   ->  Seq Scan on addresses  (cost=0.00..1.38 rows=1 width=20) (actual time=0.028..0.030 rows=1 loops=1)
          Filter: (user_id = 9)
          Rows Removed by Filter: 30
          Buffers: shared hit=1
- Planning Time: 0.089 ms
- Execution Time: 0.054 ms
+ Planning Time: 0.096 ms
+ Execution Time: 0.062 ms
 (10 rows)
 
-                                                  QUERY PLAN                                                   
----------------------------------------------------------------------------------------------------------------
- Limit  (cost=1.34..1.35 rows=4 width=48) (actual time=0.025..0.027 rows=4 loops=1)
-   Buffers: shared hit=1
-   ->  Sort  (cost=1.34..1.35 rows=4 width=48) (actual time=0.025..0.025 rows=4 loops=1)
-         Sort Key: product_id DESC
-         Sort Method: quicksort  Memory: 25kB
-         Buffers: shared hit=1
-         ->  Seq Scan on products  (cost=0.00..1.30 rows=4 width=48) (actual time=0.014..0.017 rows=4 loops=1)
-               Filter: (is_active AND (category_id = 3))
-               Rows Removed by Filter: 20
-               Buffers: shared hit=1
- Planning Time: 0.105 ms
- Execution Time: 0.047 ms
-(12 rows)
+                                                                    QUERY PLAN                                                                     
+---------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=0.28..4.99 rows=24 width=52) (actual time=0.031..0.047 rows=24 loops=1)
+   Buffers: shared hit=10
+   ->  Index Scan using idx_products_category_product on products  (cost=0.28..65.86 rows=334 width=52) (actual time=0.030..0.043 rows=24 loops=1)
+         Index Cond: (category_id = 3)
+         Filter: is_active
+         Buffers: shared hit=10
+ Planning:
+   Buffers: shared hit=6
+ Planning Time: 0.130 ms
+ Execution Time: 0.067 ms
+(10 rows)
 
-                                                  QUERY PLAN                                                   
----------------------------------------------------------------------------------------------------------------
- Limit  (cost=1.38..1.39 rows=6 width=48) (actual time=0.025..0.027 rows=6 loops=1)
-   Buffers: shared hit=1
-   ->  Sort  (cost=1.38..1.39 rows=6 width=48) (actual time=0.024..0.025 rows=6 loops=1)
-         Sort Key: product_id DESC
-         Sort Method: quicksort  Memory: 25kB
-         Buffers: shared hit=1
-         ->  Seq Scan on products  (cost=0.00..1.30 rows=6 width=48) (actual time=0.012..0.016 rows=6 loops=1)
-               Filter: (is_active AND (brand_id = 3))
-               Rows Removed by Filter: 18
-               Buffers: shared hit=1
- Planning Time: 0.108 ms
- Execution Time: 0.048 ms
-(12 rows)
+                                                                   QUERY PLAN                                                                   
+------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=0.28..3.58 rows=24 width=52) (actual time=0.070..0.115 rows=24 loops=1)
+   Buffers: shared hit=6
+   ->  Index Scan using idx_products_brand_product on products  (cost=0.28..69.05 rows=500 width=52) (actual time=0.069..0.086 rows=24 loops=1)
+         Index Cond: (brand_id = 3)
+         Filter: is_active
+         Buffers: shared hit=6
+ Planning Time: 0.103 ms
+ Execution Time: 0.136 ms
+(8 rows)
 
                                                               QUERY PLAN                                                               
 ---------------------------------------------------------------------------------------------------------------------------------------
- Limit  (cost=0.14..4.44 rows=3 width=25) (actual time=0.021..0.026 rows=3 loops=1)
-   Buffers: shared hit=7
-   ->  Index Scan using idx_orders_user_created on orders  (cost=0.14..4.44 rows=3 width=25) (actual time=0.019..0.024 rows=3 loops=1)
+ Limit  (cost=0.14..4.44 rows=3 width=25) (actual time=0.059..0.071 rows=3 loops=1)
+   Buffers: shared hit=4
+   ->  Index Scan using idx_orders_user_created on orders  (cost=0.14..4.44 rows=3 width=25) (actual time=0.058..0.069 rows=3 loops=1)
          Index Cond: (user_id = 9)
-         Buffers: shared hit=7
+         Buffers: shared hit=4
  Planning:
    Buffers: shared hit=5
- Planning Time: 0.112 ms
- Execution Time: 0.077 ms
+ Planning Time: 0.155 ms
+ Execution Time: 0.091 ms
 (9 rows)
 
                                                                 QUERY PLAN                                                                 
 -------------------------------------------------------------------------------------------------------------------------------------------
- Limit  (cost=0.14..8.57 rows=10 width=33) (actual time=0.022..0.036 rows=10 loops=1)
+ Limit  (cost=0.14..8.57 rows=10 width=33) (actual time=0.033..0.203 rows=10 loops=1)
    Buffers: shared hit=10
-   ->  Index Scan using idx_orders_status_created on orders  (cost=0.14..8.57 rows=10 width=33) (actual time=0.021..0.034 rows=10 loops=1)
+   ->  Index Scan using idx_orders_status_created on orders  (cost=0.14..8.57 rows=10 width=33) (actual time=0.033..0.201 rows=10 loops=1)
          Index Cond: ((status)::text = 'PENDING'::text)
          Buffers: shared hit=10
- Planning Time: 0.100 ms
- Execution Time: 0.059 ms
+ Planning Time: 0.097 ms
+ Execution Time: 0.225 ms
 (7 rows)
 
                                                                           QUERY PLAN                                                                          
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
- Index Scan using idx_order_status_history_order_created on order_status_history  (cost=0.27..3.50 rows=4 width=33) (actual time=0.011..0.012 rows=4 loops=1)
+ Index Scan using idx_order_status_history_order_created on order_status_history  (cost=0.27..3.50 rows=4 width=33) (actual time=0.078..0.080 rows=4 loops=1)
    Index Cond: (order_id = 6)
    Buffers: shared hit=3
  Planning:
    Buffers: shared hit=3
- Planning Time: 0.099 ms
- Execution Time: 0.035 ms
+ Planning Time: 0.102 ms
+ Execution Time: 0.102 ms
 (7 rows)
 
                                                      QUERY PLAN                                                      
 ---------------------------------------------------------------------------------------------------------------------
- Limit  (cost=1.05..1.05 rows=1 width=23) (actual time=0.040..0.041 rows=1 loops=1)
+ Limit  (cost=1.05..1.05 rows=1 width=23) (actual time=0.079..0.081 rows=2 loops=1)
    Buffers: shared hit=4
-   ->  Sort  (cost=1.05..1.05 rows=1 width=23) (actual time=0.039..0.040 rows=1 loops=1)
+   ->  Sort  (cost=1.05..1.05 rows=1 width=23) (actual time=0.078..0.079 rows=2 loops=1)
          Sort Key: created_at DESC, receipt_id DESC
          Sort Method: quicksort  Memory: 25kB
          Buffers: shared hit=4
-         ->  Seq Scan on stock_receipts  (cost=0.00..1.04 rows=1 width=23) (actual time=0.013..0.014 rows=1 loops=1)
+         ->  Seq Scan on stock_receipts  (cost=0.00..1.04 rows=1 width=23) (actual time=0.045..0.046 rows=2 loops=1)
                Filter: (supplier_id = 3)
                Rows Removed by Filter: 2
                Buffers: shared hit=1
- Planning Time: 0.091 ms
- Execution Time: 0.062 ms
+ Planning Time: 0.105 ms
+ Execution Time: 0.102 ms
 (12 rows)
 
  schemaname |      table_name      |               index_name               | idx_scan | idx_tup_read | idx_tup_fetch | index_size 
 ------------+----------------------+----------------------------------------+----------+--------------+---------------+------------
  accounts   | addresses            | idx_addresses_user                     |        0 |            0 |             0 | 16 kB
- catalog    | products             | idx_products_brand_product             |        0 |            0 |             0 | 16 kB
- catalog    | products             | idx_products_category_product          |        0 |            0 |             0 | 16 kB
- sales      | order_status_history | idx_order_status_history_order_created |       12 |           28 |            28 | 32 kB
- sales      | orders               | idx_orders_status_created              |        2 |           29 |            20 | 16 kB
- sales      | orders               | idx_orders_user_created                |       73 |          148 |           136 | 16 kB
+ catalog    | products             | idx_products_brand_product             |        1 |           24 |            24 | 120 kB
+ catalog    | products             | idx_products_category_product          |        3 |          359 |            25 | 120 kB
+ sales      | order_status_history | idx_order_status_history_order_created |       29 |           71 |            71 | 32 kB
+ sales      | orders               | idx_orders_status_created              |        7 |          103 |            70 | 16 kB
+ sales      | orders               | idx_orders_user_created                |      132 |          217 |           193 | 16 kB
  warehouse  | stock_receipts       | idx_stock_receipts_supplier_created    |        0 |            0 |             0 | 16 kB
 (7 rows)
 

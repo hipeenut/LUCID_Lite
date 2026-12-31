@@ -1,25 +1,25 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:03:09.187Z
+# Timestamp (UTC) : 2026-12-31T11:56:39.204Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/03_views_functions.sql (sha256:f4a2fc16cb702218)
 # Execution Mode  : READ-ONLY
 # Exit Code       : 0
-# Duration        : 6653 ms
+# Duration        : 5323 ms
 ========================================================================
  product_id |       product_name       |           slug           | gender | category_name |    brand_name    | active_variant_count | min_price | max_price | active_stock_quantity |                               primary_image_key                               
 ------------+--------------------------+--------------------------+--------+---------------+------------------+----------------------+-----------+-----------+-----------------------+-------------------------------------------------------------------------------
-          3 | Áo thun Cotton Essential | ao-thun-cotton-essential | UNISEX | Áo thun       | LUCID Essentials |                    4 |    249000 |    259000 |                   117 | lucid-lite/products/3/1798682525449-cb52cd96-d560-4055-b15d-efe586d5ea57.jpg
-          4 | Áo thun Relaxed Fit      | ao-thun-relaxed-fit      | MEN    | Áo thun       | LUCID Weekend    |                    4 |    289000 |    299000 |                   130 | lucid-lite/products/4/1798682527637-d3d8e434-61f5-4f3e-ae47-02d4a158d660.jpg
-          5 | Áo thun Ribbed           | ao-thun-ribbed           | WOMEN  | Áo thun       | LUCID Form       |                    4 |    259000 |    269000 |                   147 | lucid-lite/products/5/1798682528454-e98ca985-2465-430f-a76a-f1597a88bdff.jpg
-          6 | Áo thun Minimal Crew     | ao-thun-minimal-crew     | UNISEX | Áo thun       | LUCID Studio     |                    4 |    299000 |    309000 |                   166 | lucid-lite/products/6/1798682529482-89184b5a-07be-4b43-8652-a24ff70a0837.jpg
-          7 | Áo sơ mi Linen Classic   | ao-so-mi-linen-classic   | UNISEX | Áo sơ mi      | LUCID Essentials |                    4 |    449000 |    459000 |                   161 | lucid-lite/products/7/1798682530414-6aae5fef-6111-4d09-86c6-de86dd29e546.jpg
-          8 | Áo sơ mi Oxford          | ao-so-mi-oxford          | MEN    | Áo sơ mi      | LUCID Form       |                    4 |    489000 |    499000 |                   118 | lucid-lite/products/8/1798682531555-7586cc08-0aee-4236-ba49-a9c136e5dceb.jpg
-          9 | Áo sơ mi Soft Drape      | ao-so-mi-soft-drape      | WOMEN  | Áo sơ mi      | LUCID Studio     |                    4 |    469000 |    479000 |                   129 | lucid-lite/products/9/1798682532344-4d902a09-2095-4a2a-8012-7e7a71c9b4de.jpg
-         10 | Áo sơ mi Weekend Stripe  | ao-so-mi-weekend-stripe  | UNISEX | Áo sơ mi      | LUCID Weekend    |                    4 |    429000 |    439000 |                   149 | lucid-lite/products/10/1798682535113-dae826b9-9d56-44ff-a0ce-ff32fd6fc065.jpg
-         11 | Áo khoác Urban Light     | ao-khoac-urban-light     | UNISEX | Áo khoác      | LUCID Weekend    |                    4 |    699000 |    709000 |                   163 | lucid-lite/products/11/1798682536375-b0769663-42fc-4048-a698-2202bda3ddf9.jpg
-         12 | Áo khoác Structured      | ao-khoac-structured      | MEN    | Áo khoác      | LUCID Form       |                    4 |    899000 |    909000 |                   164 | lucid-lite/products/12/1798682541279-6a351856-e3cf-40ff-ba62-890a7ba11c14.jpg
+          3 | Áo thun Cotton Essential | ao-thun-cotton-essential | UNISEX | Áo thun       | LUCID Essentials |                    4 |    249000 |    259000 |                   117 | lucid-lite/products/3/1798689138157-1385c46a-cbc3-4b7d-b7b6-748c5438d979.png
+          4 | Áo thun Relaxed Fit      | ao-thun-relaxed-fit      | MEN    | Áo thun       | LUCID Weekend    |                    4 |    289000 |    299000 |                   130 | lucid-lite/products/4/1798689138961-b4aefd2a-48be-4ec5-87e8-0171b0585cb2.png
+          5 | Áo thun Ribbed           | ao-thun-ribbed           | WOMEN  | Áo thun       | LUCID Form       |                    4 |    259000 |    269000 |                   147 | lucid-lite/products/5/1798689139468-0d9a063c-5f99-4b66-b0f2-f414094fabd2.png
+          6 | Áo thun Minimal Crew     | ao-thun-minimal-crew     | UNISEX | Áo thun       | LUCID Studio     |                    4 |    299000 |    309000 |                   166 | lucid-lite/products/6/1798689139892-20ae2fa9-1db8-44b3-8c10-1c2acd23cb5b.png
+          7 | Áo sơ mi Linen Classic   | ao-so-mi-linen-classic   | UNISEX | Áo sơ mi      | LUCID Essentials |                    4 |    449000 |    459000 |                   161 | lucid-lite/products/7/1798689140465-d37fca69-35f0-4cda-a3be-fbecccf95418.png
+          8 | Áo sơ mi Oxford          | ao-so-mi-oxford          | MEN    | Áo sơ mi      | LUCID Form       |                    4 |    489000 |    499000 |                   118 | lucid-lite/products/8/1798689141751-62229202-3815-4723-84f3-20583c5a2b85.png
+          9 | Áo sơ mi Soft Drape      | ao-so-mi-soft-drape      | WOMEN  | Áo sơ mi      | LUCID Studio     |                    4 |    469000 |    479000 |                   129 | lucid-lite/products/9/1798689142217-82572bbd-2e84-41f6-9eeb-7d23bdb65e92.jpg
+         10 | Áo sơ mi Weekend Stripe  | ao-so-mi-weekend-stripe  | UNISEX | Áo sơ mi      | LUCID Weekend    |                    4 |    429000 |    439000 |                   149 | lucid-lite/products/10/1798689142650-35a6b26d-213b-4b56-9564-67f2f58c9638.jpg
+         11 | Áo khoác Urban Light     | ao-khoac-urban-light     | UNISEX | Áo khoác      | LUCID Weekend    |                    4 |    699000 |    709000 |                   163 | lucid-lite/products/11/1798689143033-0f9b6d40-9606-472e-ac13-112d2f1e3c75.jpg
+         12 | Áo khoác Structured      | ao-khoac-structured      | MEN    | Áo khoác      | LUCID Form       |                    4 |    899000 |    909000 |                   164 | lucid-lite/products/12/1798689143428-fab087f2-b7f9-487e-9962-41b817119c97.jpg
 (10 rows)
 
  order_id |  status   | line_count | total_quantity | subtotal | discount_amount | shipping_fee | total_amount |         completed_at          
@@ -81,13 +81,19 @@
          97 | LITE-024-C4-S4 | Váy Structured Pleat | Xanh navy  | XL        |              5 |                   5
 (8 rows)
 
- product_id |       product_name       | category_name |    brand_name    | gender | min_price | max_price | active_stock_quantity 
-------------+--------------------------+---------------+------------------+--------+-----------+-----------+-----------------------
-          6 | Áo thun Minimal Crew     | Áo thun       | LUCID Studio     | UNISEX |    299000 |    309000 |                   166
-          5 | Áo thun Ribbed           | Áo thun       | LUCID Form       | WOMEN  |    259000 |    269000 |                   147
-          4 | Áo thun Relaxed Fit      | Áo thun       | LUCID Weekend    | MEN    |    289000 |    299000 |                   130
-          3 | Áo thun Cotton Essential | Áo thun       | LUCID Essentials | UNISEX |    249000 |    259000 |                   117
-(4 rows)
+ product_id |     product_name      | category_name |    brand_name    | gender | min_price | max_price | active_stock_quantity 
+------------+-----------------------+---------------+------------------+--------+-----------+-----------+-----------------------
+       2004 | Áo thun Soft #1999    | Áo thun       | LUCID Form       | WOMEN  |    644000 |    654000 |                    59
+       1998 | Áo thun Minimal #1993 | Áo thun       | LUCID Essentials | WOMEN  |    374000 |    384000 |                    35
+       1992 | Áo thun Studio #1987  | Áo thun       | LUCID Form       | WOMEN  |    779000 |    789000 |                    49
+       1986 | Áo thun Urban #1981   | Áo thun       | LUCID Essentials | WOMEN  |    509000 |    519000 |                    25
+       1980 | Áo thun Soft #1975    | Áo thun       | LUCID Form       | WOMEN  |    239000 |    249000 |                    39
+       1974 | Áo thun Minimal #1969 | Áo thun       | LUCID Essentials | WOMEN  |    644000 |    654000 |                    53
+       1968 | Áo thun Studio #1963  | Áo thun       | LUCID Form       | WOMEN  |    374000 |    384000 |                    29
+       1962 | Áo thun Urban #1957   | Áo thun       | LUCID Essentials | WOMEN  |    779000 |    789000 |                    43
+       1956 | Áo thun Soft #1951    | Áo thun       | LUCID Form       | WOMEN  |    509000 |    519000 |                    57
+       1950 | Áo thun Minimal #1945 | Áo thun       | LUCID Essentials | WOMEN  |    239000 |    249000 |                    33
+(10 rows)
 
  product_id | product_name | brand_name | min_price | active_stock_quantity 
 ------------+--------------+------------+-----------+-----------------------

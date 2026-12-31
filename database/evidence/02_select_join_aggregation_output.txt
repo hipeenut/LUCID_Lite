@@ -1,53 +1,53 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:03:02.685Z
+# Timestamp (UTC) : 2026-12-31T11:56:35.527Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/02_select_join_aggregation.sql (sha256:f63b66a030385e30)
 # Execution Mode  : READ-ONLY
 # Exit Code       : 0
-# Duration        : 6501 ms
+# Duration        : 3673 ms
 ========================================================================
-      sku       |       product_name       | category_name |    brand_name    | color_name | size_code | selling_price_vnd | stock_quantity | stock_status 
-----------------+--------------------------+---------------+------------------+------------+-----------+-------------------+----------------+--------------
- LITE-024-C4-S1 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Xanh navy  | S         |            499000 |              0 | HET_HANG
- LITE-024-C5-S4 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Nâu        | XL        |            509000 |              0 | HET_HANG
- LITE-024-C5-S1 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Nâu        | S         |            509000 |              0 | HET_HANG
- LITE-023-C3-S3 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Be         | L         |            699000 |              1 | SAP_HET
- LITE-023-C3-S4 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Be         | XL        |            699000 |              2 | SAP_HET
- LITE-023-C4-S3 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Xanh navy  | L         |            709000 |              3 | SAP_HET
- LITE-023-C4-S4 | Đầm Linen Summer         | Váy và đầm    | LUCID Weekend    | Xanh navy  | XL        |            709000 |              4 | SAP_HET
- LITE-024-C4-S4 | Váy Structured Pleat     | Váy và đầm    | LUCID Form       | Xanh navy  | XL        |            499000 |              5 | SAP_HET
- LITE-010-C1-S3 | Áo khoác Structured      | Áo khoác      | LUCID Form       | Đen        | L         |            909000 |             25 | CON_HANG
- LITE-001-C1-S2 | Áo thun Cotton Essential | Áo thun       | LUCID Essentials | Đen        | M         |            249000 |             27 | CON_HANG
- LITE-005-C1-S2 | Áo sơ mi Linen Classic   | Áo sơ mi      | LUCID Essentials | Đen        | M         |            459000 |             27 | CON_HANG
- LITE-015-C1-S4 | Quần dài Daily Denim     | Quần dài      | LUCID Weekend    | Đen        | XL        |            659000 |             27 | CON_HANG
- LITE-020-C1-S1 | Quần short Pleated       | Quần short    | LUCID Form       | Đen        | S         |            409000 |             27 | CON_HANG
- LITE-006-C2-S2 | Áo sơ mi Oxford          | Áo sơ mi      | LUCID Form       | Trắng      | M         |            499000 |             28 | CON_HANG
- LITE-011-C1-S3 | Áo khoác Cropped         | Áo khoác      | LUCID Studio     | Đen        | L         |            799000 |             28 | CON_HANG
- LITE-016-C1-S4 | Quần dài Tapered         | Quần dài      | LUCID Essentials | Đen        | XL        |            579000 |             28 | CON_HANG
- LITE-017-C2-S1 | Quần short Cotton        | Quần short    | LUCID Essentials | Trắng      | S         |            329000 |             28 | CON_HANG
- LITE-001-C2-S1 | Áo thun Cotton Essential | Áo thun       | LUCID Essentials | Trắng      | S         |            259000 |             29 | CON_HANG
- LITE-006-C1-S2 | Áo sơ mi Oxford          | Áo sơ mi      | LUCID Form       | Đen        | M         |            489000 |             29 | CON_HANG
- LITE-011-C2-S4 | Áo khoác Cropped         | Áo khoác      | LUCID Studio     | Trắng      | XL        |            809000 |             29 | CON_HANG
+      sku       |        product_name        | category_name |    brand_name    | color_name | size_code | selling_price_vnd | stock_quantity | stock_status 
+----------------+----------------------------+---------------+------------------+------------+-----------+-------------------+----------------+--------------
+ LITE-024-C4-S1 | Váy Structured Pleat       | Váy và đầm    | LUCID Form       | Xanh navy  | S         |            499000 |              0 | HET_HANG
+ LITE-024-C5-S4 | Váy Structured Pleat       | Váy và đầm    | LUCID Form       | Nâu        | XL        |            509000 |              0 | HET_HANG
+ LITE-024-C5-S1 | Váy Structured Pleat       | Váy và đầm    | LUCID Form       | Nâu        | S         |            509000 |              0 | HET_HANG
+ LITE-023-C3-S3 | Đầm Linen Summer           | Váy và đầm    | LUCID Weekend    | Be         | L         |            699000 |              1 | SAP_HET
+ LITE-023-C3-S4 | Đầm Linen Summer           | Váy và đầm    | LUCID Weekend    | Be         | XL        |            699000 |              2 | SAP_HET
+ LITE-023-C4-S3 | Đầm Linen Summer           | Váy và đầm    | LUCID Weekend    | Xanh navy  | L         |            709000 |              3 | SAP_HET
+ LITE-023-C4-S4 | Đầm Linen Summer           | Váy và đầm    | LUCID Weekend    | Xanh navy  | XL        |            709000 |              4 | SAP_HET
+ LITE-024-C4-S4 | Váy Structured Pleat       | Váy và đầm    | LUCID Form       | Xanh navy  | XL        |            499000 |              5 | SAP_HET
+ LL2K-00038-V2  | Áo khoác Minimal #0033     | Áo khoác      | LUCID Essentials | Đen        | S         |            609000 |             12 | CON_HANG
+ LL2K-00048-V1  | Áo thun Studio #0043       | Áo thun       | LUCID Form       | Nâu        | M         |            374000 |             12 | CON_HANG
+ LL2K-00057-V2  | Quần dài Tailored #0052    | Quần dài      | LUCID Weekend    | Nâu        | XL        |            789000 |             12 | CON_HANG
+ LL2K-00067-V1  | Áo sơ mi Classic #0062     | Áo sơ mi      | LUCID Studio     | Xanh navy  | S         |            554000 |             12 | CON_HANG
+ LL2K-00076-V2  | Quần short Soft #0071      | Quần short    | LUCID Form       | Xanh navy  | L         |            294000 |             12 | CON_HANG
+ LL2K-00086-V1  | Áo khoác Minimal #0081     | Áo khoác      | LUCID Essentials | Be         | XL        |            734000 |             12 | CON_HANG
+ LL2K-00095-V2  | Váy và đầm Essential #0090 | Váy và đầm    | LUCID Studio     | Be         | M         |            474000 |             12 | CON_HANG
+ LL2K-00105-V1  | Quần dài Tailored #0100    | Quần dài      | LUCID Weekend    | Trắng      | L         |            239000 |             12 | CON_HANG
+ LL2K-00114-V2  | Áo thun Urban #0109        | Áo thun       | LUCID Essentials | Trắng      | S         |            654000 |             12 | CON_HANG
+ LL2K-00124-V1  | Quần short Soft #0119      | Quần short    | LUCID Form       | Đen        | M         |            419000 |             12 | CON_HANG
+ LL2K-00133-V2  | Áo sơ mi Relaxed #0128     | Áo sơ mi      | LUCID Weekend    | Đen        | XL        |            834000 |             12 | CON_HANG
+ LL2K-00143-V1  | Váy và đầm Essential #0138 | Váy và đầm    | LUCID Studio     | Nâu        | S         |            599000 |             12 | CON_HANG
 (20 rows)
 
  category_id | category_name | active_products | active_skus | total_stock_units | avg_selling_price_vnd | inventory_retail_value_vnd 
 -------------+---------------+-----------------+-------------+-------------------+-----------------------+----------------------------
-           7 | Quần short    |               4 |          16 |               603 |                371500 |                  225197000
-           6 | Quần dài      |               4 |          16 |               596 |                599000 |                  358324000
-           5 | Áo khoác      |               4 |          16 |               578 |                791500 |                  458062000
-           3 | Áo thun       |               4 |          16 |               560 |                279000 |                  157240000
-           4 | Áo sơ mi      |               4 |          16 |               557 |                464000 |                  257103000
-           8 | Váy và đầm    |               4 |          16 |               267 |                574000 |                  145143000
+           7 | Quần short    |             333 |         674 |             14419 |                553748 |                 7922586000
+           3 | Áo thun       |             334 |         676 |             14415 |                508438 |                 7291165000
+           6 | Quần dài      |             333 |         674 |             14407 |                515217 |                 7434973000
+           5 | Áo khoác      |             333 |         674 |             14403 |                608050 |                 8814237000
+           4 | Áo sơ mi      |             334 |         676 |             14402 |                556751 |                 8008913000
+           8 | Váy và đầm    |             333 |         674 |             14107 |                602487 |                 8487928000
 (6 rows)
 
  brand_id |    brand_name    | total_products | total_skus | avg_sku_price_vnd | completed_units_sold | gross_completed_sales_vnd 
 ----------+------------------+----------------+------------+-------------------+----------------------+---------------------------
-        4 | LUCID Studio     |              6 |         24 |            534000 |                   56 |                  27414000
-        3 | LUCID Essentials |              6 |         24 |            469000 |                   51 |                  23009000
-        5 | LUCID Form       |              6 |         24 |            520667 |                   41 |                  19789000
-        6 | LUCID Weekend    |              6 |         24 |            529000 |                   37 |                  19593000
+        4 | LUCID Studio     |            500 |       1012 |            557962 |                   56 |                  27414000
+        3 | LUCID Essentials |            500 |       1012 |            556510 |                   51 |                  23009000
+        5 | LUCID Form       |            500 |       1012 |            557557 |                   41 |                  19789000
+        6 | LUCID Weekend    |            500 |       1012 |            557666 |                   37 |                  19593000
 (4 rows)
 
  cod_rank | order_id | line_count | total_qty | subtotal_vnd | discount_vnd | shipping_fee_vnd | total_cod_vnd | pct_of_total_cod 

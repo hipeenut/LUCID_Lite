@@ -1,12 +1,12 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:03:26.261Z
+# Timestamp (UTC) : 2026-12-31T11:56:52.320Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/05_triggers_constraints.sql (sha256:6441abfed96878a1)
 # Execution Mode  : TRANSACTION ROLLBACK
 # Exit Code       : 0
-# Duration        : 3708 ms
+# Duration        : 2951 ms
 ========================================================================
 BEGIN
 DO

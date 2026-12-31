@@ -1075,7 +1075,13 @@ export function createAdminRouter({ db, r2 }) {
       throw new AppError(404, 'IMAGE_NOT_FOUND', 'Không tìm thấy hình ảnh.');
     }
 
-    if (r2.isOwnedProductKey(deleted.object_key)) {
+    // Only delete the underlying R2/local file if no other catalog.product_images row still references it
+    const remainingRef = await db.query(
+      'SELECT 1 FROM catalog.product_images WHERE object_key = $1 LIMIT 1',
+      [deleted.object_key],
+    );
+
+    if ((remainingRef.rows?.length ?? 0) === 0 && r2.isOwnedProductKey(deleted.object_key)) {
       try {
         await r2.deleteOwnedObject(deleted.object_key);
       } catch (err) {

@@ -11,6 +11,7 @@
 | **Web URL** | `http://localhost:5173` (chạy `npm run dev:offline`) | https://lucid-lite.vercel.app (hoặc `npm run dev`) |
 | **PostgreSQL 17.12** | Máy cục bộ `127.0.0.1:5433` · DB `lucid_lite_offline` · data `%LOCALAPPDATA%\LUCID_Lite\pgdata` | Supabase Cloud `hgcpnppywvycxjzfxnqr` (`eu-west-1`, TLS `verify-full`) |
 | **Cấu trúc CSDL** | **Giống 100%:** 6 schema, 20 bảng, 100 cột, 4 FN, 4 SP, 4 TG, 5 Views, 39 Index, 29 RLS Policies (`37/37 PASS`) | **Giống 100%:** 6 schema, 20 bảng, 100 cột, 4 FN, 4 SP, 4 TG, 5 Views, 39 Index, 29 RLS Policies (`37/37 PASS`) |
+| **Số lượng dữ liệu** | **2.000 sản phẩm · 4.048 SKU · 2.000 ảnh Drive** · 90 đơn hàng · 36 tài khoản | **2.000 sản phẩm · 4.048 SKU · 2.000 ảnh Drive (R2)** · 90 đơn hàng · 36 tài khoản |
 | **Kho ảnh sản phẩm** | `STORAGE_DRIVER=local` → ổ cứng `server/local-uploads/media/` (`/api/local-media/...`), **xem & upload/xóa ảnh mới không cần mạng** | `STORAGE_DRIVER=r2` → Cloudflare R2 bucket `lucid-lite-images` |
 | **File cấu hình (ngoài git)** | `.env.offline` | `.env` (local) / Vercel Env Vars (production) |
 | **Server trong pgAdmin 4** | `LUCID_Lite - Local Offline` | `LUCID_Lite - Supabase` |
@@ -58,16 +59,8 @@ Bây giờ trong pgAdmin 4 bạn có đúng **2 Server song song**:
 
 ---
 
-## 4. Mở rộng bản Online (Supabase) lên đủ 2.000 sản phẩm (tùy chọn, an toàn)
+## 4. Đồng bộ 2.000 sản phẩm trên cả 2 môi trường (Đã hoàn tất)
 
-Bản **Offline Local** đã có sẵn **2.000 sản phẩm** (`4.048` SKU, 100% có ảnh từ Google Drive `images 01`, audit **37/37 PASS**).  
-Nếu bạn muốn **bản Online trên Supabase + Vercel** cũng có đủ **2.000 sản phẩm** y hệt:
+Cả **Offline Local (`127.0.0.1:5433`)** và **Online (Supabase `lucid-lite` + Vercel `https://lucid-lite.vercel.app`)** đều đã có đủ **2.000 sản phẩm** (`4.048` SKU, `2.000` bản ghi ảnh gắn lặp tuần hoàn 24 ảnh Google Drive `images 01` đúng theo 6 danh mục, audit **37/37 PASS**, `EXPLAIN ANALYZE` trên Q2–Q6 dùng **`Index Scan`**).
 
-1. Mở **Supabase Dashboard → project `lucid-lite` → SQL Editor**.
-2. Mở file [`database/offline/seed_expand_to_2000_products.sql`](../database/offline/seed_expand_to_2000_products.sql), copy toàn bộ nội dung dán vào SQL Editor rồi bấm **Run**.
-3. Script chạy trong 1 `BEGIN ... COMMIT;` duy nhất (~2–4 giây), **không thay đổi DDL**, tự động:
-   - Bổ sung 1.976 sản phẩm mới (tổng đúng **2.000 sản phẩm**) + 3.952 SKU (kích hoạt `trg_init_inventory`).
-   - Lập 1 phiếu nhập kho và chốt qua `CALL warehouse.sp_post_receipt(...)` (giữ `inventory_delta = 0`).
-   - Gắn lặp lại 24 `object_key` ảnh Google Drive đã có sẵn trên R2 `lucid-lite-images` theo đúng 6 danh mục (không tốn thêm dung lượng R2).
-   - Chạy `ANALYZE` để `EXPLAIN ANALYZE` trên Q2/Q3 chuyển sang **`Index Scan`**.
-4. Chạy lại `database/demo/08_integrity_audit.sql` để xác nhận **37/37 PASS**.
+Script idempotent [`database/offline/seed_expand_to_2000_products.sql`](../database/offline/seed_expand_to_2000_products.sql) vẫn được giữ lại để lệnh `npm run pg:offline:reset` tự tái tạo đủ 2.000 sản phẩm bất cứ khi nào bạn cần reset DB cục bộ.

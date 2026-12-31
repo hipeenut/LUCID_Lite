@@ -1,12 +1,12 @@
 # LUCID_Lite SQL Execution Evidence
-# Timestamp (UTC) : 2026-12-31T02:02:57.089Z
+# Timestamp (UTC) : 2026-12-31T11:56:31.289Z
 # Client Tool     : psql (PostgreSQL) 17.12
 # Target Host     : aws-0-eu-west-1.pooler.supabase.com:5432/postgres (project ref hgcpnppywvycxjzfxnqr)
 # Role / SSL      : lucid_lite_backend.hgcpnppywvycxjzfxnqr | sslmode=verify-full
 # Script          : database/demo/01_schema_constraints.sql (sha256:dceb84cf98bf42a0)
 # Execution Mode  : READ-ONLY
 # Exit Code       : 0
-# Duration        : 5593 ms
+# Duration        : 4234 ms
 ========================================================================
    category   |               object_type               | actual_count | expected_count | status 
 --------------+-----------------------------------------+--------------+----------------+--------
